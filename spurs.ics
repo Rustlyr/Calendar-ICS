@@ -552,24 +552,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910066@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261128T021501Z
-LAST-MODIFIED:20261128T021501Z
+SEQUENCE:9
+DTSTAMP:20261128T144701Z
+LAST-MODIFIED:20261128T144701Z
 DTSTART;TZID=Asia/Bangkok:20261201T080000
 DTEND;TZID=Asia/Bangkok:20261201T103000
 SUMMARY:Milwaukee Bucks - San Antonio Spurs
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 DESCRIPTION:Milwaukee Bucks\n- Nate Ament\n- Brayden Burries\n- Ousmane Die
- ng\n- AJ Green\n- Tyler Herro\n- Kasparas Jakucionis (Out)\n- Jaime Jaquez
-  Jr.\n- Kam Jones\n- Kyle Kuzma\n- Caris LeVert\n- Bogoljub Markovic\n- Pe
- te Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sims\n- Gary Trent Jr.\
- n- Myles Turner\n- Kel'el Ware\n\nSan Antonio Spurs\n- Harrison Barnes\n- 
- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'
- Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- K
- eldon Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n-
-  Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wem
- banyama\nเริ่ม: อ. 1 ธ.ค. 08:00 น. (เวลาไท
- ย)
+ ng\n- AJ Green\n- Tyler Herro\n- Kasparas Jakucionis (Day-To-Day)\n- Jaime
+  Jaquez Jr.\n- Kam Jones\n- Kyle Kuzma\n- Caris LeVert\n- Bogoljub Markovi
+ c\n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sims\n- Gary Tre
+ nt Jr.\n- Myles Turner\n- Kel'el Ware\n\nSan Antonio Spurs\n- Harrison Bar
+ nes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie
+ \n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Ou
+ t)\n- Keldon Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaug
+ hlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Vic
+ tor Wembanyama\nเริ่ม: อ. 1 ธ.ค. 08:00 น. (เวลา
+ ไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -586,9 +586,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910088@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261128T054701Z
-LAST-MODIFIED:20261128T054701Z
+SEQUENCE:7
+DTSTAMP:20261128T144701Z
+LAST-MODIFIED:20261128T144701Z
 DTSTART;TZID=Asia/Bangkok:20261203T080000
 DTEND;TZID=Asia/Bangkok:20261203T103000
 SUMMARY:San Antonio Spurs - Toronto Raptors
@@ -602,8 +602,8 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  le\n- Nate Bittle (Out)\n- Jaden Bradley\n- Allen Graves\n- Trayce Jackson
  -Davis\n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin McCullar Jr.\n- Co
  llin Murray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley\n- Jamal Shead\n- 
- Malachi Smith\n- Ja'Kobe Walter (Out)\nเริ่ม: พฤ. 3 ธ.ค.
-  08:00 น. (เวลาไทย)
+ Malachi Smith\n- Ja'Kobe Walter (Day-To-Day)\nเริ่ม: พฤ. 3 
+ ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
