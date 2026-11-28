@@ -1,0 +1,348 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boxcal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Isle of Man TT
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Bangkok
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:+07
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-qualifying-0531@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Isle of Man TT · Qualifying
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-qualifying-0601@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Isle of Man TT · Qualifying
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-qualifying-0602@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Isle of Man TT · Qualifying
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-qualifying-0604@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Isle of Man TT · Qualifying
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Qualifying
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-rst-superbike-tt-0605@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Isle of Man TT · RST Superbike TT (6 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · RST Superbike TT (6 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · RST Superbike TT (6 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-monster-energy-supersport-tt-race-1-0606@rustlyr.gi
+ thub.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Isle of Man TT · Monster Energy Supersport TT Race 1 (4 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Monster Energy Supersport TT Race 1 (4 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Monster Energy Supersport TT Race 1 (4 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-motul-sidecar-tt-race-1-0608@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Isle of Man TT · Motul Sidecar TT Race 1 (2 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Motul Sidecar TT Race 1 (2 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Motul Sidecar TT Race 1 (2 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-rl360-superstock-tt-0608@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Isle of Man TT · RL360 Superstock TT (4 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · RL360 Superstock TT (4 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · RL360 Superstock TT (4 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-carole-nash-sportbike-tt-race-1-0609@rustlyr.github
+ .io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Isle of Man TT · Carole Nash Sportbike TT Race 1 (4 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Carole Nash Sportbike TT Race 1 (4 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Carole Nash Sportbike TT Race 1 (4 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-monster-energy-supersport-tt-race-2-0609@rustlyr.gi
+ thub.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Isle of Man TT · Monster Energy Supersport TT Race 2 (4 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Monster Energy Supersport TT Race 2 (4 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Monster Energy Supersport TT Race 2 (4 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-milwaukee-senior-tt-0611@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Isle of Man TT · Milwaukee Senior TT (6 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Milwaukee Senior TT (6 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Milwaukee Senior TT (6 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-carole-nash-sportbike-tt-race-2-0612@rustlyr.github
+ .io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Isle of Man TT · Carole Nash Sportbike TT Race 2 (4 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Carole Nash Sportbike TT Race 2 (4 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Carole Nash Sportbike TT Race 2 (4 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-iomtt-2027-motul-sidecar-tt-race-2-0612@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T235601Z
+LAST-MODIFIED:20261128T235601Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Isle of Man TT · Motul Sidecar TT Race 2 (2 laps)
+LOCATION:TT Mountain Course\, Isle of Man
+DESCRIPTION:ถ่ายทอดสด: TT+ (ttplus.iomttraces.com) · Liv
+ e timing: iomttraces.com
+URL:https://www.iomttraces.com/racing/page/schedule/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Motul Sidecar TT Race 2 (2 laps)
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isle of Man TT · Motul Sidecar TT Race 2 (2 laps)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
