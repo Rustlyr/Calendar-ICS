@@ -18,9 +18,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-bkfc-2026-bkfc-fight-night-hershey@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261123T204701Z
-LAST-MODIFIED:20261123T204701Z
+SEQUENCE:2
+DTSTAMP:20261128T204701Z
+LAST-MODIFIED:20261128T204701Z
 DTSTART;TZID=Asia/Bangkok:20261205T070000
 DTEND;TZID=Asia/Bangkok:20261205T110000
 SUMMARY:BKFC Fight Night Hershey: Pague vs. Richman
@@ -28,9 +28,9 @@ LOCATION:Giant Center\, Hershey\, Pennsylvania
 DESCRIPTION:Fight Card\n\n• Pague VS Richman\n\n• Alvey VS Miller\n\n
  • Semelsberger VS Manno\n\n• Moser VS Valencia\n\n• Carroll VS Best\
  n\n• Harris VS Morris\n\n• Haas VS Peralta\n\n• Starner VS Shutt\n\n
- • Ludlow VS Liberto\n\n• Yanc VS Schuyler\n\n• Pannell VS Shingara\n
- \n• Reeser VS Berrun\n\n• Newman VS Reed\nเริ่ม: ส. 5 ธ.
- ค. 07:00 น. (เวลาไทย)
+ • Ludlow VS Liberto\n\n• Pannell VS Shingara\n\n• Reeser VS Berrun\n
+ \n• Newman VS Reed\nเริ่ม: ส. 5 ธ.ค. 07:00 น. (เว
+ ลาไทย)
 URL:https://en.wikipedia.org/wiki/2026_in_Bare_Knuckle_Fighting_Championshi
  p
 STATUS:CONFIRMED
