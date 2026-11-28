@@ -586,9 +586,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910088@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261128T144701Z
-LAST-MODIFIED:20261128T144701Z
+SEQUENCE:8
+DTSTAMP:20261128T164701Z
+LAST-MODIFIED:20261128T164701Z
 DTSTART;TZID=Asia/Bangkok:20261203T080000
 DTEND;TZID=Asia/Bangkok:20261203T103000
 SUMMARY:San Antonio Spurs - Toronto Raptors
@@ -599,11 +599,11 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out
  )\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\nToronto Rapt
  ors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barrett (Out)\n- Jamison Batt
- le\n- Nate Bittle (Out)\n- Jaden Bradley\n- Allen Graves\n- Trayce Jackson
- -Davis\n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin McCullar Jr.\n- Co
- llin Murray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley\n- Jamal Shead\n- 
- Malachi Smith\n- Ja'Kobe Walter (Day-To-Day)\nเริ่ม: พฤ. 3 
- ธ.ค. 08:00 น. (เวลาไทย)
+ le\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\n- Trayce Jackson-Davis
+ \n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin McCullar Jr.\n- Collin M
+ urray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley\n- Jamal Shead\n- Malach
+ i Smith\n- Ja'Kobe Walter (Day-To-Day)\nเริ่ม: พฤ. 3 ธ.ค
+ . 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
