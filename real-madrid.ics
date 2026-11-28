@@ -642,14 +642,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882789@rustlyr.github.io
-SEQUENCE:17
-DTSTAMP:20261128T213007Z
-LAST-MODIFIED:20261128T213007Z
+SEQUENCE:18
+DTSTAMP:20261128T213508Z
+LAST-MODIFIED:20261128T213508Z
 DTSTART;TZID=Asia/Bangkok:20261129T030000
 DTEND;TZID=Asia/Bangkok:20261129T050000
 SUMMARY:Real Madrid - Alavés
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:LIVE : 70'\n1-2\n\n1st Half 0-1\n2nd Half 1-1\n\nGoals:\n22' To
+DESCRIPTION:LIVE : 76'\n1-2\n\n1st Half 0-1\n2nd Half 1-1\n\nGoals:\n22' To
  ni Martínez · Alavés\n61' Ángel Pérez · Alavés\n69' Kylian Mbappé 
  · Real Madrid\nเริ่ม: อา. 29 พ.ย. 03:00 น. (เวล
  าไทย)
