@@ -293,9 +293,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873096@rustlyr.github.io
-SEQUENCE:10
-DTSTAMP:20261128T184701Z
-LAST-MODIFIED:20261128T184701Z
+SEQUENCE:11
+DTSTAMP:20261128T204701Z
+LAST-MODIFIED:20261128T204701Z
 DTSTART;TZID=Asia/Bangkok:20261204T081500
 DTEND;TZID=Asia/Bangkok:20261204T113000
 SUMMARY:Los Angeles Rams - Kansas City Chiefs
@@ -304,44 +304,44 @@ DESCRIPTION:Los Angeles Rams\n- Davis Allen (Out)\n- Tutu Atwell\n- Steve A
  vila (Out)\n- Stetson Bennett IV\n- Blake Corum\n- CJ Daniels\n- Justin De
  dich\n- Kevin Dotson\n- Tyler Higbee (Questionable)\n- Alaric Jackson\n- M
  ax Klare\n- Beaux Limmer\n- Warren McClendon Jr.\n- Konata Mumpfield\n- Bi
- ll Murray (Out)\n- Colby Parkinson\n- David Quessenberry\n- Ronnie Rivers\
- n- Coleman Shelton (Out)\n- Ty Simpson (Out)\n- Xavier Smith\n- Matthew St
- afford\n- Keagen Trost\n- Kyren Williams\n- Wesley Bailey\n- Kam Curl\n- T
- yler Davis\n- Shaun Dolac\n- Aaron Donald\n- Braden Fiske\n- Emmanuel Forb
- es Jr.\n- Myles Garrett\n- Ty Hamilton\n- Desjuan Johnson (Out)\n- Eric Ke
- ndricks\n- Kamren Kinchens\n- Quentin Lake\n- Cam Lampkin\n- Nate Landman\
- n- Jaylen McCollough\n- Trent McDuffie\n- Larrell Murchison (Out)\n- Darry
- l Peterson III (Out)\n- Maximus Pulley\n- Omar Speights\n- Josaiah Stewart
- \n- Grant Stuard\n- Kobie Turner\n- Josh Wallace\n- Damarion Williams\n- B
- yron Young\n- Joe Cardona\n- Ethan Evans\n- Joshua Karty\n- Brandon McManu
- s\n- Davante Adams (Injured Reserve)\n- Matthew Caldwell (Injured Reserve)
- \n- Dean Connors (Injured Reserve)\n- Terrance Ferguson (Injured Reserve)\
- n- Poona Ford (Injured Reserve)\n- Blake Grupe (Injured Reserve)\n- Dylan 
- McMahon (Injured Reserve)\n- Zech McPhearson (Questionable)\n- Puka Nacua 
- (Injured Reserve)\n- Daniel Rickert (Injured Reserve)\n- Keir Thomas II (Q
- uestionable)\n- Eddie Walls III (Injured Reserve)\n- Jaylen Watson (Injure
- d Reserve)\n- Jordan Whittington (Injured Reserve)\n\nKansas City Chiefs\n
- - Cyrus Allen\n- Andrew Armstrong\n- Kahlil Benson\n- Jake Briningstool\n-
-  Mike Caliendo\n- Josh Downs\n- Joshua Ezeudu\n- Justin Fields\n- Noah Gra
- y\n- Creed Humphrey\n- Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- P
- atrick Mahomes\n- Jaylon Moore (Out)\n- Hunter Nourzad\n- Garrett Nussmeie
- r (Out)\n- Pete Nygra\n- Jaydn Ott\n- Diego Pounds (Out)\n- Rashee Rice\n-
-  Jalen Royals (Questionable)\n- Trey Smith (Questionable)\n- Kingsley Suam
- ataia\n- Kenneth Walker III (Out)\n- Justin Watson\n- Xavier Worthy\n- Fel
- ix Anudike-Uzomah\n- Jeffrey Bassa\n- Nick Bolton\n- Jadon Canady\n- Jack 
- Cochrane\n- Chamarri Conner\n- Mansoor Delane\n- Bryson Eason\n- Kristian 
- Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- Marcus Harris (Out)\n- Jaden 
- Hicks\n- Chris Jones\n- George Karlaftis\n- Cooper McDonald\n- Omarr Norma
- n-Lott (Out)\n- Xavier Nwankpa\n- Chris Roland-Wallace\n- Melvin Smith Jr.
-  (Out)\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Willia
- ms\n- Peter Woods\n- Matt Araiza\n- Harrison Butker\n- James Winchester\n-
-  Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John 
- Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n-
-  Josh Simmons (Injured Reserve)\n- Brashard Smith (Injured Reserve)\n- L'J
- arius Sneed (Injured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben 
- VanSumeren (Injured Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared W
- iley (Injured Reserve)\nเริ่ม: ศ. 4 ธ.ค. 08:15 น. (เ
- วลาไทย)
+ ll Murray (Injured Reserve)\n- Colby Parkinson\n- Brennan Presley\n- David
+  Quessenberry\n- Ronnie Rivers\n- Coleman Shelton (Out)\n- Ty Simpson (Out
+ )\n- Xavier Smith\n- Matthew Stafford\n- Keagen Trost\n- Kyren Williams\n-
+  Wesley Bailey\n- Kam Curl\n- Tyler Davis\n- Shaun Dolac\n- Aaron Donald\n
+ - Braden Fiske\n- Emmanuel Forbes Jr.\n- Myles Garrett\n- Ty Hamilton\n- D
+ esjuan Johnson (Out)\n- Eric Kendricks\n- Kamren Kinchens\n- Quentin Lake\
+ n- Cam Lampkin\n- Nate Landman\n- Jaylen McCollough\n- Trent McDuffie\n- L
+ arrell Murchison (Out)\n- Darryl Peterson III (Out)\n- Maximus Pulley\n- O
+ mar Speights\n- Josaiah Stewart\n- Grant Stuard\n- Kobie Turner\n- Josh Wa
+ llace\n- Damarion Williams\n- Byron Young\n- Joe Cardona\n- Ethan Evans\n-
+  Joshua Karty\n- Brandon McManus\n- Davante Adams (Injured Reserve)\n- Mat
+ thew Caldwell (Injured Reserve)\n- Dean Connors (Injured Reserve)\n- Terra
+ nce Ferguson (Injured Reserve)\n- Poona Ford (Injured Reserve)\n- Blake Gr
+ upe (Injured Reserve)\n- Dylan McMahon (Injured Reserve)\n- Zech McPhearso
+ n (Questionable)\n- Puka Nacua (Injured Reserve)\n- Daniel Rickert (Injure
+ d Reserve)\n- Keir Thomas II (Questionable)\n- Eddie Walls III (Injured Re
+ serve)\n- Jaylen Watson (Injured Reserve)\n- Jordan Whittington (Injured R
+ eserve)\n\nKansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
+  Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeu
+ du\n- Justin Fields\n- Noah Gray\n- Creed Humphrey\n- Emmett Johnson\n- Fr
+ ed Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore (Out)\n- Hun
+ ter Nourzad\n- Garrett Nussmeier (Out)\n- Pete Nygra\n- Jaydn Ott\n- Diego
+  Pounds (Out)\n- Rashee Rice\n- Jalen Royals (Questionable)\n- Trey Smith 
+ (Questionable)\n- Kingsley Suamataia\n- Kenneth Walker III (Out)\n- Justin
+  Watson\n- Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bassa\n- Nick 
+ Bolton\n- Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Mansoor Dela
+ ne\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n
+ - Marcus Harris (Out)\n- Jaden Hicks\n- Chris Jones\n- George Karlaftis\n-
+  Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- Chris Rol
+ and-Wallace\n- Melvin Smith Jr. (Out)\n- R Mason Thomas\n- Khyiris Tonga\n
+ - Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Araiza\n- Harriso
+ n Butker\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan D
+ owns (Injured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jim
+ my Holiday (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard
+  Smith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n- Tyquan Tho
+ rnton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletz
+ ko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเริ่ม: 
+ ศ. 4 ธ.ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
