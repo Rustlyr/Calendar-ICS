@@ -181,35 +181,18 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c-was-202611280453@r
- ustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261120T184701Z
-LAST-MODIFIED:20261120T184701Z
-DTSTART;TZID=Asia/Bangkok:20261128T115300
-DTEND;TZID=Asia/Bangkok:20261128T125300
-SUMMARY:Falcon 9 · USSF-380
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เลื่อนไป อา. 29 พ.ย. 11:39 น. (เว
- ลาไทย)\nเริ่ม: ส. 28 พ.ย. 11:53 น. (เวล
- าไทย)
-URL:https://x.com/i/broadcasts/2ybQqgpAAEJmBB
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261128T064701Z
-LAST-MODIFIED:20261128T064701Z
-DTSTART;TZID=Asia/Bangkok:20261129T113903
-DTEND;TZID=Asia/Bangkok:20261129T123903
+SEQUENCE:5
+DTSTAMP:20261128T174701Z
+LAST-MODIFIED:20261128T174701Z
+DTSTART;TZID=Asia/Bangkok:20261129T132645
+DTEND;TZID=Asia/Bangkok:20261129T142645
 SUMMARY:Falcon 9 · USSF-380
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=x
  pfmP-4EGIw\nhttps://www.youtube.com/watch?v=IwYSJ4ne7GM\nhttps://www.youtu
  be.com/watch?v=CLULlErcxF4\nhttps://x.com/i/broadcasts/2ybQqgpAAEJmBB\nเ
- ริ่ม: อา. 29 พ.ย. 11:39 น. (เวลาไทย)
+ ริ่ม: อา. 29 พ.ย. 13:26 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=xpfmP-4EGIw
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -225,12 +208,29 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c-was-202611290439@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261128T174701Z
+LAST-MODIFIED:20261128T174701Z
+DTSTART;TZID=Asia/Bangkok:20261129T113903
+DTEND;TZID=Asia/Bangkok:20261129T123903
+SUMMARY:Falcon 9 · USSF-380
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เลื่อนไป อา. 29 พ.ย. 13:26 น. (เว
+ ลาไทย)\nเริ่ม: อา. 29 พ.ย. 11:39 น. (เว
+ ลาไทย)
+URL:https://www.youtube.com/watch?v=xpfmP-4EGIw
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261126T114701Z
-LAST-MODIFIED:20261126T114701Z
-DTSTART;TZID=Asia/Bangkok:20261129T224700
-DTEND;TZID=Asia/Bangkok:20261129T234700
+SEQUENCE:9
+DTSTAMP:20261128T174701Z
+LAST-MODIFIED:20261128T174701Z
+DTSTART;TZID=Asia/Bangkok:20261129T224723
+DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=Y
