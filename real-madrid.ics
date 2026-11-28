@@ -642,16 +642,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882789@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261128T205001Z
-LAST-MODIFIED:20261128T205001Z
+SEQUENCE:12
+DTSTAMP:20261128T210501Z
+LAST-MODIFIED:20261128T210501Z
 DTSTART;TZID=Asia/Bangkok:20261129T030000
 DTEND;TZID=Asia/Bangkok:20261129T050000
 SUMMARY:Real Madrid - Alavés
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:LIVE : HT\n0-1\n\n1st Half 0-1\n\nGoals:\n22' Toni Martínez ·
-  Alavés\nเริ่ม: อา. 29 พ.ย. 03:00 น. (เวลาไ
- ทย)
+DESCRIPTION:LIVE : HT\n0-1\n\n1st Half 0-1\n2nd Half 0-0\n\nGoals:\n22' Ton
+ i Martínez · Alavés\nเริ่ม: อา. 29 พ.ย. 03:00 น. (
+ เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401882789
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
