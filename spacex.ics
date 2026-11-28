@@ -226,9 +226,9 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261128T174701Z
-LAST-MODIFIED:20261128T174701Z
+SEQUENCE:10
+DTSTAMP:20261128T184701Z
+LAST-MODIFIED:20261128T184701Z
 DTSTART;TZID=Asia/Bangkok:20261129T224723
 DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25
@@ -236,8 +236,9 @@ LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=Y
  LrybIli73I\nhttps://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-c
  ommercial-resupply-services-25-launch/\nhttps://x.com/i/broadcasts/2gqOaJV
- RyzQolq\nhttps://www.youtube.com/watch?v=wp27QzrSj1s\nเริ่ม: อ
- า. 29 พ.ย. 22:47 น. (เวลาไทย)
+ RyzQolq\nhttps://www.youtube.com/watch?v=qroRtpNHVFU\nhttps://www.youtube.
+ com/watch?v=wp27QzrSj1s\nเริ่ม: อา. 29 พ.ย. 22:47 น. (
+ เวลาไทย)
 URL:https://www.youtube.com/watch?v=YLrybIli73I
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
