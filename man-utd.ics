@@ -651,16 +651,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879226@rustlyr.github.io
-SEQUENCE:19
-DTSTAMP:20261128T164008Z
-LAST-MODIFIED:20261128T164008Z
+SEQUENCE:20
+DTSTAMP:20261128T164508Z
+LAST-MODIFIED:20261128T164508Z
 DTSTART;TZID=Asia/Bangkok:20261128T220000
 DTEND;TZID=Asia/Bangkok:20261129T000000
 SUMMARY:Manchester United - Brentford
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 82'\n0-2\n\n1st Half 0-2\n2nd Half 0-0\n\nGoals:\n19' Ca
- llum Wilson · Brentford\n32' Callum Wilson · Brentford\nเริ่ม:
-  ส. 28 พ.ย. 22:00 น. (เวลาไทย)
+DESCRIPTION:LIVE : 86'\n0-3\n\n1st Half 0-2\n2nd Half 0-1\n\nGoals:\n19' Ca
+ llum Wilson · Brentford\n32' Callum Wilson · Brentford\n82' Kristoffer A
+ jer · Brentford\nเริ่ม: ส. 28 พ.ย. 22:00 น. (เวล
+ าไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879226
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
