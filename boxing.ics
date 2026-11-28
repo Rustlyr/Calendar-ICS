@@ -169,16 +169,20 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7893@boxingscene.com
-SEQUENCE:7
-DTSTAMP:20261124T211707Z
-LAST-MODIFIED:20261124T211707Z
+SEQUENCE:8
+DTSTAMP:20261128T191705Z
+LAST-MODIFIED:20261128T191705Z
 DTSTART;TZID=Asia/Bangkok:20261212T080000
 DTEND;TZID=Asia/Bangkok:20261212T120000
 SUMMARY:Tyson Fury vs Anthony Joshua
 LOCATION:Principality Stadium\, Cardiff\, United Kingdom
-DESCRIPTION:LIVE : Netflix\n\n• Tyson Fury Vs. Anthony Joshua\n• Deonta
- y Wilder Vs. Martin Bakole\n• Frazer Clarke Vs. Joseph Parker\n• Da’
- Mazion Vanhouter Vs. Michael Essomba
+DESCRIPTION:LIVE : Netflix\n\n• Tyson Fury Vs. Anthony Joshua\n• Hayato
+  Tsutsumi Vs. Victor Pasillas\n• Joe Cordina Vs. Mauricio Lara\n• Deon
+ tay Wilder Vs. Martin Bakole\n• Moses Jolly Vs. Igor Adiel Macedo\n• C
+ ostantino "Costas" Nanga Vs. Lerrone Richards\n• Da’Mazion Vanhouter V
+ s. Michael Essomba\n• Reito Tsutsumi Vs. Muheeb Fazeldin\n• Mikie Tall
+ on Vs. Sean Bruce\n• Mohammed Alakel Vs. Rogger Rivera\n• Odel Kamara 
+ Vs. Patrik Matejcek\n• Roman Fury Vs. Adam Kolarik
 URL:https://www.boxingscene.com/events/tyson-fury-anthony-joshua
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -246,15 +250,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000044@boxingscene.com
-SEQUENCE:2
-DTSTAMP:20261115T055758Z
-LAST-MODIFIED:20261115T055758Z
+SEQUENCE:3
+DTSTAMP:20261128T191705Z
+LAST-MODIFIED:20261128T191705Z
 DTSTART;TZID=Asia/Bangkok:20261220T080000
 DTEND;TZID=Asia/Bangkok:20261220T120000
 SUMMARY:Devin Haney vs Liam Paro
 LOCATION:Chase Center\, San Francisco\, California
-DESCRIPTION:LIVE : DAZN\n\n• Devin Haney Vs. Liam Paro\n• Brian Norman 
- Jr. Vs. Abel Ramos
+DESCRIPTION:LIVE : DAZN\n\n• Devin Haney Vs. Liam Paro\n• Jesus Ramos V
+ s. Francis Hogan\n• Brian Norman Jr. Vs. Abel Ramos
 URL:https://www.boxingscene.com/events/devin-haney-vs-liam-paro
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
