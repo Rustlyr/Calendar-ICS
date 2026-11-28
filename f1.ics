@@ -1456,20 +1456,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-f1-2026-22-qf@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261128T193002Z
-LAST-MODIFIED:20261128T193002Z
+SEQUENCE:2
+DTSTAMP:20261128T234701Z
+LAST-MODIFIED:20261128T234701Z
 DTSTART;TZID=Asia/Bangkok:20261129T010000
 DTEND;TZID=Asia/Bangkok:20261129T020000
 SUMMARY:F1 QF (Qatar)
 LOCATION:Lusail International Circuit\, Lusail\, Qatar
-DESCRIPTION:P1 : George Russell\nP2 : Kimi Antonelli\nP3 : Lando Norris\nP4
-  : Oscar Piastri\nP5 : Isack Hadjar\nP6 : Max Verstappen\nP7 : Charles Lec
- lerc\nP8 : Arvid Lindblad\nP9 : Lewis Hamilton\nP10 : Liam Lawson\nP11 : O
- liver Bearman\nP12 : Pierre Gasly\nP13 : Gabriel Bortoleto\nP14 : Franco C
- olapinto\nP15 : Rafael Câmara\nP16 : Nico Hülkenberg\nP17 : Carlos Sainz
- \nP18 : Alexander Albon\nP19 : Fernando Alonso\nP20 : Lance Stroll\nP21 : 
- Valtteri Bottas\nP22 : Sergio Pérez
+DESCRIPTION:P1 : George Russell\nP2 : Andrea Kimi Antonelli\nP3 : Lando Nor
+ ris\nP4 : Oscar Piastri\nP5 : Isack Hadjar\nP6 : Max Verstappen\nP7 : Char
+ les Leclerc\nP8 : Arvid Lindblad\nP9 : Lewis Hamilton\nP10 : Liam Lawson\n
+ P11 : Oliver Bearman\nP12 : Pierre Gasly\nP13 : Gabriel Bortoleto\nP14 : F
+ ranco Colapinto\nP15 : Rafael Camara\nP16 : Nico Hülkenberg\nP17 : Carlos
+  Sainz\nP18 : Alexander Albon\nP19 : Fernando Alonso\nP20 : Lance Stroll\n
+ P21 : Valtteri Bottas\nP22 : Sergio Pérez
 URL:https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
