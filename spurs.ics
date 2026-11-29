@@ -518,15 +518,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910052@rustlyr.github.io
-SEQUENCE:35
-DTSTAMP:20261129T230007Z
-LAST-MODIFIED:20261129T230007Z
+SEQUENCE:36
+DTSTAMP:20261129T230501Z
+LAST-MODIFIED:20261129T230501Z
 DTSTART;TZID=Asia/Bangkok:20261130T040000
 DTEND;TZID=Asia/Bangkok:20261130T063000
 SUMMARY:San Antonio Spurs - Boston Celtics
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:LIVE : 11:37 - 4th\n96-88\n\nQ1 24-28\nQ2 36-31\nQ3 34-29\nQ4 2
- -0\nเริ่ม: จ. 30 พ.ย. 04:00 น. (เวลาไทย)
+DESCRIPTION:LIVE : 8:42 - 4th\n105-90\n\nQ1 24-28\nQ2 36-31\nQ3 34-29\nQ4 1
+ 1-2\nเริ่ม: จ. 30 พ.ย. 04:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game?gameId=401910052
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -611,24 +611,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401909451@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261129T204501Z
-LAST-MODIFIED:20261129T204501Z
+SEQUENCE:4
+DTSTAMP:20261129T230501Z
+LAST-MODIFIED:20261129T230501Z
 DTSTART;TZID=Asia/Bangkok:20261205T093000
 DTEND;TZID=Asia/Bangkok:20261205T120000
 SUMMARY:Dallas Mavericks - San Antonio Spurs
 LOCATION:American Airlines Center\, Dallas\, TX
 DESCRIPTION:Dallas Mavericks\n- Santi Aldama\n- Tarik Biberovic (Out)\n- Ma
  x Christie\n- Moussa Cisse\n- Walter Clayton Jr.\n- Sergio de Larrea (Out)
- \n- Cooper Flagg\n- Daniel Gafford\n- Jett Howard\n- Kyrie Irving (Day-To-
- Day)\n- Morez Johnson Jr.\n- Tobi Lawal (Out)\n- Dereck Lively II (Out)\n-
-  Naji Marshall\n- Caleb Martin (Day-To-Day)\n- Zaccharie Risacher\n- Marcu
- s Sasser\n- P.J. Washington\n\nSan Antonio Spurs\n- Harrison Barnes\n- Mal
- iq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aar
- on Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keld
- on Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Ja
- yden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wemban
- yama\nเริ่ม: ส. 5 ธ.ค. 09:30 น. (เวลาไทย)
+ \n- Cooper Flagg\n- Daniel Gafford\n- Jett Howard\n- Kyrie Irving\n- Morez
+  Johnson Jr.\n- Tobi Lawal (Out)\n- Dereck Lively II (Out)\n- Naji Marshal
+ l\n- Caleb Martin (Day-To-Day)\n- Zaccharie Risacher\n- Marcus Sasser\n- P
+ .J. Washington\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- C
+ arter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'
+ Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n-
+  David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintan
+ ce (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเร
+ ิ่ม: ส. 5 ธ.ค. 09:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
