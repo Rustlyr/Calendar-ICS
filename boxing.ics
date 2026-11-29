@@ -72,23 +72,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7926@boxingscene.com
-SEQUENCE:5
-DTSTAMP:20261129T152503Z
-LAST-MODIFIED:20261129T152503Z
+SEQUENCE:6
+DTSTAMP:20261129T153002Z
+LAST-MODIFIED:20261129T153002Z
 DTSTART;TZID=Asia/Bangkok:20261129T010000
 DTEND;TZID=Asia/Bangkok:20261129T050000
 SUMMARY:Agit Kabayel vs Nelson Hysa
 LOCATION:Merkur Spiel-Arena\, Düsseldorf\, Germany
 DESCRIPTION:LIVE : DAZN\n\n• Agit Kabayel Vs. Nelson Hysa\nSTATUS: W1 R2 
  TKO\n• Serkay Comart Vs. Willi Knorpp\nSTATUS: W1 R4 TKO\n• Granit Sha
- la Vs. Gunnar Kolbeinn Kristinsson\nSTATUS: W1 Technical Knockout\n• Gle
- b Bakshi Vs. Serhat Parlak\nSTATUS: W1 Technical Knockout\n• Simon Zache
- nhuber Vs. Alexander Rigas\nSTATUS: W1 Technical Knockout\n• Aloys Youmb
- i Vs. Artur Mann\n• Daniel Baer Vs. Arman Khudoyan\n• Charlie Senior V
- s. James Chereji\n• Kevin Saszik Vs. Patrick Korte\nSTATUS: W1 R2 TKO\n
- • Arbnor Jashari Vs. Yoel Rivas Perez\n• Ozan Karadogan Vs. Max Schult
- z\nSTATUS: W2 R4 TKO\n• Ayman Oudriss Vs. Antonio Fechner\nSTATUS: W1 R6
-  TKO
+ la Vs. Gunnar Kolbeinn Kristinsson\nSTATUS: W1 R8 KO\n• Gleb Bakshi Vs. 
+ Serhat Parlak\nSTATUS: W1 Unanimous Decision\n• Simon Zachenhuber Vs. Al
+ exander Rigas\nSTATUS: W1 R7 TKO\n• Aloys Youmbi Vs. Artur Mann\nSTATUS:
+  W1 R9 TKO\n• Daniel Baer Vs. Arman Khudoyan\nSTATUS: W1 Unanimous Decis
+ ion\n• Charlie Senior Vs. James Chereji\n• Kevin Saszik Vs. Patrick Ko
+ rte\nSTATUS: W1 R2 TKO\n• Arbnor Jashari Vs. Yoel Rivas Perez\nSTATUS: W
+ 1 R2 KO\n• Ozan Karadogan Vs. Max Schultz\nSTATUS: W2 R4 TKO\n• Ayman 
+ Oudriss Vs. Antonio Fechner\nSTATUS: W1 Majority Decision
 URL:https://www.boxingscene.com/events/agit-kabayel-nelson-hysa
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
