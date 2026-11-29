@@ -552,9 +552,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910066@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261128T234701Z
-LAST-MODIFIED:20261128T234701Z
+SEQUENCE:12
+DTSTAMP:20261129T024702Z
+LAST-MODIFIED:20261129T024702Z
 DTSTART;TZID=Asia/Bangkok:20261201T080000
 DTEND;TZID=Asia/Bangkok:20261201T103000
 SUMMARY:Milwaukee Bucks - San Antonio Spurs
@@ -563,13 +563,13 @@ DESCRIPTION:Milwaukee Bucks\n- Nate Ament\n- Brayden Burries\n- Ousmane Die
  ng\n- AJ Green\n- Tyler Herro (Out)\n- Kasparas Jakucionis (Out)\n- Jaime 
  Jaquez Jr. (Out)\n- Kam Jones\n- Kyle Kuzma (Out)\n- Caris LeVert\n- Bogol
  jub Markovic\n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sims\
- n- Gary Trent Jr.\n- Myles Turner\n- Kel'el Ware\n\nSan Antonio Spurs\n- H
- arrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian
-  Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias
-  Harris (Out)\n- Keldon Johnson (Day-To-Day)\n- David Jones Garcia\n- Luke
-  Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.
- \n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: อ. 1 ธ.ค. 0
- 8:00 น. (เวลาไทย)
+ n- Gary Trent Jr.\n- Myles Turner (Day-To-Day)\n- Kel'el Ware\n\nSan Anton
+ io Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Cas
+ tle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Har
+ per\n- Tobias Harris (Out)\n- Keldon Johnson (Day-To-Day)\n- David Jones G
+ arcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Ta
+ rris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: อ.
+  1 ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
