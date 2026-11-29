@@ -518,14 +518,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910052@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261129T212507Z
-LAST-MODIFIED:20261129T212507Z
+SEQUENCE:17
+DTSTAMP:20261129T213001Z
+LAST-MODIFIED:20261129T213001Z
 DTSTART;TZID=Asia/Bangkok:20261130T040000
 DTEND;TZID=Asia/Bangkok:20261130T063000
 SUMMARY:San Antonio Spurs - Boston Celtics
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:LIVE : 6:03 - 1st\n11-17\n\nQ1 11-17\nเริ่ม: จ. 30 
+DESCRIPTION:LIVE : 4:04 - 1st\n14-19\n\nQ1 14-19\nเริ่ม: จ. 30 
  พ.ย. 04:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game?gameId=401910052
 STATUS:CONFIRMED
@@ -577,9 +577,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910088@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261129T212507Z
-LAST-MODIFIED:20261129T212507Z
+SEQUENCE:13
+DTSTAMP:20261129T213001Z
+LAST-MODIFIED:20261129T213001Z
 DTSTART;TZID=Asia/Bangkok:20261203T080000
 DTEND;TZID=Asia/Bangkok:20261203T103000
 SUMMARY:San Antonio Spurs - Toronto Raptors
@@ -592,9 +592,9 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  ors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barrett (Out)\n- Jamison Batt
  le\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\n- Trayce Jackson-Davis
  \n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin McCullar Jr.\n- Collin M
- urray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley (Day-To-Day)\n- Jamal Sh
- ead\n- Malachi Smith\n- Ja'Kobe Walter\nเริ่ม: พฤ. 3 ธ.ค
- . 08:00 น. (เวลาไทย)
+ urray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley\n- Jamal Shead\n- Malach
+ i Smith\n- Ja'Kobe Walter\nเริ่ม: พฤ. 3 ธ.ค. 08:00 น. 
+ (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
