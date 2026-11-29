@@ -84,17 +84,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261128T234701Z
-LAST-MODIFIED:20261128T234701Z
+SEQUENCE:9
+DTSTAMP:20261129T054701Z
+LAST-MODIFIED:20261129T054701Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Magomedov
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
-DESCRIPTION:Prelims\n\n• Rębecki VS Brener\n\n• Hussein VS Sosa\n\n•
-  Rodrigues VS Letho Duclos\n\n• Andrusca VS Osmanli\n\n• Tulio VS Park
- \n\n• Satybaldiev VS Gnizditskiy\n\n• Silva VS Filho\n\n• Riley VS S
- antos\n\nMain Card\n\n• Tuchalov VS Cutelaba\n\n• Santos VS Abdullaev\
+DESCRIPTION:Prelims\n\n• Rębecki VS Brener\n\n• Riley VS Santos\n\n•
+  Hussein VS Sosa\n\n• Rodrigues VS Letho Duclos\n\n• Andrusca VS Osman
+ li\n\n• Tulio VS Park\n\n• Satybaldiev VS Gnizditskiy\n\n• Silva VS 
+ Filho\n\nMain Card\n\n• Tuchalov VS Cutelaba\n\n• Santos VS Abdullaev\
  n\n• Chokheli VS Dulatov\n\n• Spivac VS Pinto\n\n• Machado Garry VS 
  Amosov\n\n• Adesanya VS Magomedov\nเริ่ม: ส. 5 ธ.ค. 22:0
  0 น. (เวลาไทย)
