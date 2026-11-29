@@ -518,14 +518,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910052@rustlyr.github.io
-SEQUENCE:33
-DTSTAMP:20261129T225007Z
-LAST-MODIFIED:20261129T225007Z
+SEQUENCE:34
+DTSTAMP:20261129T225507Z
+LAST-MODIFIED:20261129T225507Z
 DTSTART;TZID=Asia/Bangkok:20261130T040000
 DTEND;TZID=Asia/Bangkok:20261130T063000
 SUMMARY:San Antonio Spurs - Boston Celtics
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:LIVE : 1:53 - 3rd\n87-78\n\nQ1 24-28\nQ2 36-31\nQ3 27-19\nเ
+DESCRIPTION:LIVE : 43.5 - 3rd\n91-85\n\nQ1 24-28\nQ2 36-31\nQ3 31-26\nเ
  ริ่ม: จ. 30 พ.ย. 04:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game?gameId=401910052
 STATUS:CONFIRMED
@@ -543,24 +543,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910066@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261129T225007Z
-LAST-MODIFIED:20261129T225007Z
+SEQUENCE:17
+DTSTAMP:20261129T225507Z
+LAST-MODIFIED:20261129T225507Z
 DTSTART;TZID=Asia/Bangkok:20261201T080000
 DTEND;TZID=Asia/Bangkok:20261201T103000
 SUMMARY:Milwaukee Bucks - San Antonio Spurs
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 DESCRIPTION:Milwaukee Bucks\n- Nate Ament\n- Brayden Burries\n- Ousmane Die
- ng\n- AJ Green\n- Tyler Herro\n- Kasparas Jakucionis (Day-To-Day)\n- Jaime
-  Jaquez Jr. (Day-To-Day)\n- Kam Jones\n- Kyle Kuzma (Day-To-Day)\n- Caris 
- LeVert\n- Bogoljub Markovic\n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n
- - Jericho Sims\n- Gary Trent Jr.\n- Myles Turner (Out)\n- Kel'el Ware\n\nS
- an Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Ste
- phon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- D
- ylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- David Jones Garcia
- \n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris 
- Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: อ. 1 
- ธ.ค. 08:00 น. (เวลาไทย)
+ ng\n- AJ Green\n- Tyler Herro\n- Kasparas Jakucionis\n- Jaime Jaquez Jr. (
+ Day-To-Day)\n- Kam Jones\n- Kyle Kuzma (Day-To-Day)\n- Caris LeVert\n- Bog
+ oljub Markovic\n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sim
+ s\n- Gary Trent Jr.\n- Myles Turner (Out)\n- Kel'el Ware\n\nSan Antonio Sp
+ urs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n
+ - Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n
+ - Tobias Harris (Out)\n- Keldon Johnson\n- David Jones Garcia\n- Luke Korn
+ et\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- D
+ evin Vassell\n- Victor Wembanyama\nเริ่ม: อ. 1 ธ.ค. 08:00 
+ น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
