@@ -210,20 +210,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261130T054701Z
-LAST-MODIFIED:20261130T054701Z
+SEQUENCE:10
+DTSTAMP:20261130T074701Z
+LAST-MODIFIED:20261130T074701Z
 DTSTART;TZID=Asia/Bangkok:20261130T112205
 DTEND;TZID=Asia/Bangkok:20261130T122205
 SUMMARY:Falcon 9 · USSF-380
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=6
- l2g2CgK1nM\nhttps://www.youtube.com/watch?v=IwYSJ4ne7GM\nhttps://www.youtu
- be.com/watch?v=CLULlErcxF4\nhttps://x.com/i/broadcasts/2ybQqgpAAEJmBB\nเ
- ริ่ม: จ. 30 พ.ย. 11:22 น. (เวลาไทย)
+DESCRIPTION:ผล: ปล่อยสำเร็จ\nถ่ายทอ
+ ดสด:\nhttps://www.youtube.com/watch?v=6l2g2CgK1nM\nhttps://www.youtu
+ be.com/watch?v=IwYSJ4ne7GM\nhttps://x.com/i/broadcasts/2ybQqgpAAEJmBB
 URL:https://www.youtube.com/watch?v=6l2g2CgK1nM
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · USSF-380
