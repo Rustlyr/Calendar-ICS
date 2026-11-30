@@ -182,9 +182,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261130T204701Z
-LAST-MODIFIED:20261130T204701Z
+SEQUENCE:6
+DTSTAMP:20261130T214701Z
+LAST-MODIFIED:20261130T214701Z
 DTSTART;TZID=Asia/Bangkok:20261129T224723
 DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
@@ -192,11 +192,12 @@ LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
- จ\nผล: ปล่อยสำเร็จ\nถ่ายทอดส
- ด:\nhttps://www.youtube.com/watch?v=p60kliiJUTs\nhttps://plus.nasa.gov/s
- cheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-laun
- ch/\nhttps://x.com/i/broadcasts/2gqOaJVRyzQolq\nhttps://www.youtube.com/wa
- tch?v=qroRtpNHVFU\nhttps://www.youtube.com/watch?v=wp27QzrSj1s
+ จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
+ ำเร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/wat
+ ch?v=p60kliiJUTs\nhttps://plus.nasa.gov/scheduled-video/nasas-northrop-gru
+ mman-commercial-resupply-services-25-launch/\nhttps://x.com/i/broadcasts/2
+ gqOaJVRyzQolq\nhttps://www.youtube.com/watch?v=qroRtpNHVFU\nhttps://www.yo
+ utube.com/watch?v=wp27QzrSj1s
 URL:https://www.youtube.com/watch?v=p60kliiJUTs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
