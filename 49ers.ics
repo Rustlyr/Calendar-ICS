@@ -268,14 +268,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873091@rustlyr.github.io
-SEQUENCE:53
-DTSTAMP:20261130T000502Z
-LAST-MODIFIED:20261130T000502Z
+SEQUENCE:54
+DTSTAMP:20261130T001001Z
+LAST-MODIFIED:20261130T001001Z
 DTSTART;TZID=Asia/Bangkok:20261130T042500
 DTEND;TZID=Asia/Bangkok:20261130T074000
 SUMMARY:San Francisco 49ers - Seattle Seahawks
 LOCATION:Levi's Stadium\, Santa Clara\, CA
-DESCRIPTION:LIVE : 9:28 - 4th\n17-17\n\nQ1 3-0\nQ2 0-17\nQ3 7-0\nQ4 7-0\n
+DESCRIPTION:LIVE : 5:43 - 4th\n17-17\n\nQ1 3-0\nQ2 0-17\nQ3 7-0\nQ4 7-0\n
  เริ่ม: จ. 30 พ.ย. 04:25 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game?gameId=401873091
 STATUS:CONFIRMED
@@ -293,9 +293,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873095@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261129T235007Z
-LAST-MODIFIED:20261129T235007Z
+SEQUENCE:10
+DTSTAMP:20261130T001001Z
+LAST-MODIFIED:20261130T001001Z
 DTSTART;TZID=Asia/Bangkok:20261207T010000
 DTEND;TZID=Asia/Bangkok:20261207T041500
 SUMMARY:New York Giants - San Francisco 49ers
@@ -326,24 +326,25 @@ DESCRIPTION:New York Giants\n- Dalen Cambre\n- J.C. Davis (Out)\n- Greg Des
  el\n- Connor Colby\n- Jacob Cowing\n- Enrique Cruz Jr. (Out)\n- Mike Evans
  \n- Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jones\n- Kyle Ju
  szczyk\n- George Kittle\n- Vederian Lowe\n- Christian McCaffrey\n- Jarrett
-  Patterson\n- Austen Pleasants\n- Dominick Puni\n- Brock Purdy (Out)\n- De
- marcus Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr.\n- Jordan Watkins (Ou
- t)\n- Trent Williams\n- Brayden Willis\n- Carver Willis\n- Nick Bosa\n- Ji
- 'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gi
- fford\n- Jalen Graham\n- Renardo Green (Questionable)\n- Dre Greenlaw\n- R
- omello Height\n- Nate Hobbs\n- Khalid Kareem (Out)\n- Deommodore Lenoir\n-
-  Malik Mustapha\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Ephes
- ians Prysock (Out)\n- Marques Sigle\n- Upton Stout\n- James Thompson Jr.\n
- - Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- C.J. West\n- Keion W
- hite\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon Weeks\n- 
- Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injured Reserve)\n- 
- Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gracen Halton
-  (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Christian Kirk (I
- njured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton McKivitz (Injur
- ed Reserve)\n- Sam Okuayinonu (Injured Reserve)\n- Ricky Pearsall (Injured
-  Reserve)\n- De'Zhaun Stribling (Injured Reserve)\n- Jake Tonges (Injured 
- Reserve)\n- Brett Toth (Questionable)\n- Nick Zakelj (Injured Reserve)\n
- เริ่ม: จ. 7 ธ.ค. 01:00 น. (เวลาไทย)
+  Patterson\n- Austen Pleasants\n- Dominick Puni (Questionable)\n- Brock Pu
+ rdy (Out)\n- Demarcus Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr.\n- Jor
+ dan Watkins (Out)\n- Trent Williams\n- Brayden Willis\n- Carver Willis\n- 
+ Nick Bosa\n- Ji'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Du
+ gger\n- Luke Gifford\n- Jalen Graham\n- Renardo Green (Questionable)\n- Dr
+ e Greenlaw\n- Romello Height\n- Nate Hobbs\n- Khalid Kareem (Out)\n- Deomm
+ odore Lenoir\n- Malik Mustapha\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Oko
+ ronkwo\n- Ephesians Prysock (Out)\n- Marques Sigle\n- Upton Stout\n- James
+  Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- C.J. 
+ West\n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n
+ - Jon Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injur
+ ed Reserve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n
+ - Gracen Halton (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Ch
+ ristian Kirk (Injured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton 
+ McKivitz (Injured Reserve)\n- Sam Okuayinonu (Injured Reserve)\n- Ricky Pe
+ arsall (Injured Reserve)\n- De'Zhaun Stribling (Injured Reserve)\n- Jake T
+ onges (Injured Reserve)\n- Brett Toth (Questionable)\n- Nick Zakelj (Injur
+ ed Reserve)\nเริ่ม: จ. 7 ธ.ค. 01:00 น. (เวลาไ
+ ทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
