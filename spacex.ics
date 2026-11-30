@@ -181,6 +181,34 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261130T104701Z
+LAST-MODIFIED:20261130T104701Z
+DTSTART;TZID=Asia/Bangkok:20261129T224723
+DTEND;TZID=Asia/Bangkok:20261129T234723
+SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
+LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
+DESCRIPTION:ผล: ปล่อยสำเร็จ\nถ่ายทอ
+ ดสด:\nhttps://www.youtube.com/watch?v=p60kliiJUTs\nhttps://plus.nasa
+ .gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-2
+ 5-launch/\nhttps://x.com/i/broadcasts/2gqOaJVRyzQolq\nhttps://www.youtube.
+ com/watch?v=qroRtpNHVFU\nhttps://www.youtube.com/watch?v=wp27QzrSj1s
+URL:https://www.youtube.com/watch?v=p60kliiJUTs
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c@rustlyr.github.io
 SEQUENCE:10
 DTSTAMP:20261130T074701Z
