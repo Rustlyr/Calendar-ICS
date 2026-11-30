@@ -182,20 +182,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261130T184701Z
-LAST-MODIFIED:20261130T184701Z
+SEQUENCE:4
+DTSTAMP:20261130T194701Z
+LAST-MODIFIED:20261130T194701Z
 DTSTART;TZID=Asia/Bangkok:20261129T224723
 DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
- ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttps://w
- ww.youtube.com/watch?v=p60kliiJUTs\nhttps://plus.nasa.gov/scheduled-video/
- nasas-northrop-grumman-commercial-resupply-services-25-launch/\nhttps://x.
- com/i/broadcasts/2gqOaJVRyzQolq\nhttps://www.youtube.com/watch?v=qroRtpNHV
- FU\nhttps://www.youtube.com/watch?v=wp27QzrSj1s
+ ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
+ จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=p60klii
+ JUTs\nhttps://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commerc
+ ial-resupply-services-25-launch/\nhttps://x.com/i/broadcasts/2gqOaJVRyzQol
+ q\nhttps://www.youtube.com/watch?v=qroRtpNHVFU\nhttps://www.youtube.com/wa
+ tch?v=wp27QzrSj1s
 URL:https://www.youtube.com/watch?v=p60kliiJUTs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -238,15 +239,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261123T164701Z
-LAST-MODIFIED:20261123T164701Z
+SEQUENCE:1
+DTSTAMP:20261130T194701Z
+LAST-MODIFIED:20261130T194701Z
 DTSTART;TZID=Asia/Bangkok:20261203T033000
 DTEND;TZID=Asia/Bangkok:20261203T043000
 SUMMARY:Falcon 9 · NROL-132
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เริ่ม: พฤ. 3 ธ.ค. 03:30 น. (เวลาไ
+DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2kEmZg
+ yAnXEyJk\nเริ่ม: พฤ. 3 ธ.ค. 03:30 น. (เวลาไ
  ทย)
+URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
