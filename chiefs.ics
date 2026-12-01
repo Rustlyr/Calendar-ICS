@@ -293,9 +293,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873096@rustlyr.github.io
-SEQUENCE:18
-DTSTAMP:20261201T124701Z
-LAST-MODIFIED:20261201T124701Z
+SEQUENCE:19
+DTSTAMP:20261201T164701Z
+LAST-MODIFIED:20261201T164701Z
 DTSTART;TZID=Asia/Bangkok:20261204T081500
 DTEND;TZID=Asia/Bangkok:20261204T113000
 SUMMARY:Los Angeles Rams - Kansas City Chiefs
@@ -335,13 +335,13 @@ DESCRIPTION:Los Angeles Rams\n- Tutu Atwell\n- Steve Avila (Questionable)\n
  ld\n- Omarr Norman-Lott (Questionable)\n- Xavier Nwankpa\n- Chris Roland-W
  allace\n- Melvin Smith Jr.\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tran
  quill\n- Nohl Williams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker\n-
-  James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injur
- ed Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday 
- (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smith (Inj
- ured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n- Tyquan Thornton (Inju
- red Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko (Injured
-  Reserve)\n- Jared Wiley (Injured Reserve)\nเริ่ม: ศ. 4 ธ.
- ค. 08:15 น. (เวลาไทย)
+  Justin Tucker\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- E
+ than Downs (Injured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\
+ n- Jimmy Holiday (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Br
+ ashard Smith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n- Tyqu
+ an Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt 
+ Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเริ่
+ ม: ศ. 4 ธ.ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
