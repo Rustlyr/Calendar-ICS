@@ -543,25 +543,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910066@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261201T004502Z
-LAST-MODIFIED:20261201T004502Z
+SEQUENCE:21
+DTSTAMP:20261201T011502Z
+LAST-MODIFIED:20261201T011502Z
 DTSTART;TZID=Asia/Bangkok:20261201T080000
 DTEND;TZID=Asia/Bangkok:20261201T103000
 SUMMARY:Milwaukee Bucks - San Antonio Spurs
 LOCATION:Fiserv Forum\, Milwaukee\, WI
-DESCRIPTION:Milwaukee Bucks\n- Nate Ament\n- Brayden Burries\n- Ousmane Die
- ng\n- AJ Green\n- Tyler Herro\n- Kasparas Jakucionis (Out)\n- Jaime Jaquez
-  Jr. (Out)\n- Kam Jones\n- Kyle Kuzma\n- Caris LeVert\n- Bogoljub Markovic
- \n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sims\n- Gary Tren
- t Jr.\n- Myles Turner (Out)\n- Kel'el Ware\n\nSan Antonio Spurs\n- Harriso
- n Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champ
- agnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper (Out)\n- Tobias
-  Harris (Out)\n- Keldon Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jo
- rdan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vas
- sell\n- Victor Wembanyama (Out)\nเริ่ม: อ. 1 ธ.ค. 08:00 
- น. (เวลาไทย)
-URL:https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks
+DESCRIPTION:LIVE : 9:22 - 1st\n12-5\n\nQ1 12-5\nเริ่ม: อ. 1 ธ
+ .ค. 08:00 น. (เวลาไทย)
+URL:https://www.espn.com/nba/game?gameId=401910066
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
