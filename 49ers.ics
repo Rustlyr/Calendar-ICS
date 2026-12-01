@@ -293,9 +293,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873095@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261201T134701Z
-LAST-MODIFIED:20261201T134701Z
+SEQUENCE:17
+DTSTAMP:20261201T164701Z
+LAST-MODIFIED:20261201T164701Z
 DTSTART;TZID=Asia/Bangkok:20261207T010000
 DTEND;TZID=Asia/Bangkok:20261207T041500
 SUMMARY:New York Giants - San Francisco 49ers
@@ -312,39 +312,39 @@ DESCRIPTION:New York Giants\n- Dalen Cambre\n- J.C. Davis\n- Greg Desrosier
   (Questionable)\n- Malik Harrison\n- Jevon Holland\n- Colton Hood (Questio
  nable)\n- Bobby Jamison-Travis\n- Nic Jones\n- Jack Kelly\n- Raheem Layne\
  n- Dean Lowry\n- Micah McFadden\n- Tyler Nubin (Questionable)\n- CJ Okoye\
- n- Dru Phillips (Questionable)\n- Jason Pinnock\n- DJ Reader\n- Arvell Ree
- se\n- Dawuane Smoot\n- Kayvon Thibodeaux\n- Tavierre Thomas\n- Ar'Darius W
- ashington\n- Ben Mann\n- Jordan Stout\n- Dominic Zvada\n- Paulson Adebo\n-
-  Calvin Austin III (Injured Reserve)\n- Jarrick Bernard-Converse (Injured 
- Reserve)\n- Braxton Berrios (Injured Reserve)\n- Korie Black (Injured Rese
- rve)\n- Brian Burns (Injured Reserve)\n- Jaxson Dart (Injured Reserve)\n- 
- Thaddeus Dixon (Injured Reserve)\n- Tremaine Edmunds (Injured Reserve)\n- 
- Chauncey Golston (Injured Reserve)\n- DJ James (Questionable)\n- Francis M
- auigoa (Questionable)\n- Greg Newsome II (Injured Reserve)\n- Gunner Olsze
- wski (Injured Reserve)\n- Rico Payton (Injured Reserve)\n- Roy Robertson-H
- arris (Injured Reserve)\n\nSan Francisco 49ers\n- Keenan Allen\n- Kaelon B
- lack\n- Jake Brendel\n- Connor Colby\n- Jacob Cowing\n- Enrique Cruz Jr.\n
- - Mike Evans\n- Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jone
- s\n- Kyle Juszczyk\n- George Kittle\n- Vederian Lowe\n- Christian McCaffre
- y\n- Jarrett Patterson\n- Austen Pleasants\n- Dominick Puni (Doubtful)\n- 
- Brock Purdy (Questionable)\n- Demarcus Robinson\n- Kurtis Rourke\n- Deebo 
- Samuel Sr. (Questionable)\n- Jordan Watkins (Questionable)\n- Trent Willia
- ms\n- Brayden Willis\n- Carver Willis\n- Nick Bosa\n- Ji'Ayir Brown\n- DeF
- orest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gifford\n- Jalen Gra
- ham\n- Renardo Green (Questionable)\n- Dre Greenlaw\n- Romello Height\n- N
- ate Hobbs\n- Khalid Kareem\n- Deommodore Lenoir\n- Malik Mustapha\n- Siran
-  Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Ephesians Prysock\n- Marques 
- Sigle\n- Upton Stout\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret W
- allow\n- Fred Warner\n- C.J. West\n- Keion White\n- Mykel Williams\n- Eddy
-  Pineiro\n- Corliss Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserv
- e)\n- Andrew Farmer II (Injured Reserve)\n- Darrick Forrest (Injured Reser
- ve)\n- Isaac Guerendo (Out)\n- Gracen Halton (Injured Reserve)\n- Mikail K
- amara (Injured Reserve)\n- Christian Kirk (Injured Reserve)\n- Nick Martin
-  (Injured Reserve)\n- Colton McKivitz (Injured Reserve)\n- Sam Okuayinonu 
- (Injured Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Striblin
- g (Injured Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Questi
- onable)\n- Nick Zakelj (Injured Reserve)\nเริ่ม: จ. 7 ธ.ค.
-  01:00 น. (เวลาไทย)
+ n- Dru Phillips (Questionable)\n- DJ Reader\n- Arvell Reese\n- Dawuane Smo
+ ot\n- Kayvon Thibodeaux\n- Tavierre Thomas\n- Ar'Darius Washington\n- Ben 
+ Mann\n- Jordan Stout\n- Dominic Zvada\n- Paulson Adebo\n- Calvin Austin II
+ I (Injured Reserve)\n- Jarrick Bernard-Converse (Injured Reserve)\n- Braxt
+ on Berrios (Injured Reserve)\n- Korie Black (Injured Reserve)\n- Brian Bur
+ ns (Injured Reserve)\n- Jaxson Dart (Injured Reserve)\n- Thaddeus Dixon (I
+ njured Reserve)\n- Tremaine Edmunds (Injured Reserve)\n- Chauncey Golston 
+ (Injured Reserve)\n- DJ James (Questionable)\n- Francis Mauigoa (Questiona
+ ble)\n- Greg Newsome II (Injured Reserve)\n- Gunner Olszewski (Injured Res
+ erve)\n- Rico Payton (Injured Reserve)\n- Roy Robertson-Harris (Injured Re
+ serve)\n\nSan Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Bren
+ del\n- Connor Colby\n- Jacob Cowing\n- Enrique Cruz Jr.\n- Mike Evans\n- L
+ uke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jones\n- Kyle Juszczy
+ k\n- George Kittle\n- Vederian Lowe\n- Christian McCaffrey\n- Jarrett Patt
+ erson\n- Austen Pleasants\n- Dominick Puni (Doubtful)\n- Brock Purdy (Ques
+ tionable)\n- Demarcus Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr. (Quest
+ ionable)\n- Jordan Watkins (Questionable)\n- Trent Williams\n- Brayden Wil
+ lis\n- Carver Willis\n- Nick Bosa\n- Ji'Ayir Brown\n- DeForest Buckner\n- 
+ Ashtyn Davis\n- Jaden Dugger\n- Luke Gifford\n- Jalen Graham\n- Renardo Gr
+ een (Questionable)\n- Dre Greenlaw\n- Romello Height\n- Nate Hobbs\n- Khal
+ id Kareem\n- Deommodore Lenoir\n- Malik Mustapha\n- Siran Neal\n- Osa Odig
+ hizuwa\n- Ogbo Okoronkwo\n- Ephesians Prysock\n- Marques Sigle\n- Upton St
+ out\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred War
+ ner\n- C.J. West\n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corli
+ ss Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Farm
+ er II (Injured Reserve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Guer
+ endo (Out)\n- Gracen Halton (Injured Reserve)\n- Mikail Kamara (Injured Re
+ serve)\n- Christian Kirk (Injured Reserve)\n- Nick Martin (Injured Reserve
+ )\n- Colton McKivitz (Injured Reserve)\n- Sam Okuayinonu (Injured Reserve)
+ \n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribling (Injured Reserv
+ e)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Questionable)\n- Nick Z
+ akelj (Injured Reserve)\nเริ่ม: จ. 7 ธ.ค. 01:00 น. (เ
+ วลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
