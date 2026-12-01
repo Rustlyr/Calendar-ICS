@@ -568,24 +568,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910088@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261201T004502Z
-LAST-MODIFIED:20261201T004502Z
+SEQUENCE:17
+DTSTAMP:20261201T044701Z
+LAST-MODIFIED:20261201T044701Z
 DTSTART;TZID=Asia/Bangkok:20261203T080000
 DTEND;TZID=Asia/Bangkok:20261203T103000
 SUMMARY:San Antonio Spurs - Toronto Raptors
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gi
- llespie\n- Dylan Harper (Out)\n- Tobias Harris (Out)\n- Keldon Johnson\n- 
- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintanc
- e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Out)\n\n
- Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barrett (Out)\n- 
- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves (Day-To-Day
- )\n- Trayce Jackson-Davis\n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin
-  McCullar Jr.\n- Collin Murray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley
- \n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\nเริ่ม: พ
- ฤ. 3 ธ.ค. 08:00 น. (เวลาไทย)
+ llespie\n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon John
+ son\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qu
+ aintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (D
+ ay-To-Day)\n\nToronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Bar
+ rett (Out)\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Grav
+ es (Day-To-Day)\n- Trayce Jackson-Davis\n- Kawhi Leonard (Out)\n- Alijah M
+ artin\n- Kevin McCullar Jr.\n- Collin Murray-Boyles\n- Jakob Poeltl\n- Imm
+ anuel Quickley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\nเร
+ ิ่ม: พฤ. 3 ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -602,9 +602,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401909451@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261201T004502Z
-LAST-MODIFIED:20261201T004502Z
+SEQUENCE:9
+DTSTAMP:20261201T044701Z
+LAST-MODIFIED:20261201T044701Z
 DTSTART;TZID=Asia/Bangkok:20261205T093000
 DTEND;TZID=Asia/Bangkok:20261205T120000
 SUMMARY:Dallas Mavericks - San Antonio Spurs
@@ -613,13 +613,14 @@ DESCRIPTION:Dallas Mavericks\n- Santi Aldama\n- Tarik Biberovic (Out)\n- Ma
  x Christie\n- Moussa Cisse\n- Walter Clayton Jr.\n- Sergio de Larrea (Out)
  \n- Cooper Flagg\n- Daniel Gafford\n- Jett Howard\n- Kyrie Irving\n- Morez
   Johnson Jr.\n- Tobi Lawal (Out)\n- Dereck Lively II (Out)\n- Naji Marshal
- l\n- Caleb Martin (Out)\n- Zaccharie Risacher\n- Marcus Sasser\n- P.J. Was
- hington\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
- ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gi
- llespie\n- Dylan Harper (Out)\n- Tobias Harris (Out)\n- Keldon Johnson\n- 
- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintanc
- e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Out)\n
- เริ่ม: ส. 5 ธ.ค. 09:30 น. (เวลาไทย)
+ l\n- Caleb Martin (Day-To-Day)\n- Zaccharie Risacher\n- Marcus Sasser\n- P
+ .J. Washington\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- C
+ arter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'
+ Kobi Gillespie\n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keld
+ on Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Ja
+ yden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wemban
+ yama (Day-To-Day)\nเริ่ม: ส. 5 ธ.ค. 09:30 น. (เวล
+ าไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
