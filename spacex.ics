@@ -182,9 +182,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:15
-DTSTAMP:20261201T064702Z
-LAST-MODIFIED:20261201T064702Z
+SEQUENCE:16
+DTSTAMP:20261201T074701Z
+LAST-MODIFIED:20261201T074701Z
 DTSTART;TZID=Asia/Bangkok:20261129T224723
 DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
@@ -198,11 +198,12 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
  อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
- ล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttp
- s://www.youtube.com/watch?v=p60kliiJUTs\nhttps://plus.nasa.gov/scheduled-v
- ideo/nasas-northrop-grumman-commercial-resupply-services-25-launch/\nhttps
- ://x.com/i/broadcasts/2gqOaJVRyzQolq\nhttps://www.youtube.com/watch?v=qroR
- tpNHVFU\nhttps://www.youtube.com/watch?v=wp27QzrSj1s
+ ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
+ ร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=p
+ 60kliiJUTs\nhttps://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-c
+ ommercial-resupply-services-25-launch/\nhttps://x.com/i/broadcasts/2gqOaJV
+ RyzQolq\nhttps://www.youtube.com/watch?v=qroRtpNHVFU\nhttps://www.youtube.
+ com/watch?v=wp27QzrSj1s
 URL:https://www.youtube.com/watch?v=p60kliiJUTs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -219,18 +220,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261201T064702Z
-LAST-MODIFIED:20261201T064702Z
+SEQUENCE:14
+DTSTAMP:20261201T074701Z
+LAST-MODIFIED:20261201T074701Z
 DTSTART;TZID=Asia/Bangkok:20261130T112205
 DTEND;TZID=Asia/Bangkok:20261130T122205
 SUMMARY:Falcon 9 · USSF-380
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
- ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttps://w
- ww.youtube.com/watch?v=6l2g2CgK1nM\nhttps://www.youtube.com/watch?v=IwYSJ4
- ne7GM\nhttps://x.com/i/broadcasts/2ybQqgpAAEJmBB
+ ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
+ จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=6l2g2Cg
+ K1nM\nhttps://www.youtube.com/watch?v=IwYSJ4ne7GM\nhttps://x.com/i/broadca
+ sts/2ybQqgpAAEJmBB
 URL:https://www.youtube.com/watch?v=6l2g2CgK1nM
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
