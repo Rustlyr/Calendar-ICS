@@ -182,9 +182,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261201T004701Z
-LAST-MODIFIED:20261201T004701Z
+SEQUENCE:10
+DTSTAMP:20261201T014702Z
+LAST-MODIFIED:20261201T014702Z
 DTSTART;TZID=Asia/Bangkok:20261129T224723
 DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
@@ -195,11 +195,11 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
- ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=p60kliiJUTs\
- nhttps://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-r
- esupply-services-25-launch/\nhttps://x.com/i/broadcasts/2gqOaJVRyzQolq\nht
- tps://www.youtube.com/watch?v=qroRtpNHVFU\nhttps://www.youtube.com/watch?v
- =wp27QzrSj1s
+ ผล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nh
+ ttps://www.youtube.com/watch?v=p60kliiJUTs\nhttps://plus.nasa.gov/schedule
+ d-video/nasas-northrop-grumman-commercial-resupply-services-25-launch/\nht
+ tps://x.com/i/broadcasts/2gqOaJVRyzQolq\nhttps://www.youtube.com/watch?v=q
+ roRtpNHVFU\nhttps://www.youtube.com/watch?v=wp27QzrSj1s
 URL:https://www.youtube.com/watch?v=p60kliiJUTs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -241,17 +241,34 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261130T194701Z
-LAST-MODIFIED:20261130T194701Z
+UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f-was-202612022030@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261201T014702Z
+LAST-MODIFIED:20261201T014702Z
 DTSTART;TZID=Asia/Bangkok:20261203T033000
 DTEND;TZID=Asia/Bangkok:20261203T043000
 SUMMARY:Falcon 9 · NROL-132
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เลื่อนไป ศ. 4 ธ.ค. 03:16 น. (เวล
+ าไทย)\nเริ่ม: พฤ. 3 ธ.ค. 03:30 น. (เวล
+ าไทย)
+URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
+SEQUENCE:2
+DTSTAMP:20261201T014702Z
+LAST-MODIFIED:20261201T014702Z
+DTSTART;TZID=Asia/Bangkok:20261204T031600
+DTEND;TZID=Asia/Bangkok:20261204T041600
+SUMMARY:Falcon 9 · NROL-132
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2kEmZg
- yAnXEyJk\nเริ่ม: พฤ. 3 ธ.ค. 03:30 น. (เวลาไ
- ทย)
+ yAnXEyJk\nเริ่ม: ศ. 4 ธ.ค. 03:16 น. (เวลาไท
+ ย)
 URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
