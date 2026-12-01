@@ -182,9 +182,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d74afbc7-0de5-491c-be05-4e9c31f736ac@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261130T234701Z
-LAST-MODIFIED:20261130T234701Z
+SEQUENCE:9
+DTSTAMP:20261201T004701Z
+LAST-MODIFIED:20261201T004701Z
 DTSTART;TZID=Asia/Bangkok:20261129T224723
 DTEND;TZID=Asia/Bangkok:20261129T234723
 SUMMARY:Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
@@ -194,11 +194,12 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
- ่อยสำเร็จ\nถ่ายทอดสด:\nhttps://www.you
- tube.com/watch?v=p60kliiJUTs\nhttps://plus.nasa.gov/scheduled-video/nasas-
- northrop-grumman-commercial-resupply-services-25-launch/\nhttps://x.com/i/
- broadcasts/2gqOaJVRyzQolq\nhttps://www.youtube.com/watch?v=qroRtpNHVFU\nht
- tps://www.youtube.com/watch?v=wp27QzrSj1s
+ ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
+ ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=p60kliiJUTs\
+ nhttps://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-r
+ esupply-services-25-launch/\nhttps://x.com/i/broadcasts/2gqOaJVRyzQolq\nht
+ tps://www.youtube.com/watch?v=qroRtpNHVFU\nhttps://www.youtube.com/watch?v
+ =wp27QzrSj1s
 URL:https://www.youtube.com/watch?v=p60kliiJUTs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
