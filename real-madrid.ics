@@ -668,9 +668,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882698@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261202T195501Z
-LAST-MODIFIED:20261202T195501Z
+SEQUENCE:23
+DTSTAMP:20261202T204702Z
+LAST-MODIFIED:20261202T204702Z
 DTSTART;TZID=Asia/Bangkok:20261203T010000
 DTEND;TZID=Asia/Bangkok:20261203T025218
 SUMMARY:Real Sociedad - Real Madrid
@@ -679,7 +679,8 @@ DESCRIPTION:FINAL : Real Madrid WIN\n0-4\n\n1st Half 0-0\n2nd Half 0-4\n\nG
  oals:\n51' Eduardo Camavinga · Real Madrid\n65' Antonio Rüdiger · Real 
  Madrid\n71' Arda Güler · Real Madrid\n76' Vinícius Júnior · Real Madr
  id
-URL:https://www.espn.com/soccer/match/_/gameId/401882698
+URL:https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-s
+ ociedad
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
 BEGIN:VALARM
