@@ -224,9 +224,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-b0d27def-0a88-44c3-a947-1fd5b8503e2c@rustlyr.github.io
-SEQUENCE:30
-DTSTAMP:20261201T234701Z
-LAST-MODIFIED:20261201T234701Z
+SEQUENCE:31
+DTSTAMP:20261202T004701Z
+LAST-MODIFIED:20261202T004701Z
 DTSTART;TZID=Asia/Bangkok:20261130T112205
 DTEND;TZID=Asia/Bangkok:20261130T122205
 SUMMARY:Falcon 9 · USSF-380
@@ -243,9 +243,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
  ร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
- ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttps://w
- ww.youtube.com/watch?v=6l2g2CgK1nM\nhttps://www.youtube.com/watch?v=IwYSJ4
- ne7GM\nhttps://x.com/i/broadcasts/2ybQqgpAAEJmBB
+ ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
+ จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=6l2g2Cg
+ K1nM\nhttps://www.youtube.com/watch?v=IwYSJ4ne7GM\nhttps://x.com/i/broadca
+ sts/2ybQqgpAAEJmBB
 URL:https://www.youtube.com/watch?v=6l2g2CgK1nM
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
