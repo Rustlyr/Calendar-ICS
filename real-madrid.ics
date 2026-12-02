@@ -668,17 +668,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882698@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261202T194701Z
-LAST-MODIFIED:20261202T194701Z
+SEQUENCE:21
+DTSTAMP:20261202T195001Z
+LAST-MODIFIED:20261202T195001Z
 DTSTART;TZID=Asia/Bangkok:20261203T010000
 DTEND;TZID=Asia/Bangkok:20261203T030000
 SUMMARY:Real Sociedad - Real Madrid
 LOCATION:Reale Arena\, San Sebastian\, Spain
-DESCRIPTION:LIVE : 89'\n0-4\n\n1st Half 0-0\n2nd Half 0-4\n\nGoals:\n51' Ed
- uardo Camavinga · Real Madrid\n65' Antonio Rüdiger · Real Madrid\n71' A
- rda Güler · Real Madrid\n76' Vinícius Júnior · Real Madrid\nเริ
- ่ม: พฤ. 3 ธ.ค. 01:00 น. (เวลาไทย)
+DESCRIPTION:LIVE : 90'+1'\n0-4\n\n1st Half 0-0\n2nd Half 0-4\n\nGoals:\n51'
+  Eduardo Camavinga · Real Madrid\n65' Antonio Rüdiger · Real Madrid\n71
+ ' Arda Güler · Real Madrid\n76' Vinícius Júnior · Real Madrid\nเร
+ ิ่ม: พฤ. 3 ธ.ค. 01:00 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401882698
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
