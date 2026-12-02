@@ -678,14 +678,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879217@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261202T205001Z
-LAST-MODIFIED:20261202T205001Z
+SEQUENCE:9
+DTSTAMP:20261202T205501Z
+LAST-MODIFIED:20261202T205501Z
 DTSTART;TZID=Asia/Bangkok:20261203T031500
 DTEND;TZID=Asia/Bangkok:20261203T051500
 SUMMARY:Newcastle United - Manchester United
 LOCATION:St. James' Park\, Newcastle-upon-Tyne\, England
-DESCRIPTION:LIVE : 35'\n1-0\n\n1st Half 1-0\n\nGoals:\n30' Harvey Barnes ·
+DESCRIPTION:LIVE : 40'\n1-0\n\n1st Half 1-0\n\nGoals:\n30' Harvey Barnes ·
   Newcastle United\nเริ่ม: พฤ. 3 ธ.ค. 03:15 น. (เว
  ลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879217
