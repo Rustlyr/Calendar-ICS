@@ -668,17 +668,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882698@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261202T180501Z
+LAST-MODIFIED:20261202T180501Z
 DTSTART;TZID=Asia/Bangkok:20261203T010000
 DTEND;TZID=Asia/Bangkok:20261203T030000
 SUMMARY:Real Sociedad - Real Madrid
 LOCATION:Reale Arena\, San Sebastian\, Spain
-DESCRIPTION:Spanish LALIGA\nเริ่ม: พฤ. 3 ธ.ค. 01:00 น. 
- (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-s
- ociedad
+DESCRIPTION:LIVE : 3'\n0-0\n\n1st Half 0-0\nเริ่ม: พฤ. 3 ธ.
+ ค. 01:00 น. (เวลาไทย)
+URL:https://www.espn.com/soccer/match/_/gameId/401882698
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
