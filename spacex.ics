@@ -264,23 +264,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f-was-202612022030@r
- ustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261201T014702Z
-LAST-MODIFIED:20261201T014702Z
-DTSTART;TZID=Asia/Bangkok:20261203T033000
-DTEND;TZID=Asia/Bangkok:20261203T043000
-SUMMARY:Falcon 9 · NROL-132
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เลื่อนไป ศ. 4 ธ.ค. 03:16 น. (เวล
- าไทย)\nเริ่ม: พฤ. 3 ธ.ค. 03:30 น. (เวล
- าไทย)
-URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f-was-202612032016@r
  ustlyr.github.io
 SEQUENCE:0
