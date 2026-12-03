@@ -120,22 +120,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-cs2-spirit-cs2@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261203T171042Z
-LAST-MODIFIED:20261203T171042Z
-DTSTART;TZID=Asia/Bangkok:20261204T160000
-DTEND;TZID=Asia/Bangkok:20261204T190000
-SUMMARY:CS2: TBD vs TBD
-LOCATION:CS2
-DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
- ไม่มีกำหนด\nเริ่ม: ศ. 4 ธ.ค. 16:00 น
- . (เวลาไทย)
-URL:https://liquipedia.net/counterstrike/Team_Spirit
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-cs2-spirit-pgl-major-singapore-2026-round-3---bo3@rustlyr.gith
  ub.io
 SEQUENCE:0
