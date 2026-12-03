@@ -568,25 +568,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910088@rustlyr.github.io
-SEQUENCE:23
-DTSTAMP:20261203T004502Z
-LAST-MODIFIED:20261203T004502Z
+SEQUENCE:24
+DTSTAMP:20261203T011501Z
+LAST-MODIFIED:20261203T011501Z
 DTSTART;TZID=Asia/Bangkok:20261203T080000
 DTEND;TZID=Asia/Bangkok:20261203T103000
 SUMMARY:San Antonio Spurs - Toronto Raptors
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
- ryant\n- Stephon Castle (Out)\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'K
- obi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- 
- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintanc
- e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\nToront
- o Raptors\n- Kyle Anderson\n- Scottie Barnes (Out)\n- RJ Barrett (Out)\n- 
- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\n- Trayce J
- ackson-Davis\n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin McCullar Jr.
- \n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- Immanuel Quickley (Out)\
- n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\nเริ่ม: พฤ
- . 3 ธ.ค. 08:00 น. (เวลาไทย)
-URL:https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs
+DESCRIPTION:LIVE : 9:46 - 1st\n7-3\n\nQ1 7-3\nเริ่ม: พฤ. 3 
+ ธ.ค. 08:00 น. (เวลาไทย)
+URL:https://www.espn.com/nba/game?gameId=401910088
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
