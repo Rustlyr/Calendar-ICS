@@ -84,31 +84,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261130T224701Z
-LAST-MODIFIED:20261130T224701Z
+SEQUENCE:14
+DTSTAMP:20261203T164701Z
+LAST-MODIFIED:20261203T164701Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
-SUMMARY:UFC Fight Night: Adesanya vs Magomedov
+SUMMARY:UFC Fight Night: Adesanya vs Kopylov
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\n\n• Tulio VS Park\n\n
  • Andrusca VS Osmanli\n\n• Silva VS Filho\n\n• Rodrigues VS Letho Du
  clos\n\n• Rębecki VS Brener\n\n• Hussein VS Sosa\n\n• Satybaldiev V
  S Gnizditskiy\n\nMain Card\n\n• Tuchalov VS Cutelaba\n\n• Santos VS Ab
  dullaev\n\n• Chokheli VS Dulatov\n\n• Riley VS Santos\n\n• Machado G
- arry VS Amosov\n\n• Adesanya VS Magomedov\nเริ่ม: ส. 5 ธ.
- ค. 22:00 น. (เวลาไทย)
+ arry VS Amosov\nเริ่ม: ส. 5 ธ.ค. 22:00 น. (เวลา
+ ไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UFC Fight Night: Adesanya vs Magomedov
+DESCRIPTION:UFC Fight Night: Adesanya vs Kopylov
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UFC Fight Night: Adesanya vs Magomedov
+DESCRIPTION:UFC Fight Night: Adesanya vs Kopylov
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
