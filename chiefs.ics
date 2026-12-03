@@ -293,9 +293,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873096@rustlyr.github.io
-SEQUENCE:23
-DTSTAMP:20261202T234701Z
-LAST-MODIFIED:20261202T234701Z
+SEQUENCE:24
+DTSTAMP:20261203T014701Z
+LAST-MODIFIED:20261203T014701Z
 DTSTART;TZID=Asia/Bangkok:20261204T081500
 DTEND;TZID=Asia/Bangkok:20261204T113000
 SUMMARY:Los Angeles Rams - Kansas City Chiefs
@@ -336,11 +336,11 @@ DESCRIPTION:Los Angeles Rams\n- Tutu Atwell\n- Steve Avila\n- Stetson Benne
  Questionable)\n- Matt Araiza\n- Harrison Butker\n- Justin Tucker\n- James 
  Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured Rese
  rve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injure
- d Reserve)\n- Jalen Royals (Out)\n- Josh Simmons (Injured Reserve)\n- Bras
- hard Smith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n- Tyquan
-  Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Wa
- letzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเริ่ม
- : ศ. 4 ธ.ค. 08:15 น. (เวลาไทย)
+ d Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (Injured Rese
+ rve)\n- Brashard Smith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserv
+ e)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve
+ )\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเ
+ ริ่ม: ศ. 4 ธ.ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
