@@ -293,9 +293,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873095@rustlyr.github.io
-SEQUENCE:25
-DTSTAMP:20261203T214701Z
-LAST-MODIFIED:20261203T214701Z
+SEQUENCE:26
+DTSTAMP:20261203T224702Z
+LAST-MODIFIED:20261203T224702Z
 DTSTART;TZID=Asia/Bangkok:20261207T010000
 DTEND;TZID=Asia/Bangkok:20261207T041500
 SUMMARY:New York Giants - San Francisco 49ers
@@ -332,21 +332,21 @@ DESCRIPTION:New York Giants\n- Dalen Cambre\n- J.C. Davis\n- Greg Desrosier
  ionable)\n- Jordan Watkins (Questionable)\n- Trent Williams\n- Brayden Wil
  lis\n- Carver Willis\n- Nick Bosa\n- Ji'Ayir Brown (Questionable)\n- DeFor
  est Buckner (Questionable)\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gifford
- \n- Jalen Graham\n- Renardo Green (Questionable)\n- Dre Greenlaw\n- Romell
- o Height\n- Nate Hobbs\n- Khalid Kareem\n- Deommodore Lenoir\n- Malik Must
- apha\n- Siran Neal (Questionable)\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- E
- phesians Prysock\n- Marques Sigle\n- Upton Stout (Questionable)\n- James T
- hompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- C.J. We
- st (Questionable)\n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corl
- iss Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Far
- mer II (Injured Reserve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Gue
- rendo (Out)\n- Gracen Halton (Injured Reserve)\n- Mikail Kamara (Injured R
- eserve)\n- Christian Kirk (Injured Reserve)\n- Nick Martin (Injured Reserv
- e)\n- Colton McKivitz (Injured Reserve)\n- Sam Okuayinonu (Injured Reserve
- )\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribling (Injured Reser
- ve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Questionable)\n- Nick 
- Zakelj (Injured Reserve)\nเริ่ม: จ. 7 ธ.ค. 01:00 น. (เ
- วลาไทย)
+ \n- Jalen Graham\n- Renardo Green (Questionable)\n- Dre Greenlaw (Question
+ able)\n- Romello Height\n- Nate Hobbs\n- Khalid Kareem\n- Deommodore Lenoi
+ r\n- Malik Mustapha\n- Siran Neal (Questionable)\n- Osa Odighizuwa\n- Ogbo
+  Okoronkwo\n- Ephesians Prysock\n- Marques Sigle\n- Upton Stout (Questiona
+ ble)\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Wa
+ rner\n- C.J. West (Questionable)\n- Keion White\n- Mykel Williams\n- Eddy 
+ Pineiro\n- Corliss Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserve
+ )\n- Andrew Farmer II (Injured Reserve)\n- Darrick Forrest (Injured Reserv
+ e)\n- Isaac Guerendo (Out)\n- Gracen Halton (Injured Reserve)\n- Mikail Ka
+ mara (Injured Reserve)\n- Christian Kirk (Injured Reserve)\n- Nick Martin 
+ (Injured Reserve)\n- Colton McKivitz (Injured Reserve)\n- Sam Okuayinonu (
+ Injured Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribling
+  (Injured Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Questio
+ nable)\n- Nick Zakelj (Injured Reserve)\nเริ่ม: จ. 7 ธ.ค. 
+ 01:00 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
