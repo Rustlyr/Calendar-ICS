@@ -46,9 +46,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-slap-power-slap-28-perez-vs-singh@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261203T171042Z
-LAST-MODIFIED:20261203T171042Z
+SEQUENCE:7
+DTSTAMP:20261203T172001Z
+LAST-MODIFIED:20261203T172001Z
 DTSTART;TZID=Asia/Bangkok:20261203T230000
 DTEND;TZID=Asia/Bangkok:20261204T020000
 SUMMARY:Power Slap 28: Perez vs Singh
@@ -56,10 +56,10 @@ LOCATION:The Venue\, Riyadh Saudi Arabia
 DESCRIPTION:Fight Card\n\n• Zane VS Woodward\nSTATUS: W1 TKO R3\n\n• Ma
  nu VS Stephens\nSTATUS: W2 Unanimous Decision\n\n• Atajonov VS Enkhbold\
  nSTATUS: W2 Disqualification due to Clubbing\n\n• Valentino VS Cassidy\n
- STATUS: W1 Disqualification due to Clubbing\n\n• Bartfai VS Malo\n\n• 
- Uribe VS Ciric\n\n• Kamotskii VS Marneweck\n\n• Perez VS Singh  (Main 
- Event)\nเริ่ม: พฤ. 3 ธ.ค. 23:00 น. (เวลาไท
- ย)
+ STATUS: W1 Disqualification due to Clubbing\n\n• Bartfai VS Malo\nSTATUS
+ : W2 TKO R1\n\n• Uribe VS Ciric\n\n• Kamotskii VS Marneweck\n\n• Per
+ ez VS Singh  (Main Event)\nเริ่ม: พฤ. 3 ธ.ค. 23:00 น. 
+ (เวลาไทย)
 URL:https://www.powerslap.com/event/power-slap-28-perez-vs-singh/
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
