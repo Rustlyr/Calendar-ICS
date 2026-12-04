@@ -282,17 +282,18 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8bf5f61e-a7e1-41e6-aede-7b87e4beebab@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261125T174702Z
-LAST-MODIFIED:20261125T174702Z
+SEQUENCE:1
+DTSTAMP:20261204T124701Z
+LAST-MODIFIED:20261204T124701Z
 DTSTART;TZID=Asia/Bangkok:20261204T195500
 DTEND;TZID=Asia/Bangkok:20261204T205500
 SUMMARY:Falcon 9 · CHORUS
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2VNlrb
- YvYNmMgM\nเริ่ม: ศ. 4 ธ.ค. 19:55 น. (เวลาไท
- ย)
-URL:https://x.com/i/broadcasts/2VNlrbYvYNmMgM
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=O
+ 6nvg7We-Kg\nhttps://www.youtube.com/watch?v=Mn8S3YsgJXU\nhttps://www.youtu
+ be.com/watch?v=95gIKH_Bk4A\nhttps://x.com/i/broadcasts/2VNlrbYvYNmMgM\nเ
+ ริ่ม: ศ. 4 ธ.ค. 19:55 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=O6nvg7We-Kg
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
@@ -308,17 +309,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261201T234701Z
-LAST-MODIFIED:20261201T234701Z
-DTSTART;TZID=Asia/Bangkok:20261205T030200
-DTEND;TZID=Asia/Bangkok:20261205T040200
+SEQUENCE:4
+DTSTAMP:20261204T124701Z
+LAST-MODIFIED:20261204T124701Z
+DTSTART;TZID=Asia/Bangkok:20261205T031756
+DTEND;TZID=Asia/Bangkok:20261205T041756
 SUMMARY:Falcon 9 · NROL-132
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2kEmZg
- yAnXEyJk\nเริ่ม: ส. 5 ธ.ค. 03:02 น. (เวลาไท
- ย)
-URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=o
+ jZZHkUU55g\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJk\nเริ่ม: 
+ ส. 5 ธ.ค. 03:17 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=ojZZHkUU55g
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
