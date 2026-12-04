@@ -334,17 +334,34 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261203T194701Z
-LAST-MODIFIED:20261203T194701Z
+UID:sportcal-spacex-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c-was-202612061554@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261204T204701Z
+LAST-MODIFIED:20261204T204701Z
 DTSTART;TZID=Asia/Bangkok:20261206T225400
 DTEND;TZID=Asia/Bangkok:20261206T235400
 SUMMARY:Falcon 9 · OneWeb 21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เลื่อนไป จ. 7 ธ.ค. 22:50 น. (เวล
+ าไทย)\nเริ่ม: อา. 6 ธ.ค. 22:54 น. (เวล
+ าไทย)
+URL:https://x.com/i/broadcasts/2OdEavMdqmBpqy
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@rustlyr.github.io
+SEQUENCE:3
+DTSTAMP:20261204T204701Z
+LAST-MODIFIED:20261204T204701Z
+DTSTART;TZID=Asia/Bangkok:20261207T225000
+DTEND;TZID=Asia/Bangkok:20261207T235000
+SUMMARY:Falcon 9 · OneWeb 21
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2OdEav
- MdqmBpqy\nเริ่ม: อา. 6 ธ.ค. 22:54 น. (เวลาไ
- ทย)
+ MdqmBpqy\nเริ่ม: จ. 7 ธ.ค. 22:50 น. (เวลาไท
+ ย)
 URL:https://x.com/i/broadcasts/2OdEavMdqmBpqy
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
