@@ -291,17 +291,34 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261204T124701Z
-LAST-MODIFIED:20261204T124701Z
+UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f-was-202612042017@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261204T184701Z
+LAST-MODIFIED:20261204T184701Z
 DTSTART;TZID=Asia/Bangkok:20261205T031756
 DTEND;TZID=Asia/Bangkok:20261205T041756
 SUMMARY:Falcon 9 · NROL-132
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เลื่อนไป อา. 6 ธ.ค. 02:48 น. (เว
+ ลาไทย)\nเริ่ม: ส. 5 ธ.ค. 03:17 น. (เวล
+ าไทย)
+URL:https://www.youtube.com/watch?v=ojZZHkUU55g
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
+SEQUENCE:5
+DTSTAMP:20261204T184701Z
+LAST-MODIFIED:20261204T184701Z
+DTSTART;TZID=Asia/Bangkok:20261206T024800
+DTEND;TZID=Asia/Bangkok:20261206T034800
+SUMMARY:Falcon 9 · NROL-132
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=o
  jZZHkUU55g\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJk\nเริ่ม: 
- ส. 5 ธ.ค. 03:17 น. (เวลาไทย)
+ อา. 6 ธ.ค. 02:48 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=ojZZHkUU55g
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
