@@ -705,20 +705,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879210@rustlyr.github.io
-SEQUENCE:26
-DTSTAMP:20261205T183011Z
-LAST-MODIFIED:20261205T183011Z
+SEQUENCE:27
+DTSTAMP:20261205T183501Z
+LAST-MODIFIED:20261205T183501Z
 DTSTART;TZID=Asia/Bangkok:20261205T233500
-DTEND;TZID=Asia/Bangkok:20261206T013500
+DTEND;TZID=Asia/Bangkok:20261206T013135
 SUMMARY:Manchester United - Coventry City
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 90'+3'\n3-1\n\n1st Half 3-0\n2nd Half 0-1\n\nGoals:\n8' 
- Matheus Cunha · Manchester United\n10' Matheus Cunha · Manchester United
- \n30' Bruno Fernandes · Manchester United\n53' Jack Rudoni · Coventry Ci
- ty\nเริ่ม: ส. 5 ธ.ค. 23:35 น. (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401879210
+DESCRIPTION:FINAL : Manchester United WIN\n3-1\n\n1st Half 3-0\n2nd Half 0-
+ 1\n\nGoals:\n8' Matheus Cunha · Manchester United\n10' Matheus Cunha · M
+ anchester United\n30' Bruno Fernandes · Manchester United\n53' Jack Rudon
+ i · Coventry City
+URL:https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manc
+ hester-united
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Manchester United - Coventry City
