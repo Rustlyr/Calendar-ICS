@@ -617,6 +617,34 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sportcal-nba-401937080@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261205T234701Z
+LAST-MODIFIED:20261205T234701Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:TBD - San Antonio Spurs
+LOCATION:
+DESCRIPTION:TBD\n\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n-
+  Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- J
+ a'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\
+ n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaint
+ ance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama
+URL:https://www.espn.com/nba/game/_/gameId/401937080/spurs-tbd
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TBD - San Antonio Spurs
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TBD - San Antonio Spurs
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-nba-401910102@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261106T220159Z
