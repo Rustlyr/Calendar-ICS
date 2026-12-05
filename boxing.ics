@@ -105,18 +105,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000061@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261204T230504Z
-LAST-MODIFIED:20261204T230504Z
+SEQUENCE:4
+DTSTAMP:20261205T220505Z
+LAST-MODIFIED:20261205T220505Z
 DTSTART;TZID=Asia/Bangkok:20261205T020000
 DTEND;TZID=Asia/Bangkok:20261205T060000
 SUMMARY:Adam Azim vs Gabriel Valenzuela
 LOCATION:Copper Box Arena\, London\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Adam Azim Vs. Gabriel Valenzuela\nSTATUS: W1
-  Unanimous Decision\n• Francesca Hennessy Vs. Johanna Wonyou
+  Unanimous Decision\n• Francesca Hennessy Vs. Johanna Wonyou\nSTATUS: W1
+  Unanimous Decision
 URL:https://www.boxingscene.com/events/adam-azim-vs-gabriel-valenzuela
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Adam Azim vs Gabriel Valenzuela
