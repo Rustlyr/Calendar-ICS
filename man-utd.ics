@@ -705,16 +705,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879210@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261205T160001Z
-LAST-MODIFIED:20261205T160001Z
+SEQUENCE:3
+DTSTAMP:20261205T162011Z
+LAST-MODIFIED:20261205T162011Z
 DTSTART;TZID=Asia/Bangkok:20261205T233500
 DTEND;TZID=Asia/Bangkok:20261206T013500
 SUMMARY:Manchester United - Coventry City
 LOCATION:Old Trafford\, Manchester\, England
 DESCRIPTION:English Premier League\nเริ่ม: ส. 5 ธ.ค. 23:35 
  น. (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401879210
+URL:https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manc
+ hester-united
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
