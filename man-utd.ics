@@ -705,14 +705,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879210@rustlyr.github.io
-SEQUENCE:24
-DTSTAMP:20261205T182011Z
-LAST-MODIFIED:20261205T182011Z
+SEQUENCE:25
+DTSTAMP:20261205T182511Z
+LAST-MODIFIED:20261205T182511Z
 DTSTART;TZID=Asia/Bangkok:20261205T233500
 DTEND;TZID=Asia/Bangkok:20261206T013500
 SUMMARY:Manchester United - Coventry City
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 84'\n3-1\n\n1st Half 3-0\n2nd Half 0-1\n\nGoals:\n8' Mat
+DESCRIPTION:LIVE : 88'\n3-1\n\n1st Half 3-0\n2nd Half 0-1\n\nGoals:\n8' Mat
  heus Cunha · Manchester United\n10' Matheus Cunha · Manchester United\n3
  0' Bruno Fernandes · Manchester United\n53' Jack Rudoni · Coventry City\
  nเริ่ม: ส. 5 ธ.ค. 23:35 น. (เวลาไทย)
