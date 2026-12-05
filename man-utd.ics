@@ -705,14 +705,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879210@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261205T164701Z
-LAST-MODIFIED:20261205T164701Z
+SEQUENCE:7
+DTSTAMP:20261205T165011Z
+LAST-MODIFIED:20261205T165011Z
 DTSTART;TZID=Asia/Bangkok:20261205T233500
 DTEND;TZID=Asia/Bangkok:20261206T013500
 SUMMARY:Manchester United - Coventry City
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 12'\n2-0\n\n1st Half 2-0\n\nGoals:\n8' Matheus Cunha · 
+DESCRIPTION:LIVE : 13'\n2-0\n\n1st Half 2-0\n\nGoals:\n8' Matheus Cunha · 
  Manchester United\n10' Matheus Cunha · Manchester United\nเริ่ม
  : ส. 5 ธ.ค. 23:35 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879210
