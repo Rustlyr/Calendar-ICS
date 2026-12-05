@@ -52,15 +52,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261110T110542Z
-LAST-MODIFIED:20261110T110542Z
-DTSTART;TZID=Asia/Bangkok:20261220T020000
-DTEND;TZID=Asia/Bangkok:20261220T090000
+SEQUENCE:1
+DTSTAMP:20261205T174701Z
+LAST-MODIFIED:20261205T174701Z
+DTSTART;TZID=Asia/Bangkok:20261219T230000
+DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
-LOCATION:
-DESCRIPTION:เริ่ม: อา. 20 ธ.ค. 02:00 น. (เวลา
- ไทย)
+LOCATION:LDLC Arena\, Lyon\, France
+DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\n\n• Parente VS Shehu
+ \n\n• Hamou VS Bouazza\n\n• Clarke VS Shainidze\n\n• Brachet VS Mesk
+ ini\n\n• Partida VS Cieplowski\n\n• Garnett VS Meredith\n\n• Gassama
+  VS Bradford\n\n• Adiguzel VS Cartwright\n\nMain Card\n\n• Edwards VS 
+ Bouafia\n\n• Tandia VS Lohoré\n\n• Abdouraguimov VS Binder\n\n• Ata
+ ngana VS Battle\n\n• Lapilus VS McKee\nเริ่ม: ส. 19 ธ.ค.
+  23:00 น. (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
