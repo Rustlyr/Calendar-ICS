@@ -84,9 +84,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:68
-DTSTAMP:20261205T214011Z
-LAST-MODIFIED:20261205T214011Z
+SEQUENCE:69
+DTSTAMP:20261205T214511Z
+LAST-MODIFIED:20261205T214511Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
@@ -101,11 +101,10 @@ DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: W1 Unanimous De
  on\n\n• Santos VS Abdullaev\nSTATUS: W1 R2 KO/TKO\n\n• Chokheli VS Dul
  atov\nSTATUS: W1 Split Decision\n\n• Riley VS Santos\nSTATUS: W1 Unanimo
  us Decision\n\n• Machado Garry VS Amosov\nSTATUS: W1 R4 KO/TKO\n\n• Ad
- esanya VS Kopylov\nSTATUS: LIVE R5\nเริ่ม: ส. 5 ธ.ค. 22:00
-  น. (เวลาไทย)
+ esanya VS Kopylov\nSTATUS: W2 Unanimous Decision
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:UFC Fight Night: Adesanya vs Kopylov
