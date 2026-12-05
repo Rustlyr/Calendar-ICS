@@ -84,15 +84,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261205T152513Z
-LAST-MODIFIED:20261205T152513Z
+SEQUENCE:21
+DTSTAMP:20261205T153011Z
+LAST-MODIFIED:20261205T153011Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: W1 Unanimous De
- cision\n\n• Tulio VS Park\nSTATUS: LIVE R1\n\n• Andrusca VS Osmanli\n\
+ cision\n\n• Tulio VS Park\nSTATUS: LIVE R2\n\n• Andrusca VS Osmanli\n\
  n• Silva VS Filho\n\n• Rodrigues VS Letho Duclos\n\n• Rębecki VS Br
  ener\n\n• Hussein VS Sosa\n\n• Satybaldiev VS Gnizditskiy\n\nMain Card
  \n\n• Tuchalov VS Cutelaba\n\n• Santos VS Abdullaev\n\n• Chokheli VS
