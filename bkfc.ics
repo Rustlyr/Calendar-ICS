@@ -17,23 +17,6 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sportcal-bkfc-2026-bkfc-fight-night-hershey@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261205T050011Z
-LAST-MODIFIED:20261205T050011Z
-DTSTART;TZID=Asia/Bangkok:20261205T080000
-DTEND;TZID=Asia/Bangkok:20261205T120000
-SUMMARY:BKFC Fight Night Hershey: Pague vs. Richman
-LOCATION:Giant Center\, Hershey\, Pennsylvania
-DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
- ไม่มีกำหนด\nเริ่ม: ส. 5 ธ.ค. 08:00 น
- . (เวลาไทย)
-URL:https://en.wikipedia.org/wiki/2026_in_Bare_Knuckle_Fighting_Championshi
- p
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-bkfc-2026-bkfc-97-hollywood-fl@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261123T071857Z
