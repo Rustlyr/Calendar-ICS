@@ -84,9 +84,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:47
-DTSTAMP:20261205T184501Z
-LAST-MODIFIED:20261205T184501Z
+SEQUENCE:48
+DTSTAMP:20261205T190001Z
+LAST-MODIFIED:20261205T190001Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
@@ -98,7 +98,7 @@ DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: W1 Unanimous De
  \n• Rębecki VS Brener\nSTATUS: W2 R2 KO/TKO\n\n• Hussein VS Sosa\nSTA
  TUS: W1 Unanimous Decision\n\n• Satybaldiev VS Gnizditskiy\nSTATUS: W1 R
  2 KO/TKO\n\nMain Card\n\n• Tuchalov VS Cutelaba\nSTATUS: W1 Split Decisi
- on\n\n• Santos VS Abdullaev\nSTATUS: LIVE R0\n\n• Chokheli VS Dulatov\
+ on\n\n• Santos VS Abdullaev\nSTATUS: LIVE R1\n\n• Chokheli VS Dulatov\
  n\n• Riley VS Santos\n\n• Machado Garry VS Amosov\n\n• Adesanya VS K
  opylov\nเริ่ม: ส. 5 ธ.ค. 22:00 น. (เวลาไทย
  )
