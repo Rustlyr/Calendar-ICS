@@ -118,15 +118,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600061401@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261205T150501Z
-LAST-MODIFIED:20261205T150501Z
+SEQUENCE:6
+DTSTAMP:20261205T195012Z
+LAST-MODIFIED:20261205T195012Z
 DTSTART;TZID=Asia/Bangkok:20261213T050000
 DTEND;TZID=Asia/Bangkok:20261213T120000
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 DESCRIPTION:Early Prelims\n\n• Conceição VS Rojas\n\n• Cavalcanti VS 
- Montague\n\nPrelims\n\n• Pasley VS Tafa\n\n• Gutierrez VS Haddon\n\n
+ Montague\n\n• Pasley VS Tafa\n\nPrelims\n\n• Gutierrez VS Haddon\n\n
  • Hooper VS Padilla\n\nMain Card\n\n• Phillips VS Ewing\n\n• Pinas V
  S Ewert\n\n• Moreno VS Johnson\n\n• Pereira VS Pavlovich\n\n• Olivei
  ra VS Lopes\nเริ่ม: อา. 13 ธ.ค. 05:00 น. (เวลา
