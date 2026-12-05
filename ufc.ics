@@ -84,14 +84,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261205T145524Z
-LAST-MODIFIED:20261205T145524Z
+SEQUENCE:17
+DTSTAMP:20261205T150501Z
+LAST-MODIFIED:20261205T150501Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
-DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: LIVE R1\n\n• 
+DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: LIVE R2\n\n• 
  Tulio VS Park\n\n• Andrusca VS Osmanli\n\n• Silva VS Filho\n\n• Rodr
  igues VS Letho Duclos\n\n• Rębecki VS Brener\n\n• Hussein VS Sosa\n\n
  • Satybaldiev VS Gnizditskiy\n\nMain Card\n\n• Tuchalov VS Cutelaba\n\
@@ -114,18 +114,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600061401@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261204T004701Z
-LAST-MODIFIED:20261204T004701Z
+SEQUENCE:5
+DTSTAMP:20261205T150501Z
+LAST-MODIFIED:20261205T150501Z
 DTSTART;TZID=Asia/Bangkok:20261213T050000
 DTEND;TZID=Asia/Bangkok:20261213T120000
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 DESCRIPTION:Early Prelims\n\n• Conceição VS Rojas\n\n• Cavalcanti VS 
  Montague\n\nPrelims\n\n• Pasley VS Tafa\n\n• Gutierrez VS Haddon\n\n
- • Hooper VS Padilla\n\nMain Card\n\n• Phillips VS Ewing\n\n• Moreno 
- VS Johnson\n\n• Pereira VS Pavlovich\n\n• Oliveira VS Lopes\nเริ
- ่ม: อา. 13 ธ.ค. 05:00 น. (เวลาไทย)
+ • Hooper VS Padilla\n\nMain Card\n\n• Phillips VS Ewing\n\n• Pinas V
+ S Ewert\n\n• Moreno VS Johnson\n\n• Pereira VS Pavlovich\n\n• Olivei
+ ra VS Lopes\nเริ่ม: อา. 13 ธ.ค. 05:00 น. (เวลา
+ ไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
