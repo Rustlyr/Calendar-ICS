@@ -265,9 +265,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8bf5f61e-a7e1-41e6-aede-7b87e4beebab@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261205T194701Z
-LAST-MODIFIED:20261205T194701Z
+SEQUENCE:10
+DTSTAMP:20261205T204701Z
+LAST-MODIFIED:20261205T204701Z
 DTSTART;TZID=Asia/Bangkok:20261204T195500
 DTEND;TZID=Asia/Bangkok:20261204T205500
 SUMMARY:Falcon 9 · CHORUS
@@ -276,10 +276,11 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
- ำเร็จ\nผล: ปล่อยสำเร็จ\nถ่าย
- ทอดสด:\nhttps://www.youtube.com/watch?v=jH1r8hpNY78\nhttps://www
- .youtube.com/watch?v=Mn8S3YsgJXU\nhttps://www.youtube.com/watch?v=95gIKH_B
- k4A\nhttps://x.com/i/broadcasts/2VNlrbYvYNmMgM
+ ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
+ ่อยสำเร็จ\nถ่ายทอดสด:\nhttps://www.you
+ tube.com/watch?v=jH1r8hpNY78\nhttps://www.youtube.com/watch?v=Mn8S3YsgJXU\
+ nhttps://www.youtube.com/watch?v=95gIKH_Bk4A\nhttps://x.com/i/broadcasts/2
+ VNlrbYvYNmMgM
 URL:https://www.youtube.com/watch?v=jH1r8hpNY78
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -296,16 +297,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261205T184701Z
-LAST-MODIFIED:20261205T184701Z
+SEQUENCE:7
+DTSTAMP:20261205T204701Z
+LAST-MODIFIED:20261205T204701Z
 DTSTART;TZID=Asia/Bangkok:20261206T040000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:Falcon 9 · NROL-132
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=o
- jZZHkUU55g\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJk\nเริ่ม: 
- อา. 6 ธ.ค. 04:00 น. (เวลาไทย)
+ jZZHkUU55g\nhttps://www.youtube.com/watch?v=616dSPCHYio\nhttps://x.com/i/b
+ roadcasts/2kEmZgyAnXEyJk\nเริ่ม: อา. 6 ธ.ค. 04:00 น. (
+ เวลาไทย)
 URL:https://www.youtube.com/watch?v=ojZZHkUU55g
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
