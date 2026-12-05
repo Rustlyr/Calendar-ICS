@@ -593,9 +593,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401909451@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261203T234702Z
-LAST-MODIFIED:20261203T234702Z
+SEQUENCE:15
+DTSTAMP:20261205T014701Z
+LAST-MODIFIED:20261205T014701Z
 DTSTART;TZID=Asia/Bangkok:20261205T093000
 DTEND;TZID=Asia/Bangkok:20261205T120000
 SUMMARY:Dallas Mavericks - San Antonio Spurs
@@ -603,14 +603,14 @@ LOCATION:American Airlines Center\, Dallas\, TX
 DESCRIPTION:Dallas Mavericks\n- Santi Aldama\n- Tarik Biberovic (Out)\n- Ma
  x Christie\n- Moussa Cisse\n- Walter Clayton Jr.\n- Sergio de Larrea (Out)
  \n- Cooper Flagg\n- Daniel Gafford\n- Jett Howard\n- Kyrie Irving\n- Morez
-  Johnson Jr.\n- Tobi Lawal (Out)\n- Dereck Lively II (Out)\n- Naji Marshal
- l\n- Caleb Martin (Day-To-Day)\n- Zaccharie Risacher\n- Marcus Sasser (Day
- -To-Day)\n- P.J. Washington\n\nSan Antonio Spurs\n- Harrison Barnes\n- Mal
- iq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aar
- on Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keld
- on Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Ja
- yden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wemban
- yama\nเริ่ม: ส. 5 ธ.ค. 09:30 น. (เวลาไทย)
+  Johnson Jr.\n- Tobi Lawal\n- Dereck Lively II (Out)\n- Naji Marshall\n- C
+ aleb Martin (Out)\n- Zaccharie Risacher\n- Marcus Sasser (Out)\n- P.J. Was
+ hington\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
+ ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gi
+ llespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- David 
+ Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out
+ )\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่
+ ม: ส. 5 ธ.ค. 09:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
