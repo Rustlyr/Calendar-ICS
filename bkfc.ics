@@ -18,33 +18,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-bkfc-2026-bkfc-fight-night-hershey@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261130T154701Z
-LAST-MODIFIED:20261130T154701Z
+SEQUENCE:4
+DTSTAMP:20261205T050011Z
+LAST-MODIFIED:20261205T050011Z
 DTSTART;TZID=Asia/Bangkok:20261205T080000
 DTEND;TZID=Asia/Bangkok:20261205T120000
 SUMMARY:BKFC Fight Night Hershey: Pague vs. Richman
 LOCATION:Giant Center\, Hershey\, Pennsylvania
-DESCRIPTION:Fight Card\n\n• Pague VS Richman\n\n• Alvey VS Miller\n\n
- • Semelsberger VS Manno\n\n• Moser VS Valencia\n\n• Carroll VS Best\
- n\n• Harris VS Morris\n\n• Haas VS Peralta\n\n• Starner VS Shutt\n\n
- • Ludlow VS Liberto\n\n• Pannell VS Shingara\n\n• Reeser VS Berrun\n
- \n• Newman VS Reed\nเริ่ม: ส. 5 ธ.ค. 08:00 น. (เว
- ลาไทย)
+DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
+ ไม่มีกำหนด\nเริ่ม: ส. 5 ธ.ค. 08:00 น
+ . (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/2026_in_Bare_Knuckle_Fighting_Championshi
  p
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BKFC Fight Night Hershey: Pague vs. Richman
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BKFC Fight Night Hershey: Pague vs. Richman
-TRIGGER:PT0S
-END:VALARM
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-bkfc-2026-bkfc-97-hollywood-fl@rustlyr.github.io
