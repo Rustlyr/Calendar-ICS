@@ -265,9 +265,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8bf5f61e-a7e1-41e6-aede-7b87e4beebab@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261205T224701Z
-LAST-MODIFIED:20261205T224701Z
+SEQUENCE:13
+DTSTAMP:20261205T234701Z
+LAST-MODIFIED:20261205T234701Z
 DTSTART;TZID=Asia/Bangkok:20261204T195500
 DTEND;TZID=Asia/Bangkok:20261204T205500
 SUMMARY:Falcon 9 · CHORUS
@@ -278,10 +278,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
- ผล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nh
- ttps://www.youtube.com/watch?v=jH1r8hpNY78\nhttps://www.youtube.com/watch?
- v=Mn8S3YsgJXU\nhttps://www.youtube.com/watch?v=95gIKH_Bk4A\nhttps://x.com/
- i/broadcasts/2VNlrbYvYNmMgM
+ ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
+ เร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?
+ v=jH1r8hpNY78\nhttps://www.youtube.com/watch?v=Mn8S3YsgJXU\nhttps://www.yo
+ utube.com/watch?v=95gIKH_Bk4A\nhttps://x.com/i/broadcasts/2VNlrbYvYNmMgM
 URL:https://www.youtube.com/watch?v=jH1r8hpNY78
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -298,20 +298,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261205T224701Z
-LAST-MODIFIED:20261205T224701Z
+SEQUENCE:9
+DTSTAMP:20261205T234701Z
+LAST-MODIFIED:20261205T234701Z
 DTSTART;TZID=Asia/Bangkok:20261206T040000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:Falcon 9 · NROL-132
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=z
- -838WHey7A\nhttps://www.youtube.com/watch?v=616dSPCHYio\nhttps://x.com/i/b
- roadcasts/2kEmZgyAnXEyJk\nเริ่ม: อา. 6 ธ.ค. 04:00 น. (
- เวลาไทย)
+DESCRIPTION:ผล: ปล่อยสำเร็จ\nถ่ายทอ
+ ดสด:\nhttps://www.youtube.com/watch?v=z-838WHey7A\nhttps://www.youtu
+ be.com/watch?v=616dSPCHYio\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJk
 URL:https://www.youtube.com/watch?v=z-838WHey7A
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · NROL-132
