@@ -84,9 +84,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:32
-DTSTAMP:20261205T165502Z
-LAST-MODIFIED:20261205T165502Z
+SEQUENCE:33
+DTSTAMP:20261205T170002Z
+LAST-MODIFIED:20261205T170002Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
@@ -94,12 +94,12 @@ LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: W1 Unanimous De
  cision\n\n• Tulio VS Park\nSTATUS: W2 Split Decision\n\n• Andrusca VS 
  Osmanli\nSTATUS: W1 Split Decision\n\n• Silva VS Filho\nSTATUS: W2 R1 Su
- bmission\n\n• Rodrigues VS Letho Duclos\nSTATUS: LIVE R3\n\n• Rębecki
-  VS Brener\n\n• Hussein VS Sosa\n\n• Satybaldiev VS Gnizditskiy\n\nMai
- n Card\n\n• Tuchalov VS Cutelaba\n\n• Santos VS Abdullaev\n\n• Chokh
- eli VS Dulatov\n\n• Riley VS Santos\n\n• Machado Garry VS Amosov\n\n
- • Adesanya VS Kopylov\nเริ่ม: ส. 5 ธ.ค. 22:00 น. (เ
- วลาไทย)
+ bmission\n\n• Rodrigues VS Letho Duclos\nSTATUS: W2 Unanimous Decision\n
+ \n• Rębecki VS Brener\nSTATUS: LIVE R0\n\n• Hussein VS Sosa\n\n• Sa
+ tybaldiev VS Gnizditskiy\n\nMain Card\n\n• Tuchalov VS Cutelaba\n\n• S
+ antos VS Abdullaev\n\n• Chokheli VS Dulatov\n\n• Riley VS Santos\n\n
+ • Machado Garry VS Amosov\n\n• Adesanya VS Kopylov\nเริ่ม: 
+ ส. 5 ธ.ค. 22:00 น. (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
