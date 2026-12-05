@@ -1516,18 +1516,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-f1-2026-23-qf@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261205T152513Z
+LAST-MODIFIED:20261205T152513Z
 DTSTART;TZID=Asia/Bangkok:20261205T210000
 DTEND;TZID=Asia/Bangkok:20261205T220000
 SUMMARY:F1 QF (UAE)
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-DESCRIPTION:Abu Dhabi Grand Prix\nเริ่ม: ส. 5 ธ.ค. 21:00 
- น. (เวลาไทย)
+DESCRIPTION:P1 : Isack Hadjar\nP2 : Kimi Antonelli\nP3 : George Russell\nP4
+  : Max Verstappen\nP5 : Oscar Piastri\nP6 : Lewis Hamilton\nP7 : Lando Nor
+ ris\nP8 : Charles Leclerc\nP9 : Arvid Lindblad\nP10 : Liam Lawson\nP11 : P
+ ierre Gasly\nP12 : Nico Hülkenberg\nP13 : Franco Colapinto\nP14 : Oliver 
+ Bearman\nP15 : Carlos Sainz\nP16 : Gabriel Bortoleto\nP17 : Alexander Albo
+ n\nP18 : Rafael Câmara\nP19 : Fernando Alonso\nP20 : Lance Stroll\nP21 : 
+ Valtteri Bottas\nP22 : Sergio Pérez
 URL:https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:F1 QF (UAE)
