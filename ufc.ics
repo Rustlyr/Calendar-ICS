@@ -84,9 +84,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:69
-DTSTAMP:20261205T214511Z
-LAST-MODIFIED:20261205T214511Z
+SEQUENCE:70
+DTSTAMP:20261206T174701Z
+LAST-MODIFIED:20261206T174701Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
@@ -97,11 +97,11 @@ DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: W1 Unanimous De
  bmission\n\n• Rodrigues VS Letho Duclos\nSTATUS: W2 Unanimous Decision\n
  \n• Rębecki VS Brener\nSTATUS: W2 R2 KO/TKO\n\n• Hussein VS Sosa\nSTA
  TUS: W1 Unanimous Decision\n\n• Satybaldiev VS Gnizditskiy\nSTATUS: W1 R
- 2 KO/TKO\n\nMain Card\n\n• Tuchalov VS Cutelaba\nSTATUS: W1 Split Decisi
- on\n\n• Santos VS Abdullaev\nSTATUS: W1 R2 KO/TKO\n\n• Chokheli VS Dul
- atov\nSTATUS: W1 Split Decision\n\n• Riley VS Santos\nSTATUS: W1 Unanimo
- us Decision\n\n• Machado Garry VS Amosov\nSTATUS: W1 R4 KO/TKO\n\n• Ad
- esanya VS Kopylov\nSTATUS: W2 Unanimous Decision
+ 2 KO/TKO\n\nMain Card\n\n• Tuchalov VS Cutelaba\nSTATUS: W1 Decision\n\n
+ • Santos VS Abdullaev\nSTATUS: W1 R2 KO/TKO\n\n• Chokheli VS Dulatov\n
+ STATUS: W1 Split Decision\n\n• Riley VS Santos\nSTATUS: W1 Unanimous Dec
+ ision\n\n• Machado Garry VS Amosov\nSTATUS: W1 R4 KO/TKO\n\n• Adesanya
+  VS Kopylov\nSTATUS: W2 Unanimous Decision
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
