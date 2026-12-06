@@ -696,15 +696,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882785@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261206T162501Z
-LAST-MODIFIED:20261206T162501Z
+SEQUENCE:14
+DTSTAMP:20261206T163001Z
+LAST-MODIFIED:20261206T163001Z
 DTSTART;TZID=Asia/Bangkok:20261206T221500
 DTEND;TZID=Asia/Bangkok:20261207T001500
 SUMMARY:Athletic Club - Real Madrid
 LOCATION:San Mamés\, Bilbao\, Spain
-DESCRIPTION:LIVE : 47'\n0-0\n\n1st Half 0-0\n2nd Half 0-0\nเริ่ม:
-  อา. 6 ธ.ค. 22:15 น. (เวลาไทย)
+DESCRIPTION:LIVE : 53'\n1-0\n\n1st Half 0-0\n2nd Half 1-0\n\nGoals:\n51' Ay
+ meric Laporte · Athletic Club\nเริ่ม: อา. 6 ธ.ค. 22:15 
+ น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401882785
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
