@@ -265,9 +265,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8bf5f61e-a7e1-41e6-aede-7b87e4beebab@rustlyr.github.io
-SEQUENCE:18
-DTSTAMP:20261206T044701Z
-LAST-MODIFIED:20261206T044701Z
+SEQUENCE:19
+DTSTAMP:20261206T054701Z
+LAST-MODIFIED:20261206T054701Z
 DTSTART;TZID=Asia/Bangkok:20261204T195500
 DTEND;TZID=Asia/Bangkok:20261204T205500
 SUMMARY:Falcon 9 · CHORUS
@@ -282,9 +282,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
  อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
  ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
- ร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=j
- H1r8hpNY78\nhttps://www.youtube.com/watch?v=Mn8S3YsgJXU\nhttps://www.youtu
- be.com/watch?v=95gIKH_Bk4A\nhttps://x.com/i/broadcasts/2VNlrbYvYNmMgM
+ ร็จ\nผล: ปล่อยสำเร็จ\nถ่ายทอ
+ ดสด:\nhttps://www.youtube.com/watch?v=jH1r8hpNY78\nhttps://www.youtu
+ be.com/watch?v=Mn8S3YsgJXU\nhttps://www.youtube.com/watch?v=95gIKH_Bk4A\nh
+ ttps://x.com/i/broadcasts/2VNlrbYvYNmMgM
 URL:https://www.youtube.com/watch?v=jH1r8hpNY78
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
