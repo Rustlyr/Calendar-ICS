@@ -84,9 +84,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062700@rustlyr.github.io
-SEQUENCE:70
-DTSTAMP:20261206T174701Z
-LAST-MODIFIED:20261206T174701Z
+SEQUENCE:71
+DTSTAMP:20261206T184701Z
+LAST-MODIFIED:20261206T184701Z
 DTSTART;TZID=Asia/Bangkok:20261205T220000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
@@ -97,11 +97,11 @@ DESCRIPTION:Prelims\n\n• Daniyalbekov VS Bryczek\nSTATUS: W1 Unanimous De
  bmission\n\n• Rodrigues VS Letho Duclos\nSTATUS: W2 Unanimous Decision\n
  \n• Rębecki VS Brener\nSTATUS: W2 R2 KO/TKO\n\n• Hussein VS Sosa\nSTA
  TUS: W1 Unanimous Decision\n\n• Satybaldiev VS Gnizditskiy\nSTATUS: W1 R
- 2 KO/TKO\n\nMain Card\n\n• Tuchalov VS Cutelaba\nSTATUS: W1 Decision\n\n
- • Santos VS Abdullaev\nSTATUS: W1 R2 KO/TKO\n\n• Chokheli VS Dulatov\n
- STATUS: W1 Split Decision\n\n• Riley VS Santos\nSTATUS: W1 Unanimous Dec
- ision\n\n• Machado Garry VS Amosov\nSTATUS: W1 R4 KO/TKO\n\n• Adesanya
-  VS Kopylov\nSTATUS: W2 Unanimous Decision
+ 2 KO/TKO\n\nMain Card\n\n• Tuchalov VS Cutelaba\nSTATUS: W1 Split Decisi
+ on\n\n• Santos VS Abdullaev\nSTATUS: W1 R2 KO/TKO\n\n• Chokheli VS Dul
+ atov\nSTATUS: W1 Split Decision\n\n• Riley VS Santos\nSTATUS: W1 Unanimo
+ us Decision\n\n• Machado Garry VS Amosov\nSTATUS: W1 R4 KO/TKO\n\n• Ad
+ esanya VS Kopylov\nSTATUS: W2 Unanimous Decision
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -118,16 +118,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600061401@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261205T195012Z
-LAST-MODIFIED:20261205T195012Z
+SEQUENCE:7
+DTSTAMP:20261206T184701Z
+LAST-MODIFIED:20261206T184701Z
 DTSTART;TZID=Asia/Bangkok:20261213T050000
 DTEND;TZID=Asia/Bangkok:20261213T120000
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 DESCRIPTION:Early Prelims\n\n• Conceição VS Rojas\n\n• Cavalcanti VS 
- Montague\n\n• Pasley VS Tafa\n\nPrelims\n\n• Gutierrez VS Haddon\n\n
- • Hooper VS Padilla\n\nMain Card\n\n• Phillips VS Ewing\n\n• Pinas V
+ Montague\n\nPrelims\n\n• Pasley VS Tafa\n\n• Gutierrez VS Haddon\n\n
+ • Hooper VS Padilla\n\n• Phillips VS Ewing\n\nMain Card\n\n• Pinas V
  S Ewert\n\n• Moreno VS Johnson\n\n• Pereira VS Pavlovich\n\n• Olivei
  ra VS Lopes\nเริ่ม: อา. 13 ธ.ค. 05:00 น. (เวลา
  ไทย)
