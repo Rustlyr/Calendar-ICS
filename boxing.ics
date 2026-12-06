@@ -131,20 +131,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000050@boxingscene.com
-SEQUENCE:4
-DTSTAMP:20261206T024012Z
-LAST-MODIFIED:20261206T024012Z
+SEQUENCE:5
+DTSTAMP:20261206T104003Z
+LAST-MODIFIED:20261206T104003Z
 DTSTART;TZID=Asia/Bangkok:20261206T080000
 DTEND;TZID=Asia/Bangkok:20261206T120000
 SUMMARY:David Benavidez vs Michal Cieslak
 LOCATION:Desert Diamond Arena\, Glendale\, Arizona
 DESCRIPTION:LIVE : DAZN & Prime Video\n\n• David Benavidez Vs. Michal Cie
- slak\n• Vergil Ortiz Jr. Vs. Brian Mendoza\n• Emiliano Vargas Vs. Omar
-  Juarez\n• Nikita Tszyu Vs. Roberto Valenzuela Jr.\nSTATUS: W1 Unanimous
-  Decision\n• Marco Romero Vs. Cruse Stewart
+ slak\nSTATUS: W1 R3 TKO\n• Vergil Ortiz Jr. Vs. Brian Mendoza\nSTATUS: W
+ 1 Majority Decision\n• Emiliano Vargas Vs. Omar Juarez\nSTATUS: W1 Split
+  Decision\n• Nikita Tszyu Vs. Roberto Valenzuela Jr.\nSTATUS: W1 Unanimo
+ us Decision\n• Marco Romero Vs. Cruse Stewart\nSTATUS: W1 R1 KO\n• Eli
+ jah Garcia Vs. Thomas O'Toole\nSTATUS: W1 R5 KO
 URL:https://www.boxingscene.com/events/david-benavidez-vs-micha-cieslak
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:David Benavidez vs Michal Cieslak
