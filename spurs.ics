@@ -618,30 +618,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401937080@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261205T234701Z
-LAST-MODIFIED:20261205T234701Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:TBD - San Antonio Spurs
-LOCATION:
-DESCRIPTION:TBD\n\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n-
-  Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- J
- a'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\
- n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaint
- ance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama
-URL:https://www.espn.com/nba/game/_/gameId/401937080/spurs-tbd
+SEQUENCE:1
+DTSTAMP:20261206T054701Z
+LAST-MODIFIED:20261206T054701Z
+DTSTART;TZID=Asia/Bangkok:20261209T093000
+DTEND;TZID=Asia/Bangkok:20261209T120000
+SUMMARY:Memphis Grizzlies - San Antonio Spurs
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:Memphis Grizzlies\n- Cameron Boozer (Out)\n- Cedric Coward\n- Z
+ ach Edey\n- Jerami Grant (Out)\n- Taylor Hendricks\n- GG Jackson (Out)\n- 
+ Ty Jerome\n- Karim Lopez\n- Lawson Lovering\n- Jahmai Mashack\n- Kris Murr
+ ay\n- Scotty Pippen Jr. (Out)\n- Quinten Post\n- Olivier-Maxence Prosper\n
+ - Richie Saunders (Out)\n- Javon Small\n- Cam Spencer\n- Isaiah Stewart\n-
+  Jaylen Wells\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Ca
+ rter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'K
+ obi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- 
+ David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintanc
+ e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเร
+ ิ่ม: พ. 9 ธ.ค. 09:30 น. (เวลาไทย)
+URL:https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TBD - San Antonio Spurs
-TRIGGER:PT8H
+DESCRIPTION:Memphis Grizzlies - San Antonio Spurs
+TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:TBD - San Antonio Spurs
-TRIGGER:PT9H
+DESCRIPTION:Memphis Grizzlies - San Antonio Spurs
+TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
