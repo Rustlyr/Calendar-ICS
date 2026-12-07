@@ -618,24 +618,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401937080@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261206T054701Z
-LAST-MODIFIED:20261206T054701Z
+SEQUENCE:2
+DTSTAMP:20261207T234701Z
+LAST-MODIFIED:20261207T234701Z
 DTSTART;TZID=Asia/Bangkok:20261209T093000
 DTEND;TZID=Asia/Bangkok:20261209T120000
 SUMMARY:Memphis Grizzlies - San Antonio Spurs
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:Memphis Grizzlies\n- Cameron Boozer (Out)\n- Cedric Coward\n- Z
- ach Edey\n- Jerami Grant (Out)\n- Taylor Hendricks\n- GG Jackson (Out)\n- 
- Ty Jerome\n- Karim Lopez\n- Lawson Lovering\n- Jahmai Mashack\n- Kris Murr
- ay\n- Scotty Pippen Jr. (Out)\n- Quinten Post\n- Olivier-Maxence Prosper\n
- - Richie Saunders (Out)\n- Javon Small\n- Cam Spencer\n- Isaiah Stewart\n-
-  Jaylen Wells\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Ca
- rter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'K
- obi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- 
- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintanc
- e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเร
- ิ่ม: พ. 9 ธ.ค. 09:30 น. (เวลาไทย)
+DESCRIPTION:Memphis Grizzlies\n- Cameron Boozer (Out)\n- Cedric Coward (Day
+ -To-Day)\n- Zach Edey\n- Jerami Grant (Out)\n- Taylor Hendricks\n- GG Jack
+ son (Out)\n- Ty Jerome (Day-To-Day)\n- Karim Lopez\n- Lawson Lovering\n- J
+ ahmai Mashack\n- Kris Murray\n- Scotty Pippen Jr. (Out)\n- Quinten Post\n-
+  Olivier-Maxence Prosper\n- Richie Saunders (Out)\n- Javon Small\n- Cam Sp
+ encer\n- Isaiah Stewart\n- Jaylen Wells\n\nSan Antonio Spurs\n- Harrison B
+ arnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagn
+ ie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris (
+ Out)\n- Keldon Johnson\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLa
+ ughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- V
+ ictor Wembanyama\nเริ่ม: พ. 9 ธ.ค. 09:30 น. (เวล
+ าไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
