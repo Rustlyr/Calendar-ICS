@@ -306,9 +306,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:18
-DTSTAMP:20261207T054702Z
-LAST-MODIFIED:20261207T054702Z
+SEQUENCE:19
+DTSTAMP:20261207T064701Z
+LAST-MODIFIED:20261207T064701Z
 DTSTART;TZID=Asia/Bangkok:20261206T040000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:Falcon 9 · NROL-132
@@ -319,9 +319,9 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
- ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=z-838WHey7A\
- nhttps://www.youtube.com/watch?v=616dSPCHYio\nhttps://x.com/i/broadcasts/2
- kEmZgyAnXEyJk
+ ผล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nh
+ ttps://www.youtube.com/watch?v=z-838WHey7A\nhttps://www.youtube.com/watch?
+ v=616dSPCHYio\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJk
 URL:https://www.youtube.com/watch?v=z-838WHey7A
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -414,26 +414,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-d3bd7fb2-fac6-49fc-ae52-cee07d2fde67@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261114T200026Z
-LAST-MODIFIED:20261114T200026Z
+SEQUENCE:2
+DTSTAMP:20261207T064701Z
+LAST-MODIFIED:20261207T064701Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Falcon Heavy · Griffin Mission One
 LOCATION:Launch Complex 39A\, Kennedy Space Center\, FL\, USA
-DESCRIPTION:
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Falcon Heavy · Griffin Mission One
-TRIGGER:PT8H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Falcon Heavy · Griffin Mission One
-TRIGGER:PT9H
-END:VALARM
+DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
+ ไม่มีกำหนด
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-f3a1a032-5cca-4733-9ca8-04a5a1dba222@rustlyr.github.io
