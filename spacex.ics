@@ -306,9 +306,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261207T074701Z
-LAST-MODIFIED:20261207T074701Z
+SEQUENCE:21
+DTSTAMP:20261207T084702Z
+LAST-MODIFIED:20261207T084702Z
 DTSTART;TZID=Asia/Bangkok:20261206T040000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:Falcon 9 · NROL-132
@@ -320,9 +320,9 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
- เร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?
- v=z-838WHey7A\nhttps://www.youtube.com/watch?v=616dSPCHYio\nhttps://x.com/
- i/broadcasts/2kEmZgyAnXEyJk
+ เร็จ\nผล: ปล่อยสำเร็จ\nถ่ายท
+ อดสด:\nhttps://www.youtube.com/watch?v=z-838WHey7A\nhttps://www.yo
+ utube.com/watch?v=616dSPCHYio\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJk
 URL:https://www.youtube.com/watch?v=z-838WHey7A
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -339,17 +339,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261204T204701Z
-LAST-MODIFIED:20261204T204701Z
+SEQUENCE:4
+DTSTAMP:20261207T084702Z
+LAST-MODIFIED:20261207T084702Z
 DTSTART;TZID=Asia/Bangkok:20261207T225000
 DTEND;TZID=Asia/Bangkok:20261207T235000
 SUMMARY:Falcon 9 · OneWeb 21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2OdEav
- MdqmBpqy\nเริ่ม: จ. 7 ธ.ค. 22:50 น. (เวลาไท
- ย)
-URL:https://x.com/i/broadcasts/2OdEavMdqmBpqy
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=o
+ REOOdFlpJ8\nhttps://www.youtube.com/watch?v=AR5Vge3Cf48\nhttps://x.com/i/b
+ roadcasts/2OdEavMdqmBpqy\nเริ่ม: จ. 7 ธ.ค. 22:50 น. (เ
+ วลาไทย)
+URL:https://www.youtube.com/watch?v=oREOOdFlpJ8
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
