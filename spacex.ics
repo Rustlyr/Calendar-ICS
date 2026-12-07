@@ -306,9 +306,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-5591cfa3-6336-41ab-a37a-7c57aa28ab5f@rustlyr.github.io
-SEQUENCE:32
-DTSTAMP:20261207T194701Z
-LAST-MODIFIED:20261207T194701Z
+SEQUENCE:33
+DTSTAMP:20261207T204701Z
+LAST-MODIFIED:20261207T204701Z
 DTSTART;TZID=Asia/Bangkok:20261206T040000
 DTEND;TZID=Asia/Bangkok:20261206T050000
 SUMMARY:Falcon 9 · NROL-132
@@ -327,9 +327,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
- ำเร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/wat
- ch?v=z-838WHey7A\nhttps://www.youtube.com/watch?v=616dSPCHYio\nhttps://x.c
- om/i/broadcasts/2kEmZgyAnXEyJk
+ ำเร็จ\nผล: ปล่อยสำเร็จ\nถ่าย
+ ทอดสด:\nhttps://www.youtube.com/watch?v=z-838WHey7A\nhttps://www
+ .youtube.com/watch?v=616dSPCHYio\nhttps://x.com/i/broadcasts/2kEmZgyAnXEyJ
+ k
 URL:https://www.youtube.com/watch?v=z-838WHey7A
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -398,25 +399,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261202T204702Z
-LAST-MODIFIED:20261202T204702Z
+SEQUENCE:1
+DTSTAMP:20261207T204701Z
+LAST-MODIFIED:20261207T204701Z
 DTSTART;TZID=Asia/Bangkok:20261213T072000
 DTEND;TZID=Asia/Bangkok:20261213T082000
-SUMMARY:Falcon 9 · USSF-xxx ("TH-4")
+SUMMARY:Falcon 9 · USSF-321
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เริ่ม: อา. 13 ธ.ค. 07:20 น. (เวลา
- ไทย)
+DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2OdEeK
+ lkKOygBk\nเริ่ม: อา. 13 ธ.ค. 07:20 น. (เวลาไ
+ ทย)
+URL:https://x.com/i/broadcasts/2OdEeKlkKOygBk
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · USSF-xxx ("TH-4")
+DESCRIPTION:Falcon 9 · USSF-321
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · USSF-xxx ("TH-4")
+DESCRIPTION:Falcon 9 · USSF-321
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -441,6 +444,32 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · USSF-xxx ("R-8")
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261207T204701Z
+LAST-MODIFIED:20261207T204701Z
+DTSTART;TZID=Asia/Bangkok:20261219T041400
+DTEND;TZID=Asia/Bangkok:20261219T051400
+SUMMARY:Falcon 9 · Starlink Group 15-21
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2dKrPq
+ EaKJeVlP\nเริ่ม: ส. 19 ธ.ค. 04:14 น. (เวลาไท
+ ย)
+URL:https://x.com/i/broadcasts/2dKrPqEaKJeVlP
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Starlink Group 15-21
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Starlink Group 15-21
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
