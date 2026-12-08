@@ -347,17 +347,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261208T164701Z
-LAST-MODIFIED:20261208T164701Z
+SEQUENCE:8
+DTSTAMP:20261208T174701Z
+LAST-MODIFIED:20261208T174701Z
 DTSTART;TZID=Asia/Bangkok:20261207T225000
 DTEND;TZID=Asia/Bangkok:20261207T235000
 SUMMARY:Falcon 9 · OneWeb 21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
- ยสำเร็จ\nถ่ายทอดสด:\nhttps://www.youtube.c
- om/watch?v=-vXedsRcBMI\nhttps://www.youtube.com/watch?v=AR5Vge3Cf48\nhttps
- ://x.com/i/broadcasts/2OdEavMdqmBpqy
+ ยสำเร็จ\nผล: ปล่อยสำเร็จ\nถ่
+ ายทอดสด:\nhttps://www.youtube.com/watch?v=-vXedsRcBMI\nhttps
+ ://www.youtube.com/watch?v=AR5Vge3Cf48\nhttps://x.com/i/broadcasts/2OdEavM
+ dqmBpqy
 URL:https://www.youtube.com/watch?v=-vXedsRcBMI
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
