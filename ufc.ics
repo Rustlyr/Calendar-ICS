@@ -118,19 +118,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600061401@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261207T234701Z
-LAST-MODIFIED:20261207T234701Z
+SEQUENCE:9
+DTSTAMP:20261208T054701Z
+LAST-MODIFIED:20261208T054701Z
 DTSTART;TZID=Asia/Bangkok:20261213T050000
 DTEND;TZID=Asia/Bangkok:20261213T120000
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 DESCRIPTION:Early Prelims\n\n• Conceição VS Rojas\n\n• Hill VS Dyer\n
- \n• Cavalcanti VS Montague\n\nPrelims\n\n• Pasley VS Tafa\n\n• Gutie
- rrez VS Haddon\n\n• Hooper VS Padilla\n\n• Phillips VS Ewing\n\nMain C
- ard\n\n• Pinas VS Ewert\n\n• Green VS Gordon\n\n• Moreno VS Johnson\
- n\n• Pereira VS Pavlovich\n\n• Oliveira VS Lopes\nเริ่ม: อ
- า. 13 ธ.ค. 05:00 น. (เวลาไทย)
+ \n• Wellmaker VS Yannis\n\n• Cavalcanti VS Montague\n\nPrelims\n\n• 
+ Pasley VS Tafa\n\n• Gutierrez VS Haddon\n\n• Hooper VS Padilla\n\n• 
+ Phillips VS Ewing\n\nMain Card\n\n• Pinas VS Ewert\n\n• Green VS Gordo
+ n\n\n• Moreno VS Johnson\n\n• Pereira VS Pavlovich\n\n• Oliveira VS 
+ Lopes\nเริ่ม: อา. 13 ธ.ค. 05:00 น. (เวลาไท
+ ย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
