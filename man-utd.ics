@@ -733,14 +733,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401915371@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261208T210501Z
-LAST-MODIFIED:20261208T210501Z
+SEQUENCE:12
+DTSTAMP:20261208T211001Z
+LAST-MODIFIED:20261208T211001Z
 DTSTART;TZID=Asia/Bangkok:20261209T030000
 DTEND;TZID=Asia/Bangkok:20261209T050000
 SUMMARY:Manchester United - RB Leipzig
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 47'\n1-0\n\n1st Half 1-0\n2nd Half 0-0\n\nGoals:\n33' Ma
+DESCRIPTION:LIVE : 52'\n1-0\n\n1st Half 1-0\n2nd Half 0-0\n\nGoals:\n33' Ma
  son Mount · Manchester United\nเริ่ม: พ. 9 ธ.ค. 03:00 น
  . (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401915371
