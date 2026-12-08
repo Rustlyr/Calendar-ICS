@@ -687,15 +687,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910115@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261208T174701Z
+LAST-MODIFIED:20261208T174701Z
 DTSTART;TZID=Asia/Bangkok:20261216T080000
 DTEND;TZID=Asia/Bangkok:20261216T103000
 SUMMARY:Cleveland Cavaliers - San Antonio Spurs
 LOCATION:Rocket Arena\, Cleveland\, OH
-DESCRIPTION:เริ่ม: พ. 16 ธ.ค. 08:00 น. (เวลาไ
- ทย)
+DESCRIPTION:Cleveland Cavaliers\n- Jarrett Allen\n- Zack Austin\n- Thomas B
+ ryant\n- Khalifa Diop\n- James Harden\n- Mario Hezonja\n- Sam Merrill\n- R
+ iley Minix\n- Donovan Mitchell\n- Evan Mobley (Out)\n- Norchad Omier (Out)
+ \n- Craig Porter Jr.\n- Tyrese Proctor\n- Meleek Thomas (Day-To-Day)\n- Na
+ e'Qwan Tomlin (Out)\n- Jaylon Tyson\n- Ernest Udeh Jr.\n- Peyton Watson\n\
+ nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- S
+ tephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n-
+  Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- David Jones Garc
+ ia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarri
+ s Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: พ. 16
+  ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
