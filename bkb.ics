@@ -17,6 +17,37 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:sportcal-bkb-bkb-62-los-angeles@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261208T144701Z
+LAST-MODIFIED:20261208T144701Z
+DTSTART;TZID=Asia/Bangkok:20261206T080000
+DTEND;TZID=Asia/Bangkok:20261206T120000
+SUMMARY:BKB 62 Los Angeles: Ortiz vs Duran
+LOCATION:The Orpheum Theatre\, Los Angeles
+DESCRIPTION:Fight Card\n\n• Lujan VS East\nSTATUS: W1 Unanimous Decision\
+ n\n• Liera VS Spivey\nSTATUS: W1 R1 KO\n\n• Rahman VS Williams\nSTATUS
+ : W1 R3 KO\n\n• Vargas VS Crowder\nSTATUS: W1 R1 KO\n\n• Tanori VS Bar
+ gallo\nSTATUS: W1 R4 TKO (DS)\n\n• Corrales VS Leu-Pierre\nSTATUS: W1 R4
+  KO\n\n• Angulo VS Mora\nSTATUS: W1 R1 KO\n\n• Ramirez VS Angelcor\nST
+ ATUS: W1 Split Decision\n\n• Chalmers VS Burns\nSTATUS: W1 R1 KO\n\n• 
+ Altamimi VS Howell\nSTATUS: W1 R1 KO\n\n• Jr. VS Mathison\nSTATUS: W2 Un
+ animous Decision\n\n• Ortiz VS Jr.\nSTATUS: W2 R2 KO
+URL:https://bkbbareknuckle.com/schedule/bkb-62-los-angeles/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BKB 62 Los Angeles: Ortiz vs Duran
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BKB 62 Los Angeles: Ortiz vs Duran
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-bkb-bkb-63-foxwoods@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261123T072730Z
