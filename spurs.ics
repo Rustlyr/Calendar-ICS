@@ -618,15 +618,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401937080@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261209T030502Z
-LAST-MODIFIED:20261209T030502Z
+SEQUENCE:10
+DTSTAMP:20261209T031001Z
+LAST-MODIFIED:20261209T031001Z
 DTSTART;TZID=Asia/Bangkok:20261209T093000
 DTEND;TZID=Asia/Bangkok:20261209T120000
 SUMMARY:Memphis Grizzlies - San Antonio Spurs
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:LIVE : 4:24 - 1st\n7-19\n\nQ1 7-19\nเริ่ม: พ. 9 ธ
- .ค. 09:30 น. (เวลาไทย)
+DESCRIPTION:LIVE : 2:11 - 1st\n13-25\n\nQ1 13-25\nเริ่ม: พ. 9 
+ ธ.ค. 09:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game?gameId=401937080
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -643,24 +643,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910102@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261208T184701Z
-LAST-MODIFIED:20261208T184701Z
+SEQUENCE:3
+DTSTAMP:20261209T031001Z
+LAST-MODIFIED:20261209T031001Z
 DTSTART;TZID=Asia/Bangkok:20261214T070000
 DTEND;TZID=Asia/Bangkok:20261214T093000
 SUMMARY:San Antonio Spurs - LA Clippers
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gi
- llespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson\n- David 
- Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintanc
- e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\nLA Cli
- ppers\n- Bradley Beal (Out)\n- Cam Christie\n- Gradey Dick\n- Kris Dunn\n-
-  Darius Garland\n- Rui Hachimura\n- Brandon Ingram\n- Isaiah Jackson\n- De
- rrick Jones Jr.\n- Brook Lopez\n- Nick Martinelli\n- Baba Miller\n- Jordan
-  Miller (Out)\n- Yanic Konan Niederhauser (Out)\n- Jalen Pickett\n- Kobe S
- anders\n- Max Strus\n- Keaton Wagler\n- Blake Wesley\nเริ่ม: จ
- . 14 ธ.ค. 07:00 น. (เวลาไทย)
+ llespie\n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon John
+ son\n- David Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jay
+ den Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembany
+ ama\n\nLA Clippers\n- Bradley Beal (Out)\n- Cam Christie\n- Gradey Dick\n-
+  Kris Dunn\n- Darius Garland\n- Rui Hachimura\n- Brandon Ingram\n- Isaiah 
+ Jackson\n- Derrick Jones Jr.\n- Brook Lopez\n- Nick Martinelli\n- Baba Mil
+ ler\n- Jordan Miller (Out)\n- Yanic Konan Niederhauser (Out)\n- Jalen Pick
+ ett\n- Kobe Sanders\n- Max Strus\n- Keaton Wagler\n- Blake Wesley\nเร
+ ิ่ม: จ. 14 ธ.ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910102/clippers-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -677,9 +677,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910115@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261209T014701Z
-LAST-MODIFIED:20261209T014701Z
+SEQUENCE:4
+DTSTAMP:20261209T031001Z
+LAST-MODIFIED:20261209T031001Z
 DTSTART;TZID=Asia/Bangkok:20261216T080000
 DTEND;TZID=Asia/Bangkok:20261216T103000
 SUMMARY:Cleveland Cavaliers - San Antonio Spurs
@@ -690,11 +690,11 @@ DESCRIPTION:Cleveland Cavaliers\n- Jarrett Allen\n- Zack Austin\n- Thomas B
  r Jr.\n- Tyrese Proctor\n- Meleek Thomas (Day-To-Day)\n- Nae'Qwan Tomlin (
  Out)\n- Jaylon Tyson\n- Ernest Udeh Jr.\n- Peyton Watson\n\nSan Antonio Sp
  urs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n
- - Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper\n
- - Tobias Harris (Out)\n- Keldon Johnson\n- David Jones Garcia\n- Luke Korn
- et (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr
- .\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: พ. 16 ธ.ค.
-  08:00 น. (เวลาไทย)
+ - Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper (
+ Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson\n- David Jones Garcia
+ \n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- T
+ arris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: พ
+ . 16 ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
