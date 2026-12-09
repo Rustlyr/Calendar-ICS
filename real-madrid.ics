@@ -723,14 +723,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401915367@rustlyr.github.io
-SEQUENCE:21
-DTSTAMP:20261209T214702Z
-LAST-MODIFIED:20261209T214702Z
+SEQUENCE:22
+DTSTAMP:20261209T215002Z
+LAST-MODIFIED:20261209T215002Z
 DTSTART;TZID=Asia/Bangkok:20261210T030000
 DTEND;TZID=Asia/Bangkok:20261210T050000
 SUMMARY:Arsenal - Real Madrid
 LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:LIVE : 88'\n2-4\n\n1st Half 2-4\n2nd Half 0-0\n\nGoals:\n2' Kyl
+DESCRIPTION:LIVE : 89'\n2-4\n\n1st Half 2-4\n2nd Half 0-0\n\nGoals:\n2' Kyl
  ian Mbappé · Real Madrid\n4' Yan Diomande · Real Madrid\n13' Martin Ød
  egaard · Arsenal\n19' Kylian Mbappé · Real Madrid\n38' Viktor Gyökeres
   · Arsenal\n45'+3' Jude Bellingham · Real Madrid\nเริ่ม: พ
