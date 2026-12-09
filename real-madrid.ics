@@ -723,21 +723,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401915367@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261209T215002Z
-LAST-MODIFIED:20261209T215002Z
+SEQUENCE:23
+DTSTAMP:20261209T215502Z
+LAST-MODIFIED:20261209T215502Z
 DTSTART;TZID=Asia/Bangkok:20261210T030000
-DTEND;TZID=Asia/Bangkok:20261210T050000
+DTEND;TZID=Asia/Bangkok:20261210T045349
 SUMMARY:Arsenal - Real Madrid
 LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:LIVE : 89'\n2-4\n\n1st Half 2-4\n2nd Half 0-0\n\nGoals:\n2' Kyl
- ian Mbappé · Real Madrid\n4' Yan Diomande · Real Madrid\n13' Martin Ød
- egaard · Arsenal\n19' Kylian Mbappé · Real Madrid\n38' Viktor Gyökeres
-  · Arsenal\n45'+3' Jude Bellingham · Real Madrid\nเริ่ม: พ
- ฤ. 10 ธ.ค. 03:00 น. (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401915367
+DESCRIPTION:FINAL : Real Madrid DRAW\n2-4\n\n1st Half 2-4\n2nd Half 0-0\n\n
+ Goals:\n2' Kylian Mbappé · Real Madrid\n4' Yan Diomande · Real Madrid\n
+ 13' Martin Ødegaard · Arsenal\n19' Kylian Mbappé · Real Madrid\n38' Vi
+ ktor Gyökeres · Arsenal\n45'+3' Jude Bellingham · Real Madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsena
+ l
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Arsenal - Real Madrid
