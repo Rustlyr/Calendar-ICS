@@ -746,15 +746,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261209T174701Z
+LAST-MODIFIED:20261209T174701Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
 LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:เริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลา
- ไทย)
+DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
+ t (Out)\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\
+ n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard (Out)\n- Alijah Martin\n- K
+ evin McCullar Jr.\n- Collin Murray-Boyles\n- Jakob Poeltl\n- Immanuel Quic
+ kley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spur
+ s\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- 
+ Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper (Da
+ y-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Day-To-Day)\n- David J
+ ones Garcia\n- Luke Kornet (Day-To-Day)\n- Jordan McLaughlin\n- Jayden Qua
+ intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n
+ เริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
