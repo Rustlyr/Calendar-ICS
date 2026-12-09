@@ -347,9 +347,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@rustlyr.github.io
-SEQUENCE:26
-DTSTAMP:20261209T114702Z
-LAST-MODIFIED:20261209T114702Z
+SEQUENCE:27
+DTSTAMP:20261209T124701Z
+LAST-MODIFIED:20261209T124701Z
 DTSTART;TZID=Asia/Bangkok:20261207T225000
 DTEND;TZID=Asia/Bangkok:20261207T235000
 SUMMARY:Falcon 9 · OneWeb 21
@@ -366,9 +366,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
  ร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
- ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttps://w
- ww.youtube.com/watch?v=-vXedsRcBMI\nhttps://www.youtube.com/watch?v=AR5Vge
- 3Cf48\nhttps://x.com/i/broadcasts/2OdEavMdqmBpqy
+ ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
+ จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=-vXedsR
+ cBMI\nhttps://www.youtube.com/watch?v=AR5Vge3Cf48\nhttps://x.com/i/broadca
+ sts/2OdEavMdqmBpqy
 URL:https://www.youtube.com/watch?v=-vXedsRcBMI
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
