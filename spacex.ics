@@ -388,17 +388,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8fca9e92-5fe8-405e-8713-a4c9ccff9c95@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261209T004701Z
-LAST-MODIFIED:20261209T004701Z
+SEQUENCE:3
+DTSTAMP:20261210T134701Z
+LAST-MODIFIED:20261210T134701Z
 DTSTART;TZID=Asia/Bangkok:20261210T210000
 DTEND;TZID=Asia/Bangkok:20261210T220000
 SUMMARY:Falcon 9 · NROL-53
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2kEKJM
- MMkmNnPq\nเริ่ม: พฤ. 10 ธ.ค. 21:00 น. (เวลาไ
- ทย)
-URL:https://x.com/i/broadcasts/2kEKJMMMkmNnPq
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=M
+ 0POdCgWevQ\nhttps://www.youtube.com/watch?v=A98HPpLJ_VU\nhttps://x.com/i/b
+ roadcasts/2kEKJMMMkmNnPq\nเริ่ม: พฤ. 10 ธ.ค. 21:00 น. 
+ (เวลาไทย)
+URL:https://www.youtube.com/watch?v=M0POdCgWevQ
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
@@ -414,17 +415,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261207T204701Z
-LAST-MODIFIED:20261207T204701Z
+SEQUENCE:2
+DTSTAMP:20261210T134701Z
+LAST-MODIFIED:20261210T134701Z
 DTSTART;TZID=Asia/Bangkok:20261213T072000
 DTEND;TZID=Asia/Bangkok:20261213T082000
 SUMMARY:Falcon 9 · USSF-321
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2OdEeK
- lkKOygBk\nเริ่ม: อา. 13 ธ.ค. 07:20 น. (เวลาไ
- ทย)
-URL:https://x.com/i/broadcasts/2OdEeKlkKOygBk
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=U
+ BjU6bTe1iw\nhttps://x.com/i/broadcasts/2OdEeKlkKOygBk\nเริ่ม: 
+ อา. 13 ธ.ค. 07:20 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
