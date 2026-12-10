@@ -387,23 +387,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-8fca9e92-5fe8-405e-8713-a4c9ccff9c95-was-202612101400@r
- ustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261210T144701Z
-LAST-MODIFIED:20261210T144701Z
-DTSTART;TZID=Asia/Bangkok:20261210T210000
-DTEND;TZID=Asia/Bangkok:20261210T220000
-SUMMARY:Falcon 9 · NROL-53
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เลื่อนไป ศ. 11 ธ.ค. 21:00 น. (เวล
- าไทย)\nเริ่ม: พฤ. 10 ธ.ค. 21:00 น. (เวล
- าไทย)
-URL:https://www.youtube.com/watch?v=M0POdCgWevQ
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-spacex-8fca9e92-5fe8-405e-8713-a4c9ccff9c95@rustlyr.github.io
 SEQUENCE:4
 DTSTAMP:20261210T144701Z
