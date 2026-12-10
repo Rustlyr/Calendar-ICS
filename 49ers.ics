@@ -318,9 +318,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873120@rustlyr.github.io
-SEQUENCE:19
-DTSTAMP:20261210T164701Z
-LAST-MODIFIED:20261210T164701Z
+SEQUENCE:20
+DTSTAMP:20261210T233201Z
+LAST-MODIFIED:20261210T233201Z
 DTSTART;TZID=Asia/Bangkok:20261214T042500
 DTEND;TZID=Asia/Bangkok:20261214T074000
 SUMMARY:San Francisco 49ers - Los Angeles Rams
@@ -348,29 +348,28 @@ DESCRIPTION:San Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Bre
  earsall (Injured Reserve)\n- De'Zhaun Stribling (Injured Reserve)\n- Jake 
  Tonges (Injured Reserve)\n- Brett Toth (Questionable)\n- C.J. West (Injure
  d Reserve)\n- Nick Zakelj (Injured Reserve)\n\nLos Angeles Rams\n- Tutu At
- well (Questionable)\n- Steve Avila\n- Stetson Bennett IV\n- Blake Corum\n-
-  CJ Daniels\n- Justin Dedich\n- Kevin Dotson\n- Tyler Higbee\n- Alaric Jac
- kson\n- Max Klare\n- Beaux Limmer\n- Warren McClendon Jr.\n- Konata Mumpfi
- eld\n- Colby Parkinson\n- Brennan Presley\n- David Quessenberry\n- Ronnie 
- Rivers\n- Coleman Shelton (Questionable)\n- Ty Simpson\n- Xavier Smith\n- 
- Matthew Stafford\n- Jack Stoll\n- Keagen Trost\n- Kyren Williams (Question
- able)\n- Wesley Bailey\n- Kam Curl (Questionable)\n- Tyler Davis\n- Shaun 
- Dolac\n- Aaron Donald\n- Braden Fiske\n- Emmanuel Forbes Jr.\n- Myles Garr
- ett (Questionable)\n- Ty Hamilton\n- Desjuan Johnson\n- Kamren Kinchens\n-
-  Quentin Lake\n- Cam Lampkin\n- Nate Landman\n- Jaylen McCollough\n- Trent
-  McDuffie\n- Larrell Murchison\n- Darryl Peterson III\n- Maximus Pulley\n-
-  Omar Speights (Doubtful)\n- Josaiah Stewart\n- Grant Stuard\n- Kobie Turn
- er\n- Josh Wallace\n- Byron Young\n- Bryce Baringer\n- Joe Cardona\n- Josh
- ua Karty\n- Brandon McManus\n- Davante Adams (Injured Reserve)\n- Davis Al
- len (Injured Reserve)\n- Matthew Caldwell (Injured Reserve)\n- Dean Connor
- s (Injured Reserve)\n- Ethan Evans (Injured Reserve)\n- Terrance Ferguson 
- (Injured Reserve)\n- Poona Ford (Injured Reserve)\n- Blake Grupe (Injured 
- Reserve)\n- Dylan McMahon (Injured Reserve)\n- Zech McPhearson (Questionab
- le)\n- Bill Murray (Injured Reserve)\n- Puka Nacua (Injured Reserve)\n- Da
- niel Rickert (Injured Reserve)\n- Keir Thomas II (Questionable)\n- Eddie W
- alls III (Injured Reserve)\n- Jaylen Watson (Injured Reserve)\n- Jordan Wh
- ittington (Injured Reserve)\nเริ่ม: จ. 14 ธ.ค. 04:25 น. 
- (เวลาไทย)
+ well\n- Steve Avila\n- Stetson Bennett IV\n- Blake Corum\n- CJ Daniels\n- 
+ Justin Dedich\n- Kevin Dotson\n- Tyler Higbee\n- Alaric Jackson\n- Max Kla
+ re\n- Beaux Limmer\n- Warren McClendon Jr.\n- Konata Mumpfield\n- Colby Pa
+ rkinson\n- Brennan Presley\n- David Quessenberry\n- Ronnie Rivers\n- Colem
+ an Shelton\n- Ty Simpson\n- Xavier Smith\n- Matthew Stafford\n- Jack Stoll
+ \n- Keagen Trost\n- Kyren Williams (Questionable)\n- Wesley Bailey\n- Kam 
+ Curl\n- Tyler Davis\n- Shaun Dolac\n- Aaron Donald\n- Braden Fiske\n- Emma
+ nuel Forbes Jr.\n- Myles Garrett (Questionable)\n- Ty Hamilton\n- Desjuan 
+ Johnson\n- Kamren Kinchens\n- Quentin Lake\n- Cam Lampkin\n- Nate Landman\
+ n- Jaylen McCollough\n- Trent McDuffie\n- Larrell Murchison\n- Darryl Pete
+ rson III\n- Maximus Pulley\n- Omar Speights (Doubtful)\n- Josaiah Stewart\
+ n- Grant Stuard\n- Kobie Turner\n- Josh Wallace\n- Byron Young\n- Bryce Ba
+ ringer\n- Joe Cardona\n- Joshua Karty\n- Brandon McManus\n- Davante Adams 
+ (Injured Reserve)\n- Davis Allen (Injured Reserve)\n- Matthew Caldwell (In
+ jured Reserve)\n- Dean Connors (Injured Reserve)\n- Ethan Evans (Injured R
+ eserve)\n- Terrance Ferguson (Injured Reserve)\n- Poona Ford (Injured Rese
+ rve)\n- Blake Grupe (Injured Reserve)\n- Dylan McMahon (Injured Reserve)\n
+ - Zech McPhearson (Questionable)\n- Bill Murray (Injured Reserve)\n- Puka 
+ Nacua (Injured Reserve)\n- Daniel Rickert (Injured Reserve)\n- Keir Thomas
+  II (Questionable)\n- Eddie Walls III (Injured Reserve)\n- Jaylen Watson (
+ Injured Reserve)\n- Jordan Whittington (Injured Reserve)\nเริ่ม:
+  จ. 14 ธ.ค. 04:25 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
