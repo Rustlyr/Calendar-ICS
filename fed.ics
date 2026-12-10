@@ -17,35 +17,6 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sportcal-fomc-2026-12-09@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261101T215808Z
-LAST-MODIFIED:20261101T215808Z
-DTSTART;TZID=Asia/Bangkok:20261210T020000
-DTEND;TZID=Asia/Bangkok:20261210T033000
-SUMMARY:FOMC Rate Decision + Dot Plot
-LOCATION:Federal Reserve\, Washington D.C.
-DESCRIPTION:ประกาศอัตราดอกเบี้ยนโ
- ยบาย ตามด้วยประธาน Fed แถลงข
- ่าว 30 นาทีหลังประกาศ\nมี Dot Plot: 
- กรรมการ Fed คาดการณ์ดอกเบี้ย
- และเศรษฐกิจ\nเริ่ม: พฤ. 10 ธ.ค. 02
- :00 น. (เวลาไทย)
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision + Dot Plot
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision + Dot Plot
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-fomc-2027-01-27@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261101T215808Z
