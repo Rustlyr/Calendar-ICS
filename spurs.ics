@@ -746,24 +746,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261210T174527Z
-LAST-MODIFIED:20261210T174527Z
+SEQUENCE:4
+DTSTAMP:20261210T234701Z
+LAST-MODIFIED:20261210T234701Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
 LOCATION:Scotiabank Arena\, Toronto\, ON
 DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
- t (Out)\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\
- n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard (Out)\n- Alijah Martin\n- K
- evin McCullar Jr.\n- Collin Murray-Boyles\n- Jakob Poeltl\n- Immanuel Quic
- kley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spur
- s\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- 
- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper (Da
- y-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David Jones Ga
- rcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\
- n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\nเ
- ริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
+ t\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\n- Tra
+ yce Jackson-Davis (Out)\n- Kawhi Leonard (Out)\n- Alijah Martin\n- Kevin M
+ cCullar Jr.\n- Collin Murray-Boyles\n- Jakob Poeltl\n- Immanuel Quickley\n
+ - Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spurs\n- H
+ arrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian
+  Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper (Day-To-D
+ ay)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David Jones Garcia\n
+ - Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tar
+ ris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\nเริ
+ ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
