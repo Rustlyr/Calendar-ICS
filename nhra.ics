@@ -16,4 +16,464 @@ TZOFFSETTO:+0700
 TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-winternationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:NHRA: NHRA Winternationals
+LOCATION:In-N-Out Burger Pomona Dragstrip
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-winternationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Winternationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Winternationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-fmp-nhra-arizona-nationals-presented-ngk-spark-2027@rustl
+ yr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:NHRA: FMP NHRA Arizona Nationals presented by NGK Spark Plugs
+LOCATION:Firebird Motorsports Park
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/fmp-nhra-arizona-nationals-presented-ngk-spark
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: FMP NHRA Arizona Nationals presented by NGK Spark Plugs
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: FMP NHRA Arizona Nationals presented by NGK Spark Plugs
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-gatornationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:NHRA: NHRA Gatornationals
+LOCATION:Gainesville Raceway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-gatornationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Gatornationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Gatornationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-4-wide-nationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:NHRA: NHRA 4-Wide Nationals
+LOCATION:zMax Dragway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-4-wide-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA 4-Wide Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA 4-Wide Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-potomac-nationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:NHRA: NHRA Potomac Nationals
+LOCATION:Maryland International Raceway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-potomac-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Potomac Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Potomac Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-new-england-nationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:NHRA: NHRA New England Nationals
+LOCATION:New England Dragway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-new-england-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA New England Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA New England Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-super-grip-nhra-thunder-valley-nationals-2027@rustlyr.git
+ hub.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:NHRA: Super Grip NHRA Thunder Valley Nationals
+LOCATION:Bristol Dragway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/super-grip-nhra-thunder-valley-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Super Grip NHRA Thunder Valley Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Super Grip NHRA Thunder Valley Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-summit-racing-equipment-nhra-nationals-2027@rustlyr.githu
+ b.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:NHRA: Summit Racing Equipment NHRA Nationals
+LOCATION:Summit Racing Equipment Motorsports Park
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/summit-racing-equipment-nhra-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Summit Racing Equipment NHRA Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Summit Racing Equipment NHRA Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-gerber-collision-glass-route-66-nhra-nationals-2027@rustl
+ yr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:NHRA: Gerber Collision & Glass Route 66 NHRA Nationals presented by
+  PEAK
+LOCATION:Route 66 Raceway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/gerber-collision-glass-route-66-nhra-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Gerber Collision & Glass Route 66 NHRA Nationals presente
+ d by PEAK
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Gerber Collision & Glass Route 66 NHRA Nationals presente
+ d by PEAK
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-denso-nhra-sonoma-nationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:NHRA: DENSO NHRA Sonoma Nationals
+LOCATION:Sonoma Raceway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/denso-nhra-sonoma-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: DENSO NHRA Sonoma Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: DENSO NHRA Sonoma Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-fvp-nhra-brainerd-nationals-presented-fmp-2027@rustlyr.gi
+ thub.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270823
+SUMMARY:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+LOCATION:Brainerd International Raceway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/fvp-nhra-brainerd-nationals-presented-fmp
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-cornwell-quality-tools-nhra-us-nationals-2027@rustlyr.git
+ hub.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270907
+SUMMARY:NHRA: Cornwell Quality Tools NHRA U.S. Nationals
+LOCATION:Lucas Oil Indianapolis Raceway Park
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/cornwell-quality-tools-nhra-us-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Cornwell Quality Tools NHRA U.S. Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Cornwell Quality Tools NHRA U.S. Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-great-lakes-nationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:NHRA: NHRA Great Lakes Nationals
+LOCATION:US 131 Motorsports Park
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-great-lakes-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Great Lakes Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Great Lakes Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-nationals-rock-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:NHRA: NHRA Nationals at The Rock
+LOCATION:Rockingham Dragway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-nationals-rock
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Nationals at The Rock
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Nationals at The Rock
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-napa-auto-parts-nhra-midwest-nationals-2027@rustlyr.githu
+ b.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:NHRA: NAPA Auto Parts NHRA Midwest Nationals
+LOCATION:World Wide Technology Raceway
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/napa-auto-parts-nhra-midwest-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NAPA Auto Parts NHRA Midwest Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NAPA Auto Parts NHRA Midwest Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-texas-nhra-fallnationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:NHRA: Texas NHRA FallNationals
+LOCATION:Texas Motorplex
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/texas-nhra-fallnationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Texas NHRA FallNationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: Texas NHRA FallNationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-las-vegas-nationals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:NHRA: NHRA Las Vegas Nationals
+LOCATION:The Strip at Las Vegas Motor Speedway (Fall)
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-las-vegas-nationals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Las Vegas Nationals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: NHRA Las Vegas Nationals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-n-out-burger-nhra-finals-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261210T174527Z
+LAST-MODIFIED:20261210T174527Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:NHRA: In-N-Out Burger NHRA Finals
+LOCATION:In-N-Out Burger Pomona Dragstrip
+DESCRIPTION:
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/n-out-burger-nhra-finals
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: In-N-Out Burger NHRA Finals
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NHRA: In-N-Out Burger NHRA Finals
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
