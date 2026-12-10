@@ -74,28 +74,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fomc-2027-03-17@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261112T174701Z
-LAST-MODIFIED:20261112T174701Z
+SEQUENCE:2
+DTSTAMP:20261210T144701Z
+LAST-MODIFIED:20261210T144701Z
 DTSTART;TZID=Asia/Bangkok:20270318T010000
 DTEND;TZID=Asia/Bangkok:20270318T023000
-SUMMARY:FOMC Rate Decision
+SUMMARY:FOMC Rate Decision + Dot Plot
 LOCATION:Federal Reserve\, Washington D.C.
 DESCRIPTION:ประกาศอัตราดอกเบี้ยนโ
  ยบาย ตามด้วยประธาน Fed แถลงข
- ่าว 30 นาทีหลังประกาศ\nเริ่ม: 
- พฤ. 18 มี.ค. 01:00 น. (เวลาไทย)
+ ่าว 30 นาทีหลังประกาศ\nมี Dot Plot: 
+ กรรมการ Fed คาดการณ์ดอกเบี้ย
+ และเศรษฐกิจ\nเริ่ม: พฤ. 18 มี.ค.
+  01:00 น. (เวลาไทย)
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -128,28 +130,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fomc-2027-06-09@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261112T174701Z
-LAST-MODIFIED:20261112T174701Z
+SEQUENCE:2
+DTSTAMP:20261210T144701Z
+LAST-MODIFIED:20261210T144701Z
 DTSTART;TZID=Asia/Bangkok:20270610T010000
 DTEND;TZID=Asia/Bangkok:20270610T023000
-SUMMARY:FOMC Rate Decision
+SUMMARY:FOMC Rate Decision + Dot Plot
 LOCATION:Federal Reserve\, Washington D.C.
 DESCRIPTION:ประกาศอัตราดอกเบี้ยนโ
  ยบาย ตามด้วยประธาน Fed แถลงข
- ่าว 30 นาทีหลังประกาศ\nเริ่ม: 
- พฤ. 10 มิ.ย. 01:00 น. (เวลาไทย)
+ ่าว 30 นาทีหลังประกาศ\nมี Dot Plot: 
+ กรรมการ Fed คาดการณ์ดอกเบี้ย
+ และเศรษฐกิจ\nเริ่ม: พฤ. 10 มิ.ย.
+  01:00 น. (เวลาไทย)
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -182,28 +186,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fomc-2027-09-15@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261112T174701Z
-LAST-MODIFIED:20261112T174701Z
+SEQUENCE:2
+DTSTAMP:20261210T144701Z
+LAST-MODIFIED:20261210T144701Z
 DTSTART;TZID=Asia/Bangkok:20270916T010000
 DTEND;TZID=Asia/Bangkok:20270916T023000
-SUMMARY:FOMC Rate Decision
+SUMMARY:FOMC Rate Decision + Dot Plot
 LOCATION:Federal Reserve\, Washington D.C.
 DESCRIPTION:ประกาศอัตราดอกเบี้ยนโ
  ยบาย ตามด้วยประธาน Fed แถลงข
- ่าว 30 นาทีหลังประกาศ\nเริ่ม: 
- พฤ. 16 ก.ย. 01:00 น. (เวลาไทย)
+ ่าว 30 นาทีหลังประกาศ\nมี Dot Plot: 
+ กรรมการ Fed คาดการณ์ดอกเบี้ย
+ และเศรษฐกิจ\nเริ่ม: พฤ. 16 ก.ย. 01
+ :00 น. (เวลาไทย)
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -236,28 +242,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fomc-2027-11-17@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261112T174701Z
-LAST-MODIFIED:20261112T174701Z
+SEQUENCE:1
+DTSTAMP:20261210T144701Z
+LAST-MODIFIED:20261210T144701Z
 DTSTART;TZID=Asia/Bangkok:20271118T020000
 DTEND;TZID=Asia/Bangkok:20271118T033000
-SUMMARY:FOMC Rate Decision
+SUMMARY:FOMC Rate Decision + Dot Plot
 LOCATION:Federal Reserve\, Washington D.C.
 DESCRIPTION:ประกาศอัตราดอกเบี้ยนโ
  ยบาย ตามด้วยประธาน Fed แถลงข
- ่าว 30 นาทีหลังประกาศ\nเริ่ม: 
- พฤ. 18 พ.ย. 02:00 น. (เวลาไทย)
+ ่าว 30 นาทีหลังประกาศ\nมี Dot Plot: 
+ กรรมการ Fed คาดการณ์ดอกเบี้ย
+ และเศรษฐกิจ\nเริ่ม: พฤ. 18 พ.ย. 02
+ :00 น. (เวลาไทย)
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:FOMC Rate Decision
+DESCRIPTION:FOMC Rate Decision + Dot Plot
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
