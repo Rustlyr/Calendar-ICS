@@ -318,9 +318,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873119@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261210T221701Z
-LAST-MODIFIED:20261210T221701Z
+SEQUENCE:9
+DTSTAMP:20261211T201701Z
+LAST-MODIFIED:20261211T201701Z
 DTSTART;TZID=Asia/Bangkok:20261214T010000
 DTEND;TZID=Asia/Bangkok:20261214T041500
 SUMMARY:Cincinnati Bengals - Kansas City Chiefs
@@ -350,16 +350,16 @@ DESCRIPTION:Cincinnati Bengals\n- Jacob Bayer\n- Tahj Brooks\n- Chase Brown
  dy\n- Jack Cochrane\n- Chamarri Conner\n- Mansoor Delane\n- Bryson Eason\n
  - Kristian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- Marcus Harris\n- J
  aden Hicks\n- Chris Jones\n- George Karlaftis\n- Cooper McDonald\n- Omarr 
- Norman-Lott (Questionable)\n- Xavier Nwankpa\n- Chris Roland-Wallace\n- Me
- lvin Smith Jr.\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Noh
- l Williams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker\n- James Winch
- ester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\
- n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Res
- erve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (Injured Reserve)\
- n- Brashard Smith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n-
-  Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- 
- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเร
- ิ่ม: จ. 14 ธ.ค. 01:00 น. (เวลาไทย)
+ Norman-Lott (Out)\n- Xavier Nwankpa\n- Chris Roland-Wallace\n- Melvin Smit
+ h Jr.\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl William
+ s\n- Peter Woods\n- Matt Araiza\n- Harrison Butker\n- James Winchester\n- 
+ Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John M
+ ichael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- 
+ Jalen Royals (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brasha
+ rd Smith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n- Tyquan T
+ hornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Wale
+ tzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเริ่ม: 
+ จ. 14 ธ.ค. 01:00 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
