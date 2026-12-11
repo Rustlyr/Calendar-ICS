@@ -431,16 +431,17 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261210T154701Z
-LAST-MODIFIED:20261210T154701Z
+SEQUENCE:4
+DTSTAMP:20261211T230201Z
+LAST-MODIFIED:20261211T230201Z
 DTSTART;TZID=Asia/Bangkok:20261214T071100
 DTEND;TZID=Asia/Bangkok:20261214T081100
 SUMMARY:Falcon 9 · USSF-321
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=U
- BjU6bTe1iw\nhttps://x.com/i/broadcasts/2OdEeKlkKOygBk\nเริ่ม: 
- จ. 14 ธ.ค. 07:11 น. (เวลาไทย)
+ BjU6bTe1iw\nhttps://www.youtube.com/watch?v=xLMwPl33QMU\nhttps://x.com/i/b
+ roadcasts/2OdEeKlkKOygBk\nเริ่ม: จ. 14 ธ.ค. 07:11 น. (
+ เวลาไทย)
 URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
