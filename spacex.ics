@@ -388,18 +388,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8fca9e92-5fe8-405e-8713-a4c9ccff9c95@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261211T023201Z
-LAST-MODIFIED:20261211T023201Z
+SEQUENCE:6
+DTSTAMP:20261211T143201Z
+LAST-MODIFIED:20261211T143201Z
 DTSTART;TZID=Asia/Bangkok:20261211T210000
 DTEND;TZID=Asia/Bangkok:20261211T220000
 SUMMARY:Falcon 9 · NROL-53
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=D
- JYyO35gLOk\nhttps://www.youtube.com/watch?v=pWOkk3kEZ-c\nhttps://x.com/i/b
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=w
+ TJnX7n0Vss\nhttps://www.youtube.com/watch?v=pWOkk3kEZ-c\nhttps://x.com/i/b
  roadcasts/2rJRYjqaenZgAn\nเริ่ม: ศ. 11 ธ.ค. 21:00 น. (
  เวลาไทย)
-URL:https://www.youtube.com/watch?v=DJYyO35gLOk
+URL:https://www.youtube.com/watch?v=wTJnX7n0Vss
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
