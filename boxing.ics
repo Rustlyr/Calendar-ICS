@@ -160,21 +160,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7893@boxingscene.com
-SEQUENCE:13
-DTSTAMP:20261211T221030Z
-LAST-MODIFIED:20261211T221030Z
+SEQUENCE:14
+DTSTAMP:20261211T230504Z
+LAST-MODIFIED:20261211T230504Z
 DTSTART;TZID=Asia/Bangkok:20261212T010000
 DTEND;TZID=Asia/Bangkok:20261212T050000
 SUMMARY:Tyson Fury vs Anthony Joshua
 LOCATION:Principality Stadium\, Cardiff\, United Kingdom
 DESCRIPTION:LIVE : Netflix\n\n• Tyson Fury Vs. Anthony Joshua\n• Hayato
   Tsutsumi Vs. Victor Pasillas\nSTATUS: W1 Split Decision\n• Joe Cordina 
- Vs. Mauricio Lara\n• Deontay Wilder Vs. Martin Bakole\n• Moses Jolly V
- s. Igor Adiel Macedo\n• Costantino "Costas" Nanga Vs. Lerrone Richards\n
- • Da’Mazion Vanhouter Vs. Michael Essomba\n• Reito Tsutsumi Vs. Muhe
- eb Fazeldin\nSTATUS: W1 TKO\n• Mikie Tallon Vs. Sean Bruce\n• Mohammed
-  Alakel Vs. Rogger Rivera\n• Odel Kamara Vs. Patrik Matejcek\nSTATUS: W1
- \n• Roman Fury Vs. Adam Kolarik
+ Vs. Mauricio Lara\nSTATUS: W1 Unanimous Decision\n• Deontay Wilder Vs. M
+ artin Bakole\n• Moses Jolly Vs. Igor Adiel Macedo\n• Costantino "Costa
+ s" Nanga Vs. Lerrone Richards\n• Da’Mazion Vanhouter Vs. Michael Essom
+ ba\n• Reito Tsutsumi Vs. Muheeb Fazeldin\nSTATUS: W1 TKO\n• Mikie Tall
+ on Vs. Sean Bruce\n• Mohammed Alakel Vs. Rogger Rivera\n• Odel Kamara 
+ Vs. Patrik Matejcek\nSTATUS: W1\n• Roman Fury Vs. Adam Kolarik
 URL:https://www.boxingscene.com/events/tyson-fury-anthony-joshua
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
