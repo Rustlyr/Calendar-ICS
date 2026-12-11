@@ -712,9 +712,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910115@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261211T041702Z
-LAST-MODIFIED:20261211T041702Z
+SEQUENCE:13
+DTSTAMP:20261211T043201Z
+LAST-MODIFIED:20261211T043201Z
 DTSTART;TZID=Asia/Bangkok:20261216T080000
 DTEND;TZID=Asia/Bangkok:20261216T103000
 SUMMARY:Cleveland Cavaliers - San Antonio Spurs
@@ -722,14 +722,14 @@ LOCATION:Rocket Arena\, Cleveland\, OH
 DESCRIPTION:Cleveland Cavaliers\n- Jarrett Allen\n- Zack Austin\n- Thomas B
  ryant\n- Khalifa Diop\n- James Harden\n- Mario Hezonja\n- Sam Merrill\n- D
  onovan Mitchell\n- Evan Mobley\n- Norchad Omier (Out)\n- Craig Porter Jr. 
- (Out)\n- Tyrese Proctor\n- Meleek Thomas (Day-To-Day)\n- Nae'Qwan Tomlin (
- Out)\n- Jaylon Tyson\n- Ernest Udeh Jr.\n- Peyton Watson\n\nSan Antonio Sp
- urs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n
- - Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan Harper (
- Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David Jones 
- Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out
- )\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\n
- เริ่ม: พ. 16 ธ.ค. 08:00 น. (เวลาไทย)
+ (Day-To-Day)\n- Tyrese Proctor\n- Meleek Thomas (Day-To-Day)\n- Nae'Qwan T
+ omlin (Out)\n- Jaylon Tyson\n- Ernest Udeh Jr.\n- Peyton Watson\n\nSan Ant
+ onio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon C
+ astle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gillespie\n- Dylan H
+ arper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David
+  Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintan
+ ce (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-
+ Day)\nเริ่ม: พ. 16 ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
