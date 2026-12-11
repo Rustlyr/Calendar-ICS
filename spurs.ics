@@ -780,15 +780,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910144@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261211T170201Z
+LAST-MODIFIED:20261211T170201Z
 DTSTART;TZID=Asia/Bangkok:20261219T080000
 DTEND;TZID=Asia/Bangkok:20261219T103000
 SUMMARY:San Antonio Spurs - Chicago Bulls
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:เริ่ม: ส. 19 ธ.ค. 08:00 น. (เวลาไ
- ทย)
+DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
+ ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox\n- Ja'Kobi Gi
+ llespie\n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon John
+ son (Out)\n- David Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\
+ n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor W
+ embanyama (Day-To-Day)\n\nChicago Bulls\n- Tobe Awaka\n- Matas Buzelis\n- 
+ Nic Claxton\n- Zach Collins\n- Noa Essengue\n- Josh Giddey\n- Jordan Hawki
+ ns\n- Buddy Hield\n- Tre Jones\n- Leonard Miller\n- Isaac Okoro\n- Norman 
+ Powell\n- Orlando Robinson\n- Jaylin Sellers\n- Jalen Smith\n- Dailyn Swai
+ n\n- Patrick Williams\n- Caleb Wilson (Out)\nเริ่ม: ส. 19 ธ.
+ ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910144/bulls-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
