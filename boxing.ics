@@ -160,9 +160,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7893@boxingscene.com
-SEQUENCE:9
-DTSTAMP:20261210T171704Z
-LAST-MODIFIED:20261210T171704Z
+SEQUENCE:10
+DTSTAMP:20261211T203029Z
+LAST-MODIFIED:20261211T203029Z
 DTSTART;TZID=Asia/Bangkok:20261212T010000
 DTEND;TZID=Asia/Bangkok:20261212T050000
 SUMMARY:Tyson Fury vs Anthony Joshua
@@ -173,7 +173,7 @@ DESCRIPTION:LIVE : Netflix\n\n• Tyson Fury Vs. Anthony Joshua\n• Hayato
  ostantino "Costas" Nanga Vs. Lerrone Richards\n• Da’Mazion Vanhouter V
  s. Michael Essomba\n• Reito Tsutsumi Vs. Muheeb Fazeldin\n• Mikie Tall
  on Vs. Sean Bruce\n• Mohammed Alakel Vs. Rogger Rivera\n• Odel Kamara 
- Vs. Patrik Matejcek\n• Roman Fury Vs. Adam Kolarik
+ Vs. Patrik Matejcek\nSTATUS: W1\n• Roman Fury Vs. Adam Kolarik
 URL:https://www.boxingscene.com/events/tyson-fury-anthony-joshua
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
