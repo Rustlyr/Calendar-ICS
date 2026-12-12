@@ -80,9 +80,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-web-pfl-africa-kigali-2026@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261212T184015Z
-LAST-MODIFIED:20261212T184015Z
+SEQUENCE:7
+DTSTAMP:20261212T190201Z
+LAST-MODIFIED:20261212T190201Z
 DTSTART;TZID=Asia/Bangkok:20261212T230000
 DTEND;TZID=Asia/Bangkok:20261213T040000
 SUMMARY:PFL Africa Kigali: Esperança vs. Samuel
@@ -91,10 +91,10 @@ DESCRIPTION:Fight Card\n\n• Lamkhanat VS Omeda\nSTATUS: W1 Decision\n\n
  • Thompson VS Mor\nSTATUS: W2 Submission\n\n• Yahuza VS Abdelbaset\nST
  ATUS: W2 Decision\n\n• Godogo VS Errami\nSTATUS: W1 Decision\n\n• Zigu
  i VS Moufouha\nSTATUS: W1 Submission\n\n• Mugo VS Kiala\nSTATUS: W1 Deci
- sion\n\n• Pereira VS Ba\n\n• Fongno VS Lamptey\n\n• Clarke VS Ochien
- o\n\n• Ukah VS Rooij\n\n• Joseph VS Uchegbu\n\n• Ocheme VS Kurdi\n\n
- • Esperança VS Samuel\nเริ่ม: ส. 12 ธ.ค. 23:00 น. (
- เวลาไทย)
+ sion\n\n• Pereira VS Ba\nSTATUS: W1 TKO\n\n• Fongno VS Lamptey\n\n• 
+ Clarke VS Ochieno\n\n• Ukah VS Rooij\n\n• Joseph VS Uchegbu\n\n• Och
+ eme VS Kurdi\n\n• Esperança VS Samuel\nเริ่ม: ส. 12 ธ.ค
+ . 23:00 น. (เวลาไทย)
 URL:https://pflmma.com/event/pfl-africa-kigali-2026
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
