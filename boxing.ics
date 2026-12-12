@@ -160,9 +160,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7893@boxingscene.com
-SEQUENCE:16
-DTSTAMP:20261212T025511Z
-LAST-MODIFIED:20261212T025511Z
+SEQUENCE:17
+DTSTAMP:20261212T101009Z
+LAST-MODIFIED:20261212T101009Z
 DTSTART;TZID=Asia/Bangkok:20261212T010000
 DTEND;TZID=Asia/Bangkok:20261212T050000
 SUMMARY:Tyson Fury vs Anthony Joshua
@@ -171,14 +171,17 @@ DESCRIPTION:LIVE : Netflix\n\n• Tyson Fury Vs. Anthony Joshua\nSTATUS: W2
   Majority Decision\n• Hayato Tsutsumi Vs. Victor Pasillas\nSTATUS: W1 Sp
  lit Decision\n• Joe Cordina Vs. Mauricio Lara\nSTATUS: W1 Unanimous Deci
  sion\n• Deontay Wilder Vs. Martin Bakole\nSTATUS: W2 KO\n• Moses Jolly
-  Vs. Igor Adiel Macedo\n• Costantino "Costas" Nanga Vs. Lerrone Richards
- \n• Da’Mazion Vanhouter Vs. Michael Essomba\n• Reito Tsutsumi Vs. Mu
- heeb Fazeldin\nSTATUS: W1 TKO\n• Mikie Tallon Vs. Sean Bruce\n• Mohamm
- ed Alakel Vs. Rogger Rivera\n• Odel Kamara Vs. Patrik Matejcek\nSTATUS: 
- W1\n• Roman Fury Vs. Adam Kolarik
+  Vs. Igor Adiel Macedo\nSTATUS: W1 Unanimous Decision\n• Costantino "Cos
+ tas" Nanga Vs. Lerrone Richards\nSTATUS: W1 Won on points\, 77-75.\n• Da
+ ’Mazion Vanhouter Vs. Michael Essomba\nSTATUS: W2 Won on points\, 77-74.
+ \n• Reito Tsutsumi Vs. Muheeb Fazeldin\nSTATUS: W1 TKO\n• Mikie Tallon
+  Vs. Sean Bruce\nSTATUS: W1 Won on points\, 58-56.\n• Mohammed Alakel Vs
+ . Rogger Rivera\nSTATUS: W1 Won on points\, 60-54.\n• Odel Kamara Vs. Pa
+ trik Matejcek\nSTATUS: W1\n• Roman Fury Vs. Adam Kolarik\nSTATUS: W1 Won
+  on points\, 40-36.
 URL:https://www.boxingscene.com/events/tyson-fury-anthony-joshua
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tyson Fury vs Anthony Joshua
