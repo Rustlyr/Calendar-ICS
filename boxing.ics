@@ -249,17 +249,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7691@boxingscene.com
-SEQUENCE:9
-DTSTAMP:20261212T101022Z
-LAST-MODIFIED:20261212T101022Z
+SEQUENCE:10
+DTSTAMP:20261212T152008Z
+LAST-MODIFIED:20261212T152008Z
 DTSTART;TZID=Asia/Bangkok:20261212T231500
 DTEND;TZID=Asia/Bangkok:20261213T031500
 SUMMARY:Dmitry Bivol vs Callum Smith
 LOCATION:UMMC Arena\, Yekaterinburg\, Russia
 DESCRIPTION:LIVE : DAZN\n\n• Dmitry Bivol Vs. Callum Smith\n• Albert Ra
  mirez Vs. Sharabutdin Ataev\n• Vadim Tukov Vs. Lucas Bastida\n• Bakhra
- m Murtazaliev Vs. Johan Gonzalez\n• Denis Savitskiy Vs. Keivan Safari\n
- • Ruslan Nikitin Vs. Dmitry Gulevsky
+ m Murtazaliev Vs. Johan Gonzalez\nSTATUS: W1 R5/10 TKO\n• Denis Savitski
+ y Vs. Keivan Safari\n• Ruslan Nikitin Vs. Dmitry Gulevsky
 URL:https://www.boxingscene.com/events/dmitry-bivol-callum-smith
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
