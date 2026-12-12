@@ -80,9 +80,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-web-pfl-africa-kigali-2026@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261212T223201Z
-LAST-MODIFIED:20261212T223201Z
+SEQUENCE:15
+DTSTAMP:20261212T223501Z
+LAST-MODIFIED:20261212T223501Z
 DTSTART;TZID=Asia/Bangkok:20261212T230000
 DTEND;TZID=Asia/Bangkok:20261213T040000
 SUMMARY:PFL Africa Kigali: Esperança vs. Samuel
@@ -95,10 +95,9 @@ DESCRIPTION:Fight Card\n\n• Lamkhanat VS Omeda\nSTATUS: W1 Decision\n\n
  : W1 TKO\n\n• Clarke VS Ochieno\nSTATUS: W1 TKO\n\n• Ukah VS Rooij\nST
  ATUS: W2 Submission\n\n• Joseph VS Uchegbu\nSTATUS: W2 Decision\n\n• O
  cheme VS Kurdi\nSTATUS: W1 TKO\n\n• Esperança VS Samuel\nSTATUS: W2 TKO
- \nเริ่ม: ส. 12 ธ.ค. 23:00 น. (เวลาไทย)
 URL:https://pflmma.com/event/pfl-africa-kigali-2026
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:PFL Africa Kigali: Esperança vs. Samuel
