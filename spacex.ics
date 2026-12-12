@@ -388,9 +388,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8fca9e92-5fe8-405e-8713-a4c9ccff9c95@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261212T173201Z
-LAST-MODIFIED:20261212T173201Z
+SEQUENCE:23
+DTSTAMP:20261212T174701Z
+LAST-MODIFIED:20261212T174701Z
 DTSTART;TZID=Asia/Bangkok:20261211T210000
 DTEND;TZID=Asia/Bangkok:20261211T220000
 SUMMARY:Falcon 9 · NROL-53
@@ -404,9 +404,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
  อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
- ล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttp
- s://www.youtube.com/watch?v=wTJnX7n0Vss\nhttps://www.youtube.com/watch?v=p
- WOkk3kEZ-c\nhttps://x.com/i/broadcasts/2rJRYjqaenZgAn
+ ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
+ ร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=w
+ TJnX7n0Vss\nhttps://www.youtube.com/watch?v=pWOkk3kEZ-c\nhttps://x.com/i/b
+ roadcasts/2rJRYjqaenZgAn
 URL:https://www.youtube.com/watch?v=wTJnX7n0Vss
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
