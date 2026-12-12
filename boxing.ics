@@ -223,9 +223,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004782@boxingscene.com
-SEQUENCE:1
-DTSTAMP:20261212T202033Z
-LAST-MODIFIED:20261212T202033Z
+SEQUENCE:2
+DTSTAMP:20261212T203008Z
+LAST-MODIFIED:20261212T203008Z
 DTSTART;TZID=Asia/Bangkok:20261213T010000
 DTEND;TZID=Asia/Bangkok:20261213T050000
 SUMMARY:Michel Soro vs George Liddard
@@ -233,7 +233,7 @@ LOCATION:Salle Des Etoiles Monte-Carlo Sporting\, Monaco
 DESCRIPTION:LIVE : DAZN\n\n• Michel Soro Vs. George Liddard\n• Josh Pad
  ley Vs. Moussa Gholam\n• Ishmael Davis Vs. Junaid Bostan\nSTATUS: W2 Spl
  it Decision\n• Brandon Mosqueda Vs. Xu Can\n• Leo Atang Vs. Mateus Mun
- hoz da Penha
+ hoz da Penha\nSTATUS: W1 TKO
 URL:https://www.boxingscene.com/events/michel-soro-vs-george-liddard
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
