@@ -52,9 +52,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-web-pflmena-12@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261212T164701Z
-LAST-MODIFIED:20261212T164701Z
+SEQUENCE:8
+DTSTAMP:20261212T165012Z
+LAST-MODIFIED:20261212T165012Z
 DTSTART;TZID=Asia/Bangkok:20261211T210000
 DTEND;TZID=Asia/Bangkok:20261212T030000
 SUMMARY:PFL MENA 12: Diani vs. Zouad
@@ -63,11 +63,10 @@ DESCRIPTION:Fight Card\n\n• Al-Hammadi VS Osmani\n\n• Marhoon VS Grimes
  \n\n• Alqallaf VS Altadmori\n\n• Basahel VS Taha\n\n• Boudegzdame VS
   Saadi\nSTATUS: W2 KO\n\n• Albrahim VS Moustafa\nSTATUS: W1 TKO\n\n• D
  jiroun VS Fahmi\nSTATUS: W1 Submission\n\n• Diani VS Zouad\nSTATUS: W1 D
- ecision\nเริ่ม: ศ. 11 ธ.ค. 21:00 น. (เวลาไท
- ย)
+ ecision
 URL:https://pflmma.com/event/pflmena-12
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:PFL MENA 12: Diani vs. Zouad
