@@ -469,17 +469,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261213T123201Z
-LAST-MODIFIED:20261213T123201Z
+SEQUENCE:6
+DTSTAMP:20261213T223202Z
+LAST-MODIFIED:20261213T223202Z
 DTSTART;TZID=Asia/Bangkok:20261214T091058
 DTEND;TZID=Asia/Bangkok:20261214T101058
 SUMMARY:Falcon 9 · USSF-321
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=U
- BjU6bTe1iw\nhttps://www.youtube.com/watch?v=xLMwPl33QMU\nhttps://x.com/i/b
- roadcasts/2OdEeKlkKOygBk\nเริ่ม: จ. 14 ธ.ค. 09:10 น. (
- เวลาไทย)
+ BjU6bTe1iw\nhttps://www.youtube.com/watch?v=7TI9xdmhjt0\nhttps://www.youtu
+ be.com/watch?v=xLMwPl33QMU\nhttps://x.com/i/broadcasts/2OdEeKlkKOygBk\nเ
+ ริ่ม: จ. 14 ธ.ค. 09:10 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -529,17 +529,17 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-05ffd064-8ad7-417e-a36c-905f046c602f@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261212T053201Z
-LAST-MODIFIED:20261212T053201Z
+SEQUENCE:3
+DTSTAMP:20261213T223202Z
+LAST-MODIFIED:20261213T223202Z
 DTSTART;TZID=Asia/Bangkok:20261217T092100
 DTEND;TZID=Asia/Bangkok:20261217T102100
 SUMMARY:Falcon 9 · USSF-491
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2lgXAn
- pmAebLqr\nเริ่ม: พฤ. 17 ธ.ค. 09:21 น. (เวลาไ
- ทย)
-URL:https://x.com/i/broadcasts/2lgXAnpmAebLqr
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=-
+ ViTRYm3coQ\nhttps://x.com/i/broadcasts/2lgXAnpmAebLqr\nเริ่ม: 
+ พฤ. 17 ธ.ค. 09:21 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=-ViTRYm3coQ
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
@@ -555,17 +555,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261210T154701Z
-LAST-MODIFIED:20261210T154701Z
+SEQUENCE:2
+DTSTAMP:20261213T223202Z
+LAST-MODIFIED:20261213T223202Z
 DTSTART;TZID=Asia/Bangkok:20261219T233500
 DTEND;TZID=Asia/Bangkok:20261220T003500
 SUMMARY:Falcon 9 · Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2dKrPq
- EaKJeVlP\nเริ่ม: ส. 19 ธ.ค. 23:35 น. (เวลาไท
- ย)
-URL:https://x.com/i/broadcasts/2dKrPqEaKJeVlP
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=z
+ 9uME3O2xHk\nhttps://x.com/i/broadcasts/2dKrPqEaKJeVlP\nเริ่ม: 
+ ส. 19 ธ.ค. 23:35 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=z9uME3O2xHk
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
@@ -598,17 +598,17 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261209T194701Z
-LAST-MODIFIED:20261209T194701Z
+SEQUENCE:1
+DTSTAMP:20261213T223202Z
+LAST-MODIFIED:20261213T223202Z
 DTSTART;TZID=Asia/Bangkok:20261219T155300
 DTEND;TZID=Asia/Bangkok:20261219T165300
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2LPQLR
- pKyvnjvj\nเริ่ม: ส. 19 ธ.ค. 15:53 น. (เวลาไท
- ย)
-URL:https://x.com/i/broadcasts/2LPQLRpKyvnjvj
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=X
+ jiPXy16CPo\nhttps://x.com/i/broadcasts/2LPQLRpKyvnjvj\nเริ่ม: 
+ ส. 19 ธ.ค. 15:53 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=XjiPXy16CPo
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
@@ -624,17 +624,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261211T023201Z
-LAST-MODIFIED:20261211T023201Z
+SEQUENCE:3
+DTSTAMP:20261213T223202Z
+LAST-MODIFIED:20261213T223202Z
 DTSTART;TZID=Asia/Bangkok:20261223T031600
 DTEND;TZID=Asia/Bangkok:20261223T041600
 SUMMARY:Falcon 9 · Starlink Group 15-19
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2LPlga
- VYRjNkQa\nเริ่ม: พ. 23 ธ.ค. 03:16 น. (เวลาไท
- ย)
-URL:https://x.com/i/broadcasts/2LPlgaVYRjNkQa
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=s
+ S0NXLyR0k4\nhttps://x.com/i/broadcasts/2LPlgaVYRjNkQa\nเริ่ม: 
+ พ. 23 ธ.ค. 03:16 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
