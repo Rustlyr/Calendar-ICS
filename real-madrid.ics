@@ -751,17 +751,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882769@rustlyr.github.io
-SEQUENCE:23
-DTSTAMP:20261213T213501Z
-LAST-MODIFIED:20261213T213501Z
+SEQUENCE:24
+DTSTAMP:20261213T214022Z
+LAST-MODIFIED:20261213T214022Z
 DTSTART;TZID=Asia/Bangkok:20261214T030000
 DTEND;TZID=Asia/Bangkok:20261214T050000
 SUMMARY:Real Madrid - Osasuna
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:LIVE : 74'\n3-0\n\n1st Half 1-0\n2nd Half 2-0\n\nGoals:\n23' Ky
+DESCRIPTION:LIVE : 80'\n4-0\n\n1st Half 1-0\n2nd Half 3-0\n\nGoals:\n23' Ky
  lian Mbappé · Real Madrid\n51' Bernardo Silva · Real Madrid\n69' Arda G
- üler · Real Madrid\nเริ่ม: จ. 14 ธ.ค. 03:00 น. (เว
- ลาไทย)
+ üler · Real Madrid\n77' Vinícius Júnior · Real Madrid\nเริ่
+ ม: จ. 14 ธ.ค. 03:00 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401882769
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
