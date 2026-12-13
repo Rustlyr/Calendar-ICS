@@ -751,18 +751,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882769@rustlyr.github.io
-SEQUENCE:28
-DTSTAMP:20261213T215509Z
-LAST-MODIFIED:20261213T215509Z
+SEQUENCE:29
+DTSTAMP:20261213T220201Z
+LAST-MODIFIED:20261213T220201Z
 DTSTART;TZID=Asia/Bangkok:20261214T030000
-DTEND;TZID=Asia/Bangkok:20261214T045347
+DTEND;TZID=Asia/Bangkok:20261214T045355
 SUMMARY:Real Madrid - Osasuna
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
 DESCRIPTION:FINAL : Real Madrid WIN\n5-0\n\n1st Half 1-0\n2nd Half 4-0\n\nG
  oals:\n23' Kylian Mbappé · Real Madrid\n51' Bernardo Silva · Real Madri
  d\n69' Arda Güler · Real Madrid\n77' Vinícius Júnior · Real Madrid\n8
  7' Carlos Espí · Real Madrid
-URL:https://www.espn.com/soccer/match/_/gameId/401882769
+URL:https://www.espn.com/soccer/match/_/gameId/401882769/osasuna-real-madri
+ d
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
 BEGIN:VALARM
