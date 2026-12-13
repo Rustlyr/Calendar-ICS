@@ -806,15 +806,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910155@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261213T170201Z
+LAST-MODIFIED:20261213T170201Z
 DTSTART;TZID=Asia/Bangkok:20261221T070000
 DTEND;TZID=Asia/Bangkok:20261221T093000
 SUMMARY:New Orleans Pelicans - San Antonio Spurs
 LOCATION:Smoothie King Center\, New Orleans\, LA
-DESCRIPTION:เริ่ม: จ. 21 ธ.ค. 07:00 น. (เวลาไ
- ทย)
+DESCRIPTION:New Orleans Pelicans\n- Saddiq Bey\n- Malik Dia\n- Jeremiah Fea
+ rs\n- Jalen Green\n- AJ Johnson\n- Herbert Jones\n- DeAndre Jordan\n- Tera
+ nce Mann\n- Bennedict Mathurin (Out)\n- Karlo Matkovic (Out)\n- Bryce McGo
+ wens\n- Yves Missi\n- Jaron Pierre Jr.\n- Michael Porter Jr.\n- Derik Quee
+ n\n- Julian Reese\n- Trendon Watford\n- Zion Williamson\n\nSan Antonio Spu
+ rs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n-
+  Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Har
+ per (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David J
+ ones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)
+ \n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\n
+ เริ่ม: จ. 21 ธ.ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910155/spurs-pelicans
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
