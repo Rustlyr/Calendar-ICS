@@ -17,38 +17,6 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sportcal-bkfc-2026-bkfc-97-hollywood-fl@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261213T023201Z
-LAST-MODIFIED:20261213T023201Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:BKFC 97 Hollywood\, FL: Henry vs. Collard
-LOCATION:Seminole Hard Rock Hotel & Casino Hollywood\, Hollywood\, Florida
-DESCRIPTION:Fight Card\n\n• Henry VS Collard\nSTATUS: W1 R3 TKO\n\n• Sl
- aveski VS Elmore\nSTATUS: W1 R2 TKO\n\n• Eye VS Landi\nSTATUS: W1 Decisi
- on (split)\n\n• Davis VS Brito\nSTATUS: Draw (majority)\n\n• Ricchi VS
-  Vincent\nSTATUS: W1 R4 TKO\n\n• Alfano VS Davis\nSTATUS: W1 R1 KO\n\n
- • Kazgan VS Rodriguez\nSTATUS: W1 R1 KO\n\n• Acanda VS Walters\nSTATUS
- : W1 R2 TKO\n\n• Stojadinovic VS Trujillo\nSTATUS: W1 Decision (unanimou
- s)\n\n• Courcier VS Castro\nSTATUS: W1 R2 TKO\n\n• Gonzalez VS Colon\n
- STATUS: W1 R2 TKO\n\n• Cameron VS Ricci\nSTATUS: W1 R1 KO
-URL:https://en.wikipedia.org/wiki/2026_in_Bare_Knuckle_Fighting_Championshi
- p
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:final
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BKFC 97 Hollywood\, FL: Henry vs. Collard
-TRIGGER:PT8H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BKFC 97 Hollywood\, FL: Henry vs. Collard
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-bkfc-2027-bkfsea-bruise-cruise@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261123T071857Z
