@@ -118,9 +118,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600061401@rustlyr.github.io
-SEQUENCE:32
-DTSTAMP:20261213T013001Z
-LAST-MODIFIED:20261213T013001Z
+SEQUENCE:33
+DTSTAMP:20261213T014026Z
+LAST-MODIFIED:20261213T014026Z
 DTSTART;TZID=Asia/Bangkok:20261213T050000
 DTEND;TZID=Asia/Bangkok:20261213T120000
 SUMMARY:UFC 335: Oliveira vs. Lopes
@@ -131,7 +131,7 @@ DESCRIPTION:Early Prelims\n\n• Conceição VS Rojas\nSTATUS: W1 Unanimous
  ATUS: W2 R2 Could Not Continue\n\nPrelims\n\n• Pasley VS Tafa\nSTATUS: W
  2 R1 KO/TKO\n\n• Gutierrez VS Haddon\nSTATUS: W2 R2 Submission\n\n• Ho
  oper VS Padilla\nSTATUS: No Contest\n\n• Phillips VS Ewing\nSTATUS: LIVE
-  R0\n\nMain Card\n\n• Pinas VS Ewert\n\n• Green VS Gordon\n\n• Moren
+  R1\n\nMain Card\n\n• Pinas VS Ewert\n\n• Green VS Gordon\n\n• Moren
  o VS Johnson\n\n• Pereira VS Pavlovich\n\n• Oliveira VS Lopes\nเร
  ิ่ม: อา. 13 ธ.ค. 05:00 น. (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
@@ -200,14 +200,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062191@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261210T174527Z
-LAST-MODIFIED:20261210T174527Z
-DTSTART;TZID=Asia/Bangkok:20270131T090000
-DTEND;TZID=Asia/Bangkok:20270131T160000
+SEQUENCE:1
+DTSTAMP:20261213T014026Z
+LAST-MODIFIED:20261213T014026Z
+DTSTART;TZID=Asia/Bangkok:20270131T070000
+DTEND;TZID=Asia/Bangkok:20270131T140000
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto ON Canada
-DESCRIPTION:เริ่ม: อา. 31 ม.ค. 09:00 น. (เวลา
+DESCRIPTION:เริ่ม: อา. 31 ม.ค. 07:00 น. (เวลา
  ไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc
 STATUS:CONFIRMED
