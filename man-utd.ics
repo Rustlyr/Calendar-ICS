@@ -760,17 +760,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879207@rustlyr.github.io
-SEQUENCE:28
-DTSTAMP:20261213T205501Z
-LAST-MODIFIED:20261213T205501Z
+SEQUENCE:29
+DTSTAMP:20261213T210200Z
+LAST-MODIFIED:20261213T210200Z
 DTSTART;TZID=Asia/Bangkok:20261214T020000
-DTEND;TZID=Asia/Bangkok:20261214T035314
+DTEND;TZID=Asia/Bangkok:20261214T035332
 SUMMARY:Crystal Palace - Manchester United
 LOCATION:Selhurst Park\, London\, England
 DESCRIPTION:FINAL : Manchester United LOSE\n2-1\n\n1st Half 1-0\n2nd Half 1
  -1\n\nGoals:\n35' Jean-Philippe Mateta · Crystal Palace\n59' Jean-Philipp
  e Mateta · Crystal Palace\n81' Bryan Mbeumo · Manchester United
-URL:https://www.espn.com/soccer/match/_/gameId/401879207
+URL:https://www.espn.com/soccer/match/_/gameId/401879207/manchester-united-
+ crystal-palace
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
 BEGIN:VALARM
