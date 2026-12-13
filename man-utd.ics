@@ -760,16 +760,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879207@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261213T194702Z
-LAST-MODIFIED:20261213T194702Z
+SEQUENCE:14
+DTSTAMP:20261213T200201Z
+LAST-MODIFIED:20261213T200201Z
 DTSTART;TZID=Asia/Bangkok:20261214T020000
 DTEND;TZID=Asia/Bangkok:20261214T040000
 SUMMARY:Crystal Palace - Manchester United
 LOCATION:Selhurst Park\, London\, England
-DESCRIPTION:LIVE : HT\n1-0\n\n1st Half 1-0\n\nGoals:\n35' Jean-Philippe Mat
- eta · Crystal Palace\nเริ่ม: จ. 14 ธ.ค. 02:00 น. (เ
- วลาไทย)
+DESCRIPTION:LIVE : 47'\n1-0\n\n1st Half 1-0\n2nd Half 0-0\n\nGoals:\n35' Je
+ an-Philippe Mateta · Crystal Palace\nเริ่ม: จ. 14 ธ.ค. 02
+ :00 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879207
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
