@@ -751,17 +751,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882769@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261123T094701Z
-LAST-MODIFIED:20261123T094701Z
+SEQUENCE:2
+DTSTAMP:20261213T200201Z
+LAST-MODIFIED:20261213T200201Z
 DTSTART;TZID=Asia/Bangkok:20261214T030000
 DTEND;TZID=Asia/Bangkok:20261214T050000
 SUMMARY:Real Madrid - Osasuna
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:Spanish LALIGA\nเริ่ม: จ. 14 ธ.ค. 03:00 น. (
- เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401882769/osasuna-real-madri
- d
+DESCRIPTION:LIVE : 1'\n0-0\n\n1st Half 0-0\nเริ่ม: จ. 14 ธ.
+ ค. 03:00 น. (เวลาไทย)
+URL:https://www.espn.com/soccer/match/_/gameId/401882769
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
