@@ -118,9 +118,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600061401@rustlyr.github.io
-SEQUENCE:25
-DTSTAMP:20261213T000014Z
-LAST-MODIFIED:20261213T000014Z
+SEQUENCE:26
+DTSTAMP:20261213T001513Z
+LAST-MODIFIED:20261213T001513Z
 DTSTART;TZID=Asia/Bangkok:20261213T050000
 DTEND;TZID=Asia/Bangkok:20261213T120000
 SUMMARY:UFC 335: Oliveira vs. Lopes
@@ -129,7 +129,7 @@ DESCRIPTION:Early Prelims\n\n• Conceição VS Rojas\nSTATUS: W1 Unanimous
   Decision\n\n• Hill VS Dyer\nSTATUS: W1 Unanimous Decision\n\n• Wellma
  ker VS Yannis\nSTATUS: W2 Split Decision\n\n• Cavalcanti VS Montague\nST
  ATUS: W2 R2 Could Not Continue\n\nPrelims\n\n• Pasley VS Tafa\nSTATUS: L
- IVE R0\n\n• Gutierrez VS Haddon\n\n• Hooper VS Padilla\n\n• Phillips
+ IVE R1\n\n• Gutierrez VS Haddon\n\n• Hooper VS Padilla\n\n• Phillips
   VS Ewing\n\nMain Card\n\n• Pinas VS Ewert\n\n• Green VS Gordon\n\n•
   Moreno VS Johnson\n\n• Pereira VS Pavlovich\n\n• Oliveira VS Lopes\n
  เริ่ม: อา. 13 ธ.ค. 05:00 น. (เวลาไทย)
