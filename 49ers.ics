@@ -386,23 +386,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873124@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261213T004701Z
-LAST-MODIFIED:20261213T004701Z
+SEQUENCE:9
+DTSTAMP:20261213T194702Z
+LAST-MODIFIED:20261213T194702Z
 DTSTART;TZID=Asia/Bangkok:20261218T081500
 DTEND;TZID=Asia/Bangkok:20261218T113000
 SUMMARY:Los Angeles Chargers - San Francisco 49ers
 LOCATION:SoFi Stadium\, Inglewood\, CA
 DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
- asz (Injured Reserve)\n- Jake Browning\n- Travis Burke (Questionable)\n- D
- erius Davis\n- Oronde Gadsden\n- Luke Grimm\n- Omarion Hampton\n- Alex Har
- key\n- Tre' Harris (Questionable)\n- Justin Herbert\n- Patrick Herbert\n- 
- Amar Johnson\n- Quentin Johnston\n- Charlie Kolar\n- KeAndre Lambert-Smith
- \n- Scott Matlock\n- Ladd McConkey\n- Jaleel McLaughlin\n- Keaton Mitchell
- \n- David Njoku\n- Trey Pipkins III\n- Jake Slaughter\n- Jacob Spomer\n- C
- ole Strange\n- Logan Taylor\n- DJ Uiagalelei\n- Kimani Vidal (Out)\n- Myle
- s Adams\n- Jalyn Armour-Davis\n- Nick Barrett\n- Jamaree Caldwell\n- Andre
-  Carter II\n- Bud Dupree\n- Troy Dye\n- Justin Eboigbe\n- Cam Hart\n- Daiy
+ asz (Injured Reserve)\n- Jake Browning (Out)\n- Travis Burke\n- Derius Dav
+ is\n- Oronde Gadsden\n- Luke Grimm\n- Omarion Hampton\n- Alex Harkey (Out)
+ \n- Tre' Harris (Out)\n- Justin Herbert\n- Patrick Herbert\n- Amar Johnson
+ \n- Quentin Johnston\n- Charlie Kolar\n- KeAndre Lambert-Smith\n- Scott Ma
+ tlock\n- Ladd McConkey\n- Jaleel McLaughlin (Out)\n- Keaton Mitchell\n- Da
+ vid Njoku\n- Trey Pipkins III\n- Jake Slaughter\n- Jacob Spomer\n- Cole St
+ range\n- Logan Taylor\n- DJ Uiagalelei\n- Kimani Vidal (Out)\n- Myles Adam
+ s\n- Jalyn Armour-Davis\n- Nick Barrett\n- Jamaree Caldwell\n- Andre Carte
+ r II\n- Bud Dupree (Out)\n- Troy Dye\n- Justin Eboigbe\n- Cam Hart\n- Daiy
  an Henley (Out)\n- Donte Jackson\n- Tony Jefferson\n- Kyu Blu Kelly\n- Kha
  lil Mack\n- Akheem Mesidor\n- RJ Mickens\n- Elijah Molden\n- Caleb Murphy\
  n- Denzel Perryman\n- Del'Shawn Phillips\n- Rodney Shelley (Injured Reserv
