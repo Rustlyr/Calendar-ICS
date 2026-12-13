@@ -388,9 +388,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-8fca9e92-5fe8-405e-8713-a4c9ccff9c95@rustlyr.github.io
-SEQUENCE:94
-DTSTAMP:20261213T121701Z
-LAST-MODIFIED:20261213T121701Z
+SEQUENCE:95
+DTSTAMP:20261213T123201Z
+LAST-MODIFIED:20261213T123201Z
 DTSTART;TZID=Asia/Bangkok:20261211T210000
 DTEND;TZID=Asia/Bangkok:20261211T220000
 SUMMARY:Falcon 9 · NROL-53
@@ -446,10 +446,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
  ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
  ร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อ
- ยสำเร็จ\nผล: ปล่อยสำเร็จ\nถ่
- ายทอดสด:\nhttps://www.youtube.com/watch?v=wTJnX7n0Vss\nhttps
- ://www.youtube.com/watch?v=pWOkk3kEZ-c\nhttps://x.com/i/broadcasts/2rJRYjq
- aenZgAn
+ ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
+ ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttps://w
+ ww.youtube.com/watch?v=wTJnX7n0Vss\nhttps://www.youtube.com/watch?v=pWOkk3
+ kEZ-c\nhttps://x.com/i/broadcasts/2rJRYjqaenZgAn
 URL:https://www.youtube.com/watch?v=wTJnX7n0Vss
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -483,16 +483,16 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261211T230201Z
-LAST-MODIFIED:20261211T230201Z
-DTSTART;TZID=Asia/Bangkok:20261214T071100
-DTEND;TZID=Asia/Bangkok:20261214T081100
+SEQUENCE:5
+DTSTAMP:20261213T123201Z
+LAST-MODIFIED:20261213T123201Z
+DTSTART;TZID=Asia/Bangkok:20261214T091058
+DTEND;TZID=Asia/Bangkok:20261214T101058
 SUMMARY:Falcon 9 · USSF-321
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=U
  BjU6bTe1iw\nhttps://www.youtube.com/watch?v=xLMwPl33QMU\nhttps://x.com/i/b
- roadcasts/2OdEeKlkKOygBk\nเริ่ม: จ. 14 ธ.ค. 07:11 น. (
+ roadcasts/2OdEeKlkKOygBk\nเริ่ม: จ. 14 ธ.ค. 09:10 น. (
  เวลาไทย)
 URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
 STATUS:CONFIRMED
@@ -507,6 +507,23 @@ ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · USSF-321
 TRIGGER:PT0S
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5-was-202612140011@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261213T123201Z
+LAST-MODIFIED:20261213T123201Z
+DTSTART;TZID=Asia/Bangkok:20261214T071100
+DTEND;TZID=Asia/Bangkok:20261214T081100
+SUMMARY:Falcon 9 · USSF-321
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เลื่อนไป จ. 14 ธ.ค. 09:10 น. (เวล
+ าไทย)\nเริ่ม: จ. 14 ธ.ค. 07:11 น. (เวลา
+ ไทย)
+URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-05ffd064-8ad7-417e-a36c-905f046c602f-was-202612160235@r
