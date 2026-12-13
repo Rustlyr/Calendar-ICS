@@ -318,9 +318,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873119@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261213T164701Z
-LAST-MODIFIED:20261213T164701Z
+SEQUENCE:12
+DTSTAMP:20261213T170201Z
+LAST-MODIFIED:20261213T170201Z
 DTSTART;TZID=Asia/Bangkok:20261214T010000
 DTEND;TZID=Asia/Bangkok:20261214T041500
 SUMMARY:Cincinnati Bengals - Kansas City Chiefs
@@ -341,26 +341,27 @@ DESCRIPTION:Cincinnati Bengals\n- Jacob Bayer\n- Tahj Brooks\n- Chase Brown
  n- Erick All Jr. (Injured Reserve)\n- Oren Burks (Injured Reserve)\n- Cash
  ius Howell (Injured Reserve)\n- Tanner Hudson (Injured Reserve)\n- Ja'Sir 
  Taylor (Injured Reserve)\n\nKansas City Chiefs\n- Cyrus Allen\n- Andrew Ar
- mstrong\n- Kahlil Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Dow
- ns\n- Joshua Ezeudu\n- Justin Fields\n- John FitzPatrick\n- Noah Gray\n- C
- reed Humphrey\n- Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- Patrick
-  Mahomes\n- Jaylon Moore\n- Hunter Nourzad\n- Garrett Nussmeier\n- Jaydn O
- tt\n- Diego Pounds\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- K
- enneth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bass
- a\n- Nick Bolton\n- Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Ma
- nsoor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte\n- Aloh
- i Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n- George Karlafti
- s\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- Chris
-  Roland-Wallace\n- Tyreke Smith\n- Melvin Smith Jr.\n- R Mason Thomas\n- K
- hyiris Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Ara
- iza\n- Harrison Butker (Out)\n- Justin Tucker\n- James Winchester\n- Jeff 
- Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John Michae
- l Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen
-  Royals (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Sm
- ith (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve)\n- Tyquan Thornt
- on (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko 
- (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเริ่ม: จ. 
- 14 ธ.ค. 01:00 น. (เวลาไทย)
+ mstrong\n- Kahlil Benson (Out)\n- Jake Briningstool\n- Mike Caliendo\n- Jo
+ sh Downs\n- Joshua Ezeudu\n- Justin Fields\n- John FitzPatrick\n- Noah Gra
+ y\n- Creed Humphrey\n- Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- P
+ atrick Mahomes\n- Jaylon Moore\n- Hunter Nourzad\n- Garrett Nussmeier (Out
+ )\n- Jaydn Ott\n- Diego Pounds (Out)\n- Rashee Rice\n- Trey Smith\n- Kings
+ ley Suamataia\n- Kenneth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzom
+ ah\n- Jeffrey Bassa\n- Nick Bolton\n- Jadon Canady\n- Jack Cochrane\n- Cha
+ marri Conner\n- Mansoor Delane\n- Bryson Eason (Out)\n- Kristian Fulton\n-
+  Ashton Gillotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris 
+ Jones\n- George Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n-
+  Xavier Nwankpa\n- Chris Roland-Wallace\n- Tyreke Smith (Out)\n- Melvin Sm
+ ith Jr.\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Willi
+ ams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker (Out)\n- Justin Tucke
+ r\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (I
+ njured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holi
+ day (Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (I
+ njured Reserve)\n- Brashard Smith (Injured Reserve)\n- L'Jarius Sneed (Inj
+ ured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Inju
+ red Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Re
+ serve)\nเริ่ม: จ. 14 ธ.ค. 01:00 น. (เวลาไท
+ ย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
