@@ -668,25 +668,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910102@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261212T233202Z
-LAST-MODIFIED:20261212T233202Z
+SEQUENCE:14
+DTSTAMP:20261213T233201Z
+LAST-MODIFIED:20261213T233201Z
 DTSTART;TZID=Asia/Bangkok:20261214T070000
 DTEND;TZID=Asia/Bangkok:20261214T093000
 SUMMARY:San Antonio Spurs - LA Clippers
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'K
- obi Gillespie\n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldo
- n Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\
- n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor W
- embanyama (Day-To-Day)\n\nLA Clippers\n- Bradley Beal (Out)\n- Cam Christi
- e\n- Gradey Dick\n- Kris Dunn\n- Darius Garland\n- Rui Hachimura\n- Brando
- n Ingram\n- Isaiah Jackson\n- Derrick Jones Jr.\n- Brook Lopez\n- Nick Mar
- tinelli\n- Baba Miller\n- Jordan Miller (Out)\n- Yanic Konan Niederhauser 
- (Out)\n- Jalen Pickett\n- Kobe Sanders\n- Max Strus\n- Keaton Wagler\n- Bl
- ake Wesley\nเริ่ม: จ. 14 ธ.ค. 07:00 น. (เวลาไ
- ทย)
+ obi Gillespie\n- Dylan Harper (Out)\n- Tobias Harris\n- Keldon Johnson (Ou
+ t)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qua
+ intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\n
+ LA Clippers\n- Bradley Beal (Out)\n- Cam Christie\n- Gradey Dick\n- Kris D
+ unn\n- Darius Garland\n- Rui Hachimura\n- Brandon Ingram\n- Isaiah Jackson
+ \n- Derrick Jones Jr.\n- Brook Lopez\n- Nick Martinelli\n- Baba Miller\n- 
+ Jordan Miller (Out)\n- Yanic Konan Niederhauser (Out)\n- Jalen Pickett\n- 
+ Kobe Sanders\n- Max Strus\n- Keaton Wagler\n- Blake Wesley\nเริ่
+ ม: จ. 14 ธ.ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910102/clippers-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -703,9 +702,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910115@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261212T234701Z
-LAST-MODIFIED:20261212T234701Z
+SEQUENCE:21
+DTSTAMP:20261213T233201Z
+LAST-MODIFIED:20261213T233201Z
 DTSTART;TZID=Asia/Bangkok:20261216T080000
 DTEND;TZID=Asia/Bangkok:20261216T103000
 SUMMARY:Cleveland Cavaliers - San Antonio Spurs
@@ -716,11 +715,11 @@ DESCRIPTION:Cleveland Cavaliers\n- Jarrett Allen\n- Zack Austin\n- Thomas B
  n- Tyrese Proctor\n- Meleek Thomas\n- Nae'Qwan Tomlin (Out)\n- Jaylon Tyso
  n\n- Ernest Udeh Jr.\n- Peyton Watson\n\nSan Antonio Spurs\n- Harrison Bar
  nes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie
- \n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper (Day-To-Day)\n
- - Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luk
- e Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr
- .\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\nเริ่ม: พ
- . 16 ธ.ค. 08:00 น. (เวลาไทย)
+ \n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper (Out)\n- Tobia
+ s Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- J
+ ordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Va
+ ssell\n- Victor Wembanyama\nเริ่ม: พ. 16 ธ.ค. 08:00 น. (
+ เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -737,9 +736,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261213T191701Z
-LAST-MODIFIED:20261213T191701Z
+SEQUENCE:13
+DTSTAMP:20261213T233201Z
+LAST-MODIFIED:20261213T233201Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
@@ -751,10 +750,10 @@ DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
  kley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spur
  s\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- 
  Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harp
- er (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David Jo
- nes Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\
- n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\nเ
- ริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
+ er (Out)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n-
+  Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Ree
+ d Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: พฤ. 17 
+ ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -771,24 +770,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910144@rustlyr.github.io
-SEQUENCE:10
-DTSTAMP:20261213T221701Z
-LAST-MODIFIED:20261213T221701Z
+SEQUENCE:11
+DTSTAMP:20261213T233201Z
+LAST-MODIFIED:20261213T233201Z
 DTSTART;TZID=Asia/Bangkok:20261219T080000
 DTEND;TZID=Asia/Bangkok:20261219T103000
 SUMMARY:San Antonio Spurs - Chicago Bulls
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'K
- obi Gillespie\n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldo
- n Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\
- n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor W
- embanyama (Day-To-Day)\n\nChicago Bulls\n- Tobe Awaka\n- Matas Buzelis\n- 
- Nic Claxton\n- Zach Collins\n- Noa Essengue\n- Josh Giddey\n- Jordan Hawki
- ns\n- Buddy Hield\n- Tre Jones\n- Leonard Miller (Out)\n- Isaac Okoro\n- D
- rew Peterson\n- Norman Powell (Out)\n- Orlando Robinson\n- Jaylin Sellers\
- n- Jalen Smith\n- Dailyn Swain\n- Patrick Williams\n- Caleb Wilson (Out)\n
- เริ่ม: ส. 19 ธ.ค. 08:00 น. (เวลาไทย)
+ obi Gillespie\n- Dylan Harper (Out)\n- Tobias Harris\n- Keldon Johnson (Ou
+ t)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qua
+ intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\n
+ Chicago Bulls\n- Tobe Awaka\n- Matas Buzelis\n- Nic Claxton\n- Zach Collin
+ s\n- Noa Essengue\n- Josh Giddey\n- Jordan Hawkins\n- Buddy Hield\n- Tre J
+ ones\n- Leonard Miller (Out)\n- Isaac Okoro\n- Drew Peterson\n- Norman Pow
+ ell (Out)\n- Orlando Robinson\n- Jaylin Sellers\n- Jalen Smith\n- Dailyn S
+ wain\n- Patrick Williams\n- Caleb Wilson (Out)\nเริ่ม: ส. 19 
+ ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910144/bulls-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -805,9 +804,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910155@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261213T170201Z
-LAST-MODIFIED:20261213T170201Z
+SEQUENCE:2
+DTSTAMP:20261213T233201Z
+LAST-MODIFIED:20261213T233201Z
 DTSTART;TZID=Asia/Bangkok:20261221T070000
 DTEND;TZID=Asia/Bangkok:20261221T093000
 SUMMARY:New Orleans Pelicans - San Antonio Spurs
@@ -819,10 +818,10 @@ DESCRIPTION:New Orleans Pelicans\n- Saddiq Bey\n- Malik Dia\n- Jeremiah Fea
  n\n- Julian Reese\n- Trendon Watford\n- Zion Williamson\n\nSan Antonio Spu
  rs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n-
   Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Har
- per (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David J
- ones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)
- \n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\n
- เริ่ม: จ. 21 ธ.ค. 07:00 น. (เวลาไทย)
+ per (Out)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n
+ - Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Re
+ ed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: จ. 21 ธ
+ .ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910155/spurs-pelicans
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
