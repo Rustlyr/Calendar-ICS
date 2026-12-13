@@ -78,15 +78,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-bkfc-2027-bkfc-fight-night-palm-desert@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261123T071857Z
-LAST-MODIFIED:20261123T071857Z
+SEQUENCE:1
+DTSTAMP:20261213T041701Z
+LAST-MODIFIED:20261213T041701Z
 DTSTART;TZID=Asia/Bangkok:20270206T090000
 DTEND;TZID=Asia/Bangkok:20270206T130000
 SUMMARY:BKFC Fight Night Palm Desert: Kurdanov vs. Peralta
 LOCATION:Acrisure Arena\, Palm Desert\, California
-DESCRIPTION:Fight Card\n\n• Kurdanov VS Peralta\nเริ่ม: ส. 6 
- ก.พ. 09:00 น. (เวลาไทย)
+DESCRIPTION:Fight Card\n\n• Kurdanov VS Peralta\n\n• Petersen VS Silva\
+ n\n• Gonzalez VS Russ\n\n• Williams VS Schultz\n\n• Soto VS Figuerva
+ \n\n• Hansen VS Lennon\n\n• Bradley VS Thomas\n\n• Gormley VS Rumsey
+ \n\n• Avila VS Delsid\nเริ่ม: ส. 6 ก.พ. 09:00 น. (เ
+ วลาไทย)
 URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
  p
 STATUS:CONFIRMED
@@ -104,15 +107,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-bkfc-2027-bkfc-99-sheffield@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261210T174527Z
-LAST-MODIFIED:20261210T174527Z
+SEQUENCE:2
+DTSTAMP:20261213T041701Z
+LAST-MODIFIED:20261213T041701Z
 DTSTART;TZID=Asia/Bangkok:20270214T020000
 DTEND;TZID=Asia/Bangkok:20270214T060000
 SUMMARY:BKFC 99 Sheffield: Bonner vs. Franco
 LOCATION:Utilita Arena Sheffield\, Sheffield\, England
-DESCRIPTION:Fight Card\n\n• Bonner VS Franco\n\n• Sweeney VS Lilley\n
- เริ่ม: อา. 14 ก.พ. 02:00 น. (เวลาไทย)
+DESCRIPTION:Fight Card\n\n• Bonner VS Franco\n\n• Sweeney VS Lilley\n\n
+ • Hodgson VS Cohoon\n\n• Hawthorn VS Morel\n\n• Martin VS Kennerdale
+ \n\n• Lowe VS Bray\nเริ่ม: อา. 14 ก.พ. 02:00 น. (เ
+ วลาไทย)
 URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
  p
 STATUS:CONFIRMED
