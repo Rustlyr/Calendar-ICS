@@ -318,51 +318,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873119@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261213T170201Z
-LAST-MODIFIED:20261213T170201Z
+SEQUENCE:13
+DTSTAMP:20261213T180501Z
+LAST-MODIFIED:20261213T180501Z
 DTSTART;TZID=Asia/Bangkok:20261214T010000
 DTEND;TZID=Asia/Bangkok:20261214T041500
 SUMMARY:Cincinnati Bengals - Kansas City Chiefs
 LOCATION:Paycor Stadium\, Cincinnati\, OH
-DESCRIPTION:Cincinnati Bengals\n- Jacob Bayer\n- Tahj Brooks\n- Chase Brown
- \n- Orlando Brown Jr.\n- Joe Burrow\n- Ja'Marr Chase\n- Sean Clifford\n- J
- ack Endries\n- Dylan Fairchild\n- Joe Flacco\n- Javon Foster\n- Mike Gesic
- ki\n- Cam Grandy\n- Tee Higgins\n- Andrei Iosivas\n- Ted Karras\n- Connor 
- Lew (Out)\n- Dohnte Meyers\n- Amarius Mims\n- Brian Parker II (Out)\n- Sam
- aje Perine\n- Dalton Risner\n- Jalen Rivers\n- Drew Sample\n- Mitchell Tin
- sley (Out)\n- Colbie Young\n- Jonathan Allen\n- Jordan Battle\n- Swayze Bo
- zeman\n- Barrett Carter\n- Bryan Cook\n- Jalen Davis (Out)\n- Tacario Davi
- s\n- Kyle Dugger\n- Joe Giles-Harris\n- B.J. Hill\n- Dax Hill\n- DJ Ivey\n
- - Kris Jenkins Jr.\n- Cedric Johnson\n- PJ Jules\n- Jack Kiser\n- Demetriu
- s Knight Jr.\n- Dexter Lawrence II\n- Bralyn Lux\n- Boye Mafe\n- Myles Mur
- phy\n- Josh Newton\n- Landon Robinson (Out)\n- T.J. Slaton Jr.\n- Shemar S
- tewart\n- DJ Turner II\n- Evan McPherson\n- Ryan Rehkow\n- William Wagner\
- n- Erick All Jr. (Injured Reserve)\n- Oren Burks (Injured Reserve)\n- Cash
- ius Howell (Injured Reserve)\n- Tanner Hudson (Injured Reserve)\n- Ja'Sir 
- Taylor (Injured Reserve)\n\nKansas City Chiefs\n- Cyrus Allen\n- Andrew Ar
- mstrong\n- Kahlil Benson (Out)\n- Jake Briningstool\n- Mike Caliendo\n- Jo
- sh Downs\n- Joshua Ezeudu\n- Justin Fields\n- John FitzPatrick\n- Noah Gra
- y\n- Creed Humphrey\n- Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- P
- atrick Mahomes\n- Jaylon Moore\n- Hunter Nourzad\n- Garrett Nussmeier (Out
- )\n- Jaydn Ott\n- Diego Pounds (Out)\n- Rashee Rice\n- Trey Smith\n- Kings
- ley Suamataia\n- Kenneth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzom
- ah\n- Jeffrey Bassa\n- Nick Bolton\n- Jadon Canady\n- Jack Cochrane\n- Cha
- marri Conner\n- Mansoor Delane\n- Bryson Eason (Out)\n- Kristian Fulton\n-
-  Ashton Gillotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris 
- Jones\n- George Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n-
-  Xavier Nwankpa\n- Chris Roland-Wallace\n- Tyreke Smith (Out)\n- Melvin Sm
- ith Jr.\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Willi
- ams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker (Out)\n- Justin Tucke
- r\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (I
- njured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holi
- day (Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (I
- njured Reserve)\n- Brashard Smith (Injured Reserve)\n- L'Jarius Sneed (Inj
- ured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Inju
- red Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Re
- serve)\nเริ่ม: จ. 14 ธ.ค. 01:00 น. (เวลาไท
- ย)
-URL:https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals
+DESCRIPTION:LIVE : 14:11 - 1st\n0-0\n\nQ1 0-0\nเริ่ม: จ. 14 ธ
+ .ค. 01:00 น. (เวลาไทย)
+URL:https://www.espn.com/nfl/game?gameId=401873119
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
