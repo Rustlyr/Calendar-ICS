@@ -195,18 +195,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000045@boxingscene.com
-SEQUENCE:7
-DTSTAMP:20261212T100508Z
-LAST-MODIFIED:20261212T100508Z
+SEQUENCE:8
+DTSTAMP:20261213T060008Z
+LAST-MODIFIED:20261213T060008Z
 DTSTART;TZID=Asia/Bangkok:20261213T090000
 DTEND;TZID=Asia/Bangkok:20261213T130000
 SUMMARY:Tim Tszyu vs Erislandy Lara
 LOCATION:Cbus Super Stadium\, Gold Coast\, Australia
-DESCRIPTION:LIVE : DAZN\n\n• Tim Tszyu Vs. Erislandy Lara\n• Liam Wilso
- n Vs. Elnur Samedov\n• Jermell Charlo Vs. Brock Jarvis\n• Kirra Ruston
-  Vs. Sanderson Diaz\n• Callum Peters Vs. Winston Hill\n• Demsey McKean
-  Vs. Lasher Kurun\n• Hassan Hamdan Vs. Riley Allan\n• Koen Mazoudier V
- s. Jed Morris
+DESCRIPTION:LIVE : DAZN\n\n• Tim Tszyu Vs. Erislandy Lara\nSTATUS: W2 KO\
+ n• Liam Wilson Vs. Elnur Samedov\n• Jermell Charlo Vs. Brock Jarvis\n
+ • Kirra Ruston Vs. Sanderson Diaz\n• Callum Peters Vs. Winston Hill\n
+ • Demsey McKean Vs. Lasher Kurun\n• Hassan Hamdan Vs. Riley Allan\n•
+  Koen Mazoudier Vs. Jed Morris
 URL:https://www.boxingscene.com/events/tim-tszyu-vs-erislandy-lara
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
