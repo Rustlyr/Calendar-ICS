@@ -727,9 +727,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:19
-DTSTAMP:20261214T223201Z
-LAST-MODIFIED:20261214T223201Z
+SEQUENCE:20
+DTSTAMP:20261214T224701Z
+LAST-MODIFIED:20261214T224701Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
@@ -737,14 +737,14 @@ LOCATION:Scotiabank Arena\, Toronto\, ON
 DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
  t (Out)\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\
  n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard\n- Alijah Martin\n- Kevin M
- cCullar Jr.\n- Collin Murray-Boyles (Day-To-Day)\n- Jakob Poeltl\n- Immanu
- el Quickley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Anton
- io Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Cas
- tle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dyl
- an Harper (Day-To-Day)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David J
- ones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance
-  (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ
- ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
+ cCullar Jr.\n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- Immanuel Quic
+ kley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spur
+ s\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- 
+ Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harp
+ er (Day-To-Day)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Ga
+ rcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\
+ n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม:
+  พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
