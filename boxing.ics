@@ -358,14 +358,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004787@boxingscene.com
-SEQUENCE:0
-DTSTAMP:20261214T165508Z
-LAST-MODIFIED:20261214T165508Z
+SEQUENCE:1
+DTSTAMP:20261214T171004Z
+LAST-MODIFIED:20261214T171004Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Moses Itauma vs Arslanbek Makhmudov
 LOCATION:The O2 Arena\, London\, United Kingdom
-DESCRIPTION:LIVE : DAZN\n\n• Moses Itauma Vs. Arslanbek Makhmudov
+DESCRIPTION:LIVE : DAZN\n\n• Moses Itauma Vs. Arslanbek Makhmudov\n• Ha
+ mzah Sheeraz Vs. Shakiel Thompson
 URL:https://www.boxingscene.com/events/moses-itauma-vs-arslanbek-makhmudov
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
