@@ -469,20 +469,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261214T023201Z
-LAST-MODIFIED:20261214T023201Z
+SEQUENCE:8
+DTSTAMP:20261214T040202Z
+LAST-MODIFIED:20261214T040202Z
 DTSTART;TZID=Asia/Bangkok:20261214T091058
 DTEND;TZID=Asia/Bangkok:20261214T101058
 SUMMARY:Falcon 9 · USSF-321
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=X
- ZOgRpGg8hc\nhttps://www.youtube.com/watch?v=7TI9xdmhjt0\nhttps://www.youtu
- be.com/watch?v=xLMwPl33QMU\nhttps://x.com/i/broadcasts/2OdEeKlkKOygBk\nเ
- ริ่ม: จ. 14 ธ.ค. 09:10 น. (เวลาไทย)
+DESCRIPTION:ผล: ปล่อยสำเร็จ\nถ่ายทอ
+ ดสด:\nhttps://www.youtube.com/watch?v=XZOgRpGg8hc\nhttps://www.youtu
+ be.com/watch?v=7TI9xdmhjt0\nhttps://www.youtube.com/watch?v=xLMwPl33QMU\nh
+ ttps://x.com/i/broadcasts/2OdEeKlkKOygBk
 URL:https://www.youtube.com/watch?v=XZOgRpGg8hc
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · USSF-321
