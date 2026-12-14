@@ -727,9 +727,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261214T002501Z
-LAST-MODIFIED:20261214T002501Z
+SEQUENCE:15
+DTSTAMP:20261214T151702Z
+LAST-MODIFIED:20261214T151702Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
@@ -737,14 +737,14 @@ LOCATION:Scotiabank Arena\, Toronto\, ON
 DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
  t\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\n- Tra
  yce Jackson-Davis (Out)\n- Kawhi Leonard\n- Alijah Martin\n- Kevin McCulla
- r Jr.\n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- Immanuel Quickley\n
- - Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spurs\n- H
- arrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian
-  Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper (Ou
- t)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke 
- Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\
- n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: พฤ. 17 ธ.ค
- . 07:30 น. (เวลาไทย)
+ r Jr.\n- Collin Murray-Boyles (Day-To-Day)\n- Jakob Poeltl\n- Immanuel Qui
+ ckley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spu
+ rs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n-
+  Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Har
+ per (Out)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n
+ - Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Re
+ ed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: พฤ. 17 
+ ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -761,9 +761,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910144@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261213T233201Z
-LAST-MODIFIED:20261213T233201Z
+SEQUENCE:12
+DTSTAMP:20261214T151702Z
+LAST-MODIFIED:20261214T151702Z
 DTSTART;TZID=Asia/Bangkok:20261219T080000
 DTEND;TZID=Asia/Bangkok:20261219T103000
 SUMMARY:San Antonio Spurs - Chicago Bulls
@@ -775,10 +775,10 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\n
  Chicago Bulls\n- Tobe Awaka\n- Matas Buzelis\n- Nic Claxton\n- Zach Collin
  s\n- Noa Essengue\n- Josh Giddey\n- Jordan Hawkins\n- Buddy Hield\n- Tre J
- ones\n- Leonard Miller (Out)\n- Isaac Okoro\n- Drew Peterson\n- Norman Pow
- ell (Out)\n- Orlando Robinson\n- Jaylin Sellers\n- Jalen Smith\n- Dailyn S
- wain\n- Patrick Williams\n- Caleb Wilson (Out)\nเริ่ม: ส. 19 
- ธ.ค. 08:00 น. (เวลาไทย)
+ ones\n- Leonard Miller (Day-To-Day)\n- Isaac Okoro\n- Drew Peterson\n- Nor
+ man Powell (Day-To-Day)\n- Orlando Robinson\n- Jaylin Sellers\n- Jalen Smi
+ th\n- Dailyn Swain\n- Patrick Williams\n- Caleb Wilson (Out)\nเริ่
+ ม: ส. 19 ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910144/bulls-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
