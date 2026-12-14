@@ -343,56 +343,56 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873124@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261214T220201Z
-LAST-MODIFIED:20261214T220201Z
+SEQUENCE:15
+DTSTAMP:20261214T221701Z
+LAST-MODIFIED:20261214T221701Z
 DTSTART;TZID=Asia/Bangkok:20261218T081500
 DTEND;TZID=Asia/Bangkok:20261218T113000
 SUMMARY:Los Angeles Chargers - San Francisco 49ers
 LOCATION:SoFi Stadium\, Inglewood\, CA
 DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
- asz (Injured Reserve)\n- Jake Browning\n- Travis Burke\n- Derius Davis\n- 
- Oronde Gadsden\n- Luke Grimm\n- Omarion Hampton\n- Alex Harkey\n- Tre' Har
- ris (Out)\n- Justin Herbert\n- Patrick Herbert\n- Amar Johnson\n- Quentin 
- Johnston\n- Charlie Kolar\n- KeAndre Lambert-Smith\n- Scott Matlock\n- Lad
- d McConkey\n- Jaleel McLaughlin\n- Keaton Mitchell\n- David Njoku (Questio
- nable)\n- Trey Pipkins III\n- Jake Slaughter\n- Jacob Spomer\n- Cole Stran
- ge\n- Logan Taylor\n- DJ Uiagalelei\n- Kimani Vidal (Out)\n- Myles Adams\n
- - Jalyn Armour-Davis\n- Nick Barrett\n- Jamaree Caldwell\n- Andre Carter I
- I\n- Bud Dupree\n- Troy Dye\n- Justin Eboigbe\n- Cam Hart\n- Daiyan Henley
-  (Out)\n- Donte Jackson\n- Tony Jefferson\n- Kyu Blu Kelly\n- Khalil Mack\
- n- Akheem Mesidor\n- RJ Mickens\n- Elijah Molden\n- Caleb Murphy\n- Denzel
-  Perryman (Injured Reserve)\n- Del'Shawn Phillips\n- Rodney Shelley (Injur
- ed Reserve)\n- Avery Smith\n- Genesis Smith\n- Tarheeb Still\n- Teair Tart
- \n- Dalvin Tomlinson\n- Tuli Tuipulotu\n- Marlowe Wax\n- Isas Waxter\n- Ke
- ndall Williamson\n- Cameron Dicker\n- Josh Harris\n- JK Scott\n- Alec Ingo
- ld (Injured Reserve)\n- Derwin James Jr. (Injured Reserve)\n- Trey Lance (
- Injured Reserve)\n- Deane Leonard (Injured Reserve)\n- Trevor Penning (Inj
- ured Reserve)\n- Rashawn Slater (Injured Reserve)\n- Branson Taylor (Injur
- ed Reserve)\n- Brenen Thompson (Injured Reserve)\n- Isaiah World (Out)\n\n
- San Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Brendel\n- Con
- nor Colby\n- Brandin Cooks\n- Jacob Cowing\n- Enrique Cruz Jr.\n- Mike Eva
- ns\n- Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jones\n- Kyle 
- Juszczyk\n- George Kittle\n- Vederian Lowe\n- Christian McCaffrey\n- Jarre
- tt Patterson\n- Austen Pleasants\n- Dominick Puni\n- Brock Purdy\n- Demarc
- us Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr.\n- Jordan Watkins\n- Tren
- t Williams\n- Brayden Willis\n- Carver Willis\n- Nick Bosa\n- Ji'Ayir Brow
- n\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gifford\n- J
- alen Graham\n- Renardo Green\n- Dre Greenlaw\n- Romello Height\n- Nate Hob
- bs\n- McKinnley Jackson\n- Khalid Kareem\n- Deommodore Lenoir (Questionabl
- e)\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Ephesians Prysock\
- n- Marques Sigle\n- Upton Stout\n- Jalen Stroman\n- James Thompson Jr.\n- 
- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- Keion White\n- Mykel W
- illiams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon Weeks\n- Alfred Collins 
- (Injured Reserve)\n- Andrew Farmer II (Injured Reserve)\n- Darrick Forrest
-  (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gracen Halton (Injured Reser
- ve)\n- Mikail Kamara (Injured Reserve)\n- Christian Kirk (Injured Reserve)
- \n- Nick Martin (Injured Reserve)\n- Colton McKivitz (Injured Reserve)\n- 
- Malik Mustapha (Injured Reserve)\n- Sam Okuayinonu (Injured Reserve)\n- Ri
- cky Pearsall (Injured Reserve)\n- De'Zhaun Stribling (Injured Reserve)\n- 
- Jake Tonges (Injured Reserve)\n- Brett Toth (Questionable)\n- C.J. West (I
- njured Reserve)\n- Nick Zakelj (Injured Reserve)\nเริ่ม: ศ. 18
-  ธ.ค. 08:15 น. (เวลาไทย)
+ asz (Injured Reserve)\n- Jake Browning\n- Travis Burke (Questionable)\n- D
+ erius Davis\n- Oronde Gadsden\n- Luke Grimm\n- Omarion Hampton\n- Alex Har
+ key\n- Tre' Harris (Out)\n- Justin Herbert\n- Patrick Herbert\n- Amar John
+ son\n- Quentin Johnston\n- Charlie Kolar\n- KeAndre Lambert-Smith\n- Scott
+  Matlock\n- Ladd McConkey\n- Jaleel McLaughlin\n- Keaton Mitchell\n- David
+  Njoku (Questionable)\n- Trey Pipkins III\n- Jake Slaughter\n- Jacob Spome
+ r\n- Cole Strange\n- Logan Taylor\n- DJ Uiagalelei\n- Kimani Vidal (Out)\n
+ - Myles Adams\n- Jalyn Armour-Davis\n- Nick Barrett\n- Jamaree Caldwell\n-
+  Andre Carter II\n- Bud Dupree\n- Troy Dye\n- Justin Eboigbe\n- Cam Hart\n
+ - Daiyan Henley (Out)\n- Donte Jackson\n- Tony Jefferson\n- Kyu Blu Kelly\
+ n- Khalil Mack\n- Akheem Mesidor\n- RJ Mickens\n- Elijah Molden\n- Caleb M
+ urphy\n- Denzel Perryman (Injured Reserve)\n- Del'Shawn Phillips\n- Rodney
+  Shelley (Injured Reserve)\n- Avery Smith\n- Genesis Smith\n- Tarheeb Stil
+ l\n- Teair Tart\n- Dalvin Tomlinson\n- Tuli Tuipulotu\n- Marlowe Wax\n- Is
+ as Waxter\n- Kendall Williamson\n- Cameron Dicker\n- Josh Harris\n- JK Sco
+ tt\n- Alec Ingold (Injured Reserve)\n- Derwin James Jr. (Injured Reserve)\
+ n- Trey Lance (Injured Reserve)\n- Deane Leonard (Injured Reserve)\n- Trev
+ or Penning (Injured Reserve)\n- Rashawn Slater (Injured Reserve)\n- Branso
+ n Taylor (Injured Reserve)\n- Brenen Thompson (Injured Reserve)\n- Isaiah 
+ World (Out)\n\nSan Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake
+  Brendel\n- Connor Colby\n- Brandin Cooks\n- Jacob Cowing\n- Enrique Cruz 
+ Jr.\n- Mike Evans\n- Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac
+  Jones\n- Kyle Juszczyk\n- George Kittle\n- Vederian Lowe\n- Christian McC
+ affrey\n- Jarrett Patterson\n- Austen Pleasants\n- Dominick Puni\n- Brock 
+ Purdy\n- Demarcus Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr.\n- Jordan 
+ Watkins\n- Trent Williams\n- Brayden Willis\n- Carver Willis\n- Nick Bosa\
+ n- Ji'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Lu
+ ke Gifford\n- Jalen Graham\n- Renardo Green\n- Dre Greenlaw\n- Romello Hei
+ ght\n- Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem\n- Deommodore Leno
+ ir (Questionable)\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Eph
+ esians Prysock\n- Marques Sigle\n- Upton Stout\n- Jalen Stroman\n- James T
+ hompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- Keion W
+ hite\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon Weeks\n- 
+ Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injured Reserve)\n- 
+ Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gracen Halton
+  (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Christian Kirk (I
+ njured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton McKivitz (Injur
+ ed Reserve)\n- Malik Mustapha (Injured Reserve)\n- Sam Okuayinonu (Injured
+  Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribling (Injur
+ ed Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Questionable)\
+ n- C.J. West (Injured Reserve)\n- Nick Zakelj (Injured Reserve)\nเริ
+ ่ม: ศ. 18 ธ.ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
