@@ -343,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873124@rustlyr.github.io
-SEQUENCE:10
-DTSTAMP:20261213T201701Z
-LAST-MODIFIED:20261213T201701Z
+SEQUENCE:11
+DTSTAMP:20261214T160201Z
+LAST-MODIFIED:20261214T160201Z
 DTSTART;TZID=Asia/Bangkok:20261218T081500
 DTEND;TZID=Asia/Bangkok:20261218T113000
 SUMMARY:Los Angeles Chargers - San Francisco 49ers
@@ -380,19 +380,20 @@ DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
  n- Nick Bosa\n- Ji'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden
   Dugger\n- Luke Gifford\n- Jalen Graham\n- Renardo Green\n- Dre Greenlaw\n
  - Romello Height\n- Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem (Out)
- \n- Deommodore Lenoir\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n-
-  Ephesians Prysock (Out)\n- Marques Sigle\n- Upton Stout\n- Jalen Stroman\
- n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\
- n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon
-  Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injured Re
- serve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gra
- cen Halton (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Christi
- an Kirk (Injured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton McKiv
- itz (Injured Reserve)\n- Malik Mustapha (Injured Reserve)\n- Sam Okuayinon
- u (Injured Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribl
- ing (Injured Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Ques
- tionable)\n- C.J. West (Injured Reserve)\n- Nick Zakelj (Injured Reserve)\
- nเริ่ม: ศ. 18 ธ.ค. 08:15 น. (เวลาไทย)
+ \n- Deommodore Lenoir (Questionable)\n- Siran Neal\n- Osa Odighizuwa\n- Og
+ bo Okoronkwo\n- Ephesians Prysock (Out)\n- Marques Sigle\n- Upton Stout\n-
+  Jalen Stroman\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\
+ n- Fred Warner\n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corliss
+  Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Farmer
+  II (Injured Reserve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Gueren
+ do (Out)\n- Gracen Halton (Injured Reserve)\n- Mikail Kamara (Injured Rese
+ rve)\n- Christian Kirk (Injured Reserve)\n- Nick Martin (Injured Reserve)\
+ n- Colton McKivitz (Injured Reserve)\n- Malik Mustapha (Injured Reserve)\n
+ - Sam Okuayinonu (Injured Reserve)\n- Ricky Pearsall (Injured Reserve)\n- 
+ De'Zhaun Stribling (Injured Reserve)\n- Jake Tonges (Injured Reserve)\n- B
+ rett Toth (Questionable)\n- C.J. West (Injured Reserve)\n- Nick Zakelj (In
+ jured Reserve)\nเริ่ม: ศ. 18 ธ.ค. 08:15 น. (เวลา
+ ไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
