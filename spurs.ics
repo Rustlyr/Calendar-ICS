@@ -668,25 +668,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910102@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261213T233201Z
-LAST-MODIFIED:20261213T233201Z
+SEQUENCE:15
+DTSTAMP:20261214T001501Z
+LAST-MODIFIED:20261214T001501Z
 DTSTART;TZID=Asia/Bangkok:20261214T070000
 DTEND;TZID=Asia/Bangkok:20261214T093000
 SUMMARY:San Antonio Spurs - LA Clippers
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
- ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'K
- obi Gillespie\n- Dylan Harper (Out)\n- Tobias Harris\n- Keldon Johnson (Ou
- t)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qua
- intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\n
- LA Clippers\n- Bradley Beal (Out)\n- Cam Christie\n- Gradey Dick\n- Kris D
- unn\n- Darius Garland\n- Rui Hachimura\n- Brandon Ingram\n- Isaiah Jackson
- \n- Derrick Jones Jr.\n- Brook Lopez\n- Nick Martinelli\n- Baba Miller\n- 
- Jordan Miller (Out)\n- Yanic Konan Niederhauser (Out)\n- Jalen Pickett\n- 
- Kobe Sanders\n- Max Strus\n- Keaton Wagler\n- Blake Wesley\nเริ่
- ม: จ. 14 ธ.ค. 07:00 น. (เวลาไทย)
-URL:https://www.espn.com/nba/game/_/gameId/401910102/clippers-spurs
+DESCRIPTION:LIVE : 10:22 - 1st\n0-5\n\nQ1 0-5\nเริ่ม: จ. 14 ธ
+ .ค. 07:00 น. (เวลาไทย)
+URL:https://www.espn.com/nba/game?gameId=401910102
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
