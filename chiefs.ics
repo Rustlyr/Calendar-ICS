@@ -343,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873139@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261214T170201Z
-LAST-MODIFIED:20261214T170201Z
+SEQUENCE:2
+DTSTAMP:20261214T223201Z
+LAST-MODIFIED:20261214T223201Z
 DTSTART;TZID=Asia/Bangkok:20261222T081500
 DTEND;TZID=Asia/Bangkok:20261222T113000
 SUMMARY:Kansas City Chiefs - New England Patriots
@@ -376,19 +376,19 @@ DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
  rison\n- Cameron Latu\n- Caleb Lomu (Doubtful)\n- Drake Maye (Out)\n- Behr
  en Morton\n- Morgan Moses\n- Matt Pryor\n- Eli Raridon\n- Walter Rouse\n- 
  Andrew Rupcich\n- Rhamondre Stevenson\n- Alijah Vera-Tucker\n- Kyle Willia
- ms\n- Jared Wilson\n- Christian Barmore\n- Mike Brown\n- Kevin Byard\n- Ch
- anning Canada\n- Carlton Davis III\n- Cory Durden\n- Christian Elliss\n- J
- oshua Farmer\n- Christian Gonzalez\n- Eric Gregory\n- Erick Hunter\n- Gabe
-  Jacas\n- DaQuan Jones\n- Dre'Mont Jones\n- Marcus Jones (Questionable)\n-
-  Darius Muasau\n- Namdi Obiazor\n- Elijah Ponder\n- Karon Prunty\n- Jaylen
-  Reed\n- Brenden Schooler\n- Robert Spillane\n- Leonard Taylor III\n- Bent
- on Whitley\n- Milton Williams\n- Charles Woods\n- Craig Woodson\n- Julian 
- Ashby\n- Andy Borregales\n- Mitch Wishnowsky\n- A.J. Brown (Injured Reserv
- e)\n- TreVeyon Henderson (Injured Reserve)\n- Julian Hill (Injured Reserve
- )\n- Quintayvious Hutchins (Injured Reserve)\n- Khalil Jacobs (Injured Res
- erve)\n- Harold Landry III (Out)\n- Myles Montgomery (Injured Reserve)\n- 
- Mike Onwenu (Injured Reserve)\n- Dell Pettus (Injured Reserve)\nเริ
- ่ม: อ. 22 ธ.ค. 08:15 น. (เวลาไทย)
+ ms\n- Jared Wilson\n- Mike Brown\n- Kevin Byard\n- Channing Canada\n- Carl
+ ton Davis III\n- Cory Durden\n- Christian Elliss\n- Joshua Farmer\n- Chris
+ tian Gonzalez\n- Eric Gregory\n- Erick Hunter\n- Gabe Jacas\n- DaQuan Jone
+ s\n- Dre'Mont Jones\n- Marcus Jones (Questionable)\n- Darius Muasau\n- Nam
+ di Obiazor\n- Elijah Ponder\n- Karon Prunty\n- Jaylen Reed\n- Brenden Scho
+ oler\n- Robert Spillane\n- Leonard Taylor III\n- Benton Whitley\n- Milton 
+ Williams\n- Charles Woods\n- Craig Woodson\n- Julian Ashby\n- Andy Borrega
+ les\n- Mitch Wishnowsky\n- A.J. Brown (Injured Reserve)\n- TreVeyon Hender
+ son (Injured Reserve)\n- Julian Hill (Injured Reserve)\n- Quintayvious Hut
+ chins (Injured Reserve)\n- Khalil Jacobs (Injured Reserve)\n- Harold Landr
+ y III (Out)\n- Myles Montgomery (Injured Reserve)\n- Mike Onwenu (Injured 
+ Reserve)\n- Dell Pettus (Injured Reserve)\nเริ่ม: อ. 22 ธ.
+ ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
