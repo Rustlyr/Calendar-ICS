@@ -79,6 +79,37 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sportcal-pfl-web-pfl-africa-kigali-2026@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261214T004701Z
+LAST-MODIFIED:20261214T004701Z
+DTSTART;TZID=Asia/Bangkok:20261212T230000
+DTEND;TZID=Asia/Bangkok:20261213T040000
+SUMMARY:PFL Africa Kigali: Esperança vs. Samuel
+LOCATION:BK Arena\, Kigali\, Rwanda
+DESCRIPTION:Fight Card\n\n• Lamkhanat VS Omeda\nSTATUS: W1 Decision\n\n
+ • Thompson VS Mor\nSTATUS: W2 Submission\n\n• Yahuza VS Abdelbaset\nST
+ ATUS: W2 Decision\n\n• Godogo VS Errami\nSTATUS: W1 Decision\n\n• Zigu
+ i VS Moufouha\nSTATUS: W1 Submission\n\n• Mugo VS Kiala\nSTATUS: W1 Deci
+ sion\n\n• Pereira VS Ba\nSTATUS: W1 TKO\n\n• Fongno VS Lamptey\nSTATUS
+ : W1 TKO\n\n• Clarke VS Ochieno\nSTATUS: W1 TKO\n\n• Ukah VS Rooij\nST
+ ATUS: W2 Submission\n\n• Joseph VS Uchegbu\nSTATUS: W2 Decision\n\n• O
+ cheme VS Kurdi\nSTATUS: W1 TKO\n\n• Esperança VS Samuel\nSTATUS: W2 TKO
+URL:https://pflmma.com/event/pfl-africa-kigali-2026
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PFL Africa Kigali: Esperança vs. Samuel
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PFL Africa Kigali: Esperança vs. Samuel
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
 SEQUENCE:2
 DTSTAMP:20261209T234702Z
