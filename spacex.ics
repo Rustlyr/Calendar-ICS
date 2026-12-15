@@ -469,9 +469,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-204d06d4-dc38-4551-9f8b-129db30504c5@rustlyr.github.io
-SEQUENCE:71
-DTSTAMP:20261215T164652Z
-LAST-MODIFIED:20261215T164652Z
+SEQUENCE:72
+DTSTAMP:20261215T170201Z
+LAST-MODIFIED:20261215T170201Z
 DTSTART;TZID=Asia/Bangkok:20261214T091058
 DTEND;TZID=Asia/Bangkok:20261214T101058
 SUMMARY:Falcon 9 · USSF-321
@@ -512,10 +512,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
- ผล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nh
- ttps://www.youtube.com/watch?v=XZOgRpGg8hc\nhttps://www.youtube.com/watch?
- v=7TI9xdmhjt0\nhttps://www.youtube.com/watch?v=xLMwPl33QMU\nhttps://x.com/
- i/broadcasts/2OdEeKlkKOygBk
+ ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
+ เร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?
+ v=XZOgRpGg8hc\nhttps://www.youtube.com/watch?v=7TI9xdmhjt0\nhttps://www.yo
+ utube.com/watch?v=xLMwPl33QMU\nhttps://x.com/i/broadcasts/2OdEeKlkKOygBk
 URL:https://www.youtube.com/watch?v=XZOgRpGg8hc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
