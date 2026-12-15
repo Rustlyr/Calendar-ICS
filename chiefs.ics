@@ -343,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873139@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261215T121701Z
-LAST-MODIFIED:20261215T121701Z
+SEQUENCE:5
+DTSTAMP:20261215T201701Z
+LAST-MODIFIED:20261215T201701Z
 DTSTART;TZID=Asia/Bangkok:20261222T081500
 DTEND;TZID=Asia/Bangkok:20261222T113000
 SUMMARY:Kansas City Chiefs - New England Patriots
@@ -387,8 +387,8 @@ DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
   Julian Hill (Injured Reserve)\n- Quintayvious Hutchins (Injured Reserve)\
  n- Khalil Jacobs (Injured Reserve)\n- Harold Landry III (Out)\n- Myles Mon
  tgomery (Injured Reserve)\n- Mike Onwenu (Injured Reserve)\n- Dell Pettus 
- (Injured Reserve)\nเริ่ม: อ. 22 ธ.ค. 08:15 น. (เวล
- าไทย)
+ (Questionable)\nเริ่ม: อ. 22 ธ.ค. 08:15 น. (เวลา
+ ไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
