@@ -17,34 +17,6 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:boxcal-1000000049@boxingscene.com
-SEQUENCE:5
-DTSTAMP:20261115T055758Z
-LAST-MODIFIED:20261115T055758Z
-DTSTART;TZID=Asia/Bangkok:20261114T230000
-DTEND;TZID=Asia/Bangkok:20261115T030000
-SUMMARY:Carlos Adames vs Gerome Warburton
-LOCATION:The Venue\, Riyadh
-DESCRIPTION:RIYADH SEASON - ZUFFA BOXING\nLIVE : Sky Sports\, Paramount+\n\
- n• Carlos Adames Vs. Gerome Warburton\nSTATUS: W1 Unanimous Decision\n
- • Jason Moloney Vs. Andres Teran\nSTATUS: W1 Unanimous Decision\n• Bru
- no Surace Vs. Kamil Bednarek\nSTATUS: W1 Unanimous Decision\n• Ivan Orti
- z Vs. Dariial Kuchmenov\n• Radzhab Butaev Vs. Alexander Castro
-URL:https://www.boxingscene.com/events/carlos-adames-vs-gerome-warburton
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Carlos Adames vs Gerome Warburton
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Carlos Adames vs Gerome Warburton
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:boxcal-8092@boxingscene.com
 SEQUENCE:3
 DTSTAMP:20261121T055002Z
