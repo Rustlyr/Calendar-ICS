@@ -727,24 +727,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261214T224701Z
-LAST-MODIFIED:20261214T224701Z
+SEQUENCE:21
+DTSTAMP:20261215T011701Z
+LAST-MODIFIED:20261215T011701Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
 LOCATION:Scotiabank Arena\, Toronto\, ON
 DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
- t (Out)\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\
- n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard\n- Alijah Martin\n- Kevin M
- cCullar Jr.\n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- Immanuel Quic
- kley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antonio Spur
- s\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- 
- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harp
- er (Day-To-Day)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Ga
- rcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\
- n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม:
-  พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
+ t (Out)\n- Jamison Battle\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves 
+ (Day-To-Day)\n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard\n- Alijah Mart
+ in\n- Kevin McCullar Jr.\n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- 
+ Immanuel Quickley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan
+  Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Steph
+ on Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\
+ n- Dylan Harper (Day-To-Day)\n- Tobias Harris\n- Keldon Johnson (Out)\n- D
+ avid Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quai
+ ntance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเ
+ ริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
