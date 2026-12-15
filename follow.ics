@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boxcal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:คนที่ติดตาม · Arman Khamzat Verstappen
+X-WR-TIMEZONE:Asia/Bangkok
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Bangkok
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:+07
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sportcal-follow-raf-16@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261215T163736Z
+LAST-MODIFIED:20261215T163736Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Khamzat | RAF 16: Chimaev vs. Evans
+LOCATION:Nassau Coliseum\, Uniondale\, New York\, United States
+DESCRIPTION:ยืนยันจากข่าว 4 แหล่ง:\n•
+  F4W/WON: RAF 16 Card: Khamzat Chimaev\, Sean O’Malley and more UFC figh
+ ters confirmed\n• FightBook MMA: RAF 16: Khamzat Chimaev vs. Rashad Evan
+ s Set for December 19 Crossover Title Main Event\n• Yahoo Sports: Khamza
+ t Chimaev vs. Rashad Evans headlines RAF 16 in Long Island\n• MMA Junkie
+ : Khamzat Chimaev faces former UFC light heavyweight champion in RAF 16 ma
+ in event
+URL:https://en.wikipedia.org/wiki/RAF_16
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khamzat | RAF 16: Chimaev vs. Evans
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khamzat | RAF 16: Chimaev vs. Evans
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-follow-raf-17@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261215T163736Z
+LAST-MODIFIED:20261215T163736Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
+LOCATION:Bojangles Coliseum\, Charlotte\, North Carolina\, United States
+DESCRIPTION:ยืนยันจากข่าว 4 แหล่ง:\n•
+  mmasucka.com: Arman Tsarukyan vs. Henry Cejudo Officially Set for RAF 17 
+ at 168-lb Catchweight\n• fightbookmma.com: Henry Cejudo vs. Arman Tsaruk
+ yan Reported for RAF 17 Main Event in Charlotte\n• Yahoo Sports: Henry C
+ ejudo vs. Arman Tsarukyan Announced for RAF 17\n• MMA Fighting: Henry Ce
+ judo vs. Arman Tsarukyan headlines RAF 17
+URL:https://en.wikipedia.org/wiki/RAF_17
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arman | RAF 17: Tsarukyan vs. Cejudo
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arman | RAF 17: Tsarukyan vs. Cejudo
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261215T163736Z
+LAST-MODIFIED:20261215T163736Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Verstappen | 2027 24 Hours of Daytona
+LOCATION:
+DESCRIPTION:ยืนยันจากข่าว 34 แหล่ง:\n
+ • Daytona Beach News-Journal: Rolex 24 at Daytona offers new ticket opti
+ on as Max Verstappen bump continues\n• RacingNews365: Max Verstappen han
+ ded early 24 Hours of Daytona verdict as debut looms\n• Grande Prêmio: 
+ Verstappen headlines 61-car Daytona 24 Hours entry list as Nasr targets hi
+ storic fourth consecutive win\n• Motorsport.com: Why Max Verstappen is s
+ kipping this week's Daytona test before Rolex 24 debut
+URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Verstappen | 2027 24 Hours of Daytona
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Verstappen | 2027 24 Hours of Daytona
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
