@@ -718,25 +718,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910123@rustlyr.github.io
-SEQUENCE:31
-DTSTAMP:20261216T230201Z
-LAST-MODIFIED:20261216T230201Z
+SEQUENCE:32
+DTSTAMP:20261216T231702Z
+LAST-MODIFIED:20261216T231702Z
 DTSTART;TZID=Asia/Bangkok:20261217T073000
 DTEND;TZID=Asia/Bangkok:20261217T100000
 SUMMARY:Toronto Raptors - San Antonio Spurs
 LOCATION:Scotiabank Arena\, Toronto\, ON
 DESCRIPTION:Toronto Raptors\n- Kyle Anderson\n- Scottie Barnes\n- RJ Barret
- t\n- Jamison Battle (Day-To-Day)\n- Nate Bittle\n- Jaden Bradley\n- Allen 
- Graves\n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard (Out)\n- Alijah Mart
- in\n- Kevin McCullar Jr.\n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- 
- Immanuel Quickley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan
-  Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Steph
- on Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\
- n- Dylan Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out
- )\n- David Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayde
- n Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyam
- a (Day-To-Day)\nเริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวล
- าไทย)
+ t\n- Jamison Battle (Out)\n- Nate Bittle\n- Jaden Bradley\n- Allen Graves\
+ n- Trayce Jackson-Davis (Out)\n- Kawhi Leonard (Out)\n- Alijah Martin\n- K
+ evin McCullar Jr.\n- Collin Murray-Boyles (Out)\n- Jakob Poeltl\n- Immanue
+ l Quickley\n- Jamal Shead\n- Malachi Smith\n- Ja'Kobe Walter\n\nSan Antoni
+ o Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Cast
+ le\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dyla
+ n Harper (Day-To-Day)\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- Da
+ vid Jones Garcia\n- Luke Kornet (Out)\n- Jordan McLaughlin\n- Jayden Quain
+ tance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-
+ To-Day)\nเริ่ม: พฤ. 17 ธ.ค. 07:30 น. (เวลาไ
+ ทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
