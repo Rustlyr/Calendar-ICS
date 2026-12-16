@@ -854,15 +854,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910176@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261216T170201Z
+LAST-MODIFIED:20261216T170201Z
 DTSTART;TZID=Asia/Bangkok:20261224T073000
 DTEND;TZID=Asia/Bangkok:20261224T100000
 SUMMARY:Brooklyn Nets - San Antonio Spurs
 LOCATION:Barclays Center\, Brooklyn\, NY
-DESCRIPTION:เริ่ม: พฤ. 24 ธ.ค. 07:30 น. (เวลา
- ไทย)
+DESCRIPTION:Brooklyn Nets\n- Tyler Bilodeau\n- Mikel Brown Jr.\n- Noah Clow
+ ney\n- Egor Demin\n- Keon Ellis\n- Joshua Jefferson\n- Chaney Johnson\n- J
+ osh Minott\n- Trey Murphy III\n- Grant Nelson\n- Jordan Poole\n- Drake Pow
+ ell\n- Julius Randle\n- Ben Saraf\n- Day'Ron Sharpe (Day-To-Day)\n- Nolan 
+ Traore (Out)\n- Moritz Wagner (Out)\n- Danny Wolf\n\nSan Antonio Spurs\n- 
+ Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julia
+ n Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper (D
+ ay-To-Day)\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\
+ n- Luke Kornet (Day-To-Day)\n- Jordan McLaughlin\n- Jayden Quaintance (Out
+ )\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่
+ ม: พฤ. 24 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910176/spurs-nets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
