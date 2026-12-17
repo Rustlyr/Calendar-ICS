@@ -256,15 +256,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000044@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261128T191705Z
-LAST-MODIFIED:20261128T191705Z
+SEQUENCE:4
+DTSTAMP:20261217T124003Z
+LAST-MODIFIED:20261217T124003Z
 DTSTART;TZID=Asia/Bangkok:20261220T080000
 DTEND;TZID=Asia/Bangkok:20261220T120000
 SUMMARY:Devin Haney vs Liam Paro
 LOCATION:Chase Center\, San Francisco\, California
-DESCRIPTION:LIVE : DAZN\n\n• Devin Haney Vs. Liam Paro\n• Jesus Ramos V
- s. Francis Hogan\n• Brian Norman Jr. Vs. Abel Ramos
+DESCRIPTION:LIVE : DAZN\n\n• Devin Haney Vs. Liam Paro\n• Brian Norman 
+ Jr. Vs. Abel Ramos\n• Jesus Ramos Vs. Francis Hogan\n• Tiger Johnson V
+ s. Julio Luna\n• Paulo Aokuso Vs. Lawrence King\n• Benjamin Johnson Vs
+ . Juan Aranda\n• Julius Ballo Vs. Luis Hernandez\n• Jordan Roach Vs. G
+ uillermo Gutierrez
 URL:https://www.boxingscene.com/events/devin-haney-vs-liam-paro
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
