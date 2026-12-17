@@ -343,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873139@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261216T214702Z
-LAST-MODIFIED:20261216T214702Z
+SEQUENCE:8
+DTSTAMP:20261217T213201Z
+LAST-MODIFIED:20261217T213201Z
 DTSTART;TZID=Asia/Bangkok:20261222T081500
 DTEND;TZID=Asia/Bangkok:20261222T113000
 SUMMARY:Kansas City Chiefs - New England Patriots
@@ -353,10 +353,10 @@ LOCATION:Arrowhead Stadium\, Kansas City\, MO
 DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
   Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeu
  du\n- Justin Fields\n- John FitzPatrick\n- Noah Gray\n- Creed Humphrey\n- 
- Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- Patrick Mahomes (Questio
- nable)\n- Jaylon Moore\n- Hunter Nourzad\n- Garrett Nussmeier\n- Jaydn Ott
- \n- Diego Pounds\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Ken
- neth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bassa\
+ Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylo
+ n Moore\n- Hunter Nourzad\n- Garrett Nussmeier\n- Jaydn Ott\n- Diego Pound
+ s\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker III
+ \n- Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bassa (Questionable)\
  n- Nick Bolton\n- Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Mans
  oor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi 
  Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n- George Karlaftis\
