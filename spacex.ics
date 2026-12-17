@@ -554,17 +554,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-05ffd064-8ad7-417e-a36c-905f046c602f@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261217T080201Z
-LAST-MODIFIED:20261217T080201Z
+SEQUENCE:9
+DTSTAMP:20261217T134701Z
+LAST-MODIFIED:20261217T134701Z
 DTSTART;TZID=Asia/Bangkok:20261217T131916
 DTEND;TZID=Asia/Bangkok:20261217T141916
 SUMMARY:Falcon 9 · USSF-491
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nถ่ายทอ
  ดสด:\nhttps://www.youtube.com/watch?v=BGvEVoGb7Ck\nhttps://www.youtu
- be.com/watch?v=ardNhXWfoiM\nhttps://www.youtube.com/watch?v=a4ELHye_mP0\nh
- ttps://x.com/i/broadcasts/2lgXAnpmAebLqr
+ be.com/watch?v=ardNhXWfoiM\nhttps://x.com/i/broadcasts/2lgXAnpmAebLqr
 URL:https://www.youtube.com/watch?v=BGvEVoGb7Ck
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
