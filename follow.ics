@@ -18,21 +18,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-follow-raf-16@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261216T170201Z
-LAST-MODIFIED:20261216T170201Z
+SEQUENCE:3
+DTSTAMP:20261217T170201Z
+LAST-MODIFIED:20261217T170201Z
 DTSTART;TZID=Asia/Bangkok:20261220T080000
 DTEND;TZID=Asia/Bangkok:20261220T110000
 SUMMARY:Khamzat | RAF 16: Chimaev vs. Evans
 LOCATION:Nassau Coliseum\, Uniondale\, New York\, United States
-DESCRIPTION:ยืนยันจากข่าว 5 แหล่ง:\n•
-  NewsBreak: Local News & Alerts: RAF 16 Card: Khamzat Chimaev\, Sean O’M
- alley and more UFC fighters confirmed\n• FightBook MMA: RAF 16: Khamzat 
- Chimaev vs. Rashad Evans Set for December 19 Crossover Title Main Event\n
- • F4W/WON: Khamzat Chimaev to face former UFC Light Heavyweight Champion
-  at RAF 16\n• Yahoo Sports: Khamzat Chimaev vs. Rashad Evans headlines R
- AF 16 in Long Island\nเริ่ม: อา. 20 ธ.ค. 08:00 น. (เ
- วลาไทย)
+DESCRIPTION:ยืนยันจากข่าว 7 แหล่ง:\n•
+  MiddleEasy: Rashad Evans Plans Speed-Based Challenge To Khamzat Chimaev A
+ t RAF 16\n• MMA Fighting: RAF 16 match card\, start time for Khamzat Chi
+ maev vs. Rashad Evans\n• NewsBreak: Local News & Alerts: RAF 16 Card: Kh
+ amzat Chimaev\, Sean O’Malley and more UFC fighters confirmed\n• Fight
+ Book MMA: RAF 16: Khamzat Chimaev vs. Rashad Evans Set for December 19 Cro
+ ssover Title Main Event\nเริ่ม: อา. 20 ธ.ค. 08:00 น. (
+ เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_16
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -49,20 +49,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261216T170201Z
-LAST-MODIFIED:20261216T170201Z
+SEQUENCE:4
+DTSTAMP:20261217T170201Z
+LAST-MODIFIED:20261217T170201Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
 SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
 LOCATION:Bojangles Coliseum\, Charlotte\, North Carolina\, United States
-DESCRIPTION:ยืนยันจากข่าว 5 แหล่ง:\n•
+DESCRIPTION:ยืนยันจากข่าว 4 แหล่ง:\n•
   mmasucka.com: Arman Tsarukyan vs. Henry Cejudo Officially Set for RAF 17 
  at 168-lb Catchweight\n• Operativ Məlumat Mərkəzi: Tsarukyan to face 
  Henry Cejudo at RAF 17\n• Yahoo Sports: Henry Cejudo vs. Arman Tsarukyan
-  Announced for RAF 17\n• MMA Junkie: Arman Tsarukyan vs. Henry Cejudo he
- adlines RAF 17 in Charlotte\nเริ่ม: อา. 24 ม.ค. 08:00 
- น. (เวลาไทย)
+  Announced for RAF 17\n• MMA Fighting: Henry Cejudo vs. Arman Tsarukyan 
+ headlines RAF 17\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เว
+ ลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_17
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
