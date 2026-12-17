@@ -779,17 +779,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401938083@rustlyr.github.io
-SEQUENCE:23
-DTSTAMP:20261217T214502Z
-LAST-MODIFIED:20261217T214502Z
+SEQUENCE:24
+DTSTAMP:20261217T214701Z
+LAST-MODIFIED:20261217T214701Z
 DTSTART;TZID=Asia/Bangkok:20261218T030000
 DTEND;TZID=Asia/Bangkok:20261218T050000
 SUMMARY:Real Ávila - Real Madrid
 LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
-DESCRIPTION:LIVE : 87'\n0-3\n\n1st Half 0-1\n2nd Half 0-2\n\nGoals:\n5' Den
- zel Dumfries · Real Madrid\n63' Carlos Espí · Real Madrid\n74' Viníciu
- s Júnior · Real Madrid\nเริ่ม: ศ. 18 ธ.ค. 03:00 น. (
- เวลาไทย)
+DESCRIPTION:LIVE : 90'+2'\n1-3\n\n1st Half 0-1\n2nd Half 0-2\n\nGoals:\n5' 
+ Denzel Dumfries · Real Madrid\n63' Carlos Espí · Real Madrid\n74' Viní
+ cius Júnior · Real Madrid\n90'+1' Darius Fustos · Real Ávila\nเร
+ ิ่ม: ศ. 18 ธ.ค. 03:00 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401938083
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
