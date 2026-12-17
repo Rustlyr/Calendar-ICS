@@ -779,17 +779,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401938083@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261205T134701Z
-LAST-MODIFIED:20261205T134701Z
+SEQUENCE:2
+DTSTAMP:20261217T200201Z
+LAST-MODIFIED:20261217T200201Z
 DTSTART;TZID=Asia/Bangkok:20261218T030000
 DTEND;TZID=Asia/Bangkok:20261218T050000
 SUMMARY:Real Ávila - Real Madrid
 LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
-DESCRIPTION:Spanish Copa del Rey\nเริ่ม: ศ. 18 ธ.ค. 03:00 
- น. (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-a
- vila
+DESCRIPTION:LIVE : 3'\n0-0\n\n1st Half 0-0\nเริ่ม: ศ. 18 ธ.
+ ค. 03:00 น. (เวลาไทย)
+URL:https://www.espn.com/soccer/match/_/gameId/401938083
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
