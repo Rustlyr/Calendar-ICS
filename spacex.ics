@@ -641,16 +641,17 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261213T223202Z
-LAST-MODIFIED:20261213T223202Z
+SEQUENCE:2
+DTSTAMP:20261217T001701Z
+LAST-MODIFIED:20261217T001701Z
 DTSTART;TZID=Asia/Bangkok:20261219T155300
 DTEND;TZID=Asia/Bangkok:20261219T165300
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=X
- jiPXy16CPo\nhttps://x.com/i/broadcasts/2LPQLRpKyvnjvj\nเริ่ม: 
- ส. 19 ธ.ค. 15:53 น. (เวลาไทย)
+ jiPXy16CPo\nhttps://www.youtube.com/watch?v=y1ltvm3biZM\nhttps://x.com/i/b
+ roadcasts/2LPQLRpKyvnjvj\nเริ่ม: ส. 19 ธ.ค. 15:53 น. (
+ เวลาไทย)
 URL:https://www.youtube.com/watch?v=XjiPXy16CPo
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -667,15 +668,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261214T191701Z
-LAST-MODIFIED:20261214T191701Z
+SEQUENCE:1
+DTSTAMP:20261217T001701Z
+LAST-MODIFIED:20261217T001701Z
 DTSTART;TZID=Asia/Bangkok:20261221T040000
 DTEND;TZID=Asia/Bangkok:20261221T050000
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:เริ่ม: จ. 21 ธ.ค. 04:00 น. (เวลาไ
- ทย)
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=x
+ f5Wf5uXIdI\nhttps://www.youtube.com/watch?v=HP8cnsgYsn8\nเริ่ม: 
+ จ. 21 ธ.ค. 04:00 น. (เวลาไทย)
+URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
