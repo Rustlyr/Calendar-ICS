@@ -68,29 +68,46 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-nhra-nhra-gatornationals-2027@rustlyr.github.io
+UID:sportcal-nhra-amalie-motor-oil-nhra-gatornationals-2027@rustlyr.github.
+ io
 SEQUENCE:0
-DTSTAMP:20261210T174527Z
-LAST-MODIFIED:20261210T174527Z
+DTSTAMP:20261218T184701Z
+LAST-MODIFIED:20261218T184701Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
-SUMMARY:NHRA: NHRA Gatornationals
+SUMMARY:NHRA: AMALIE Motor Oil NHRA Gatornationals
 LOCATION:Gainesville Raceway
 DESCRIPTION:
 URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
- s/nhra-gatornationals
+ s/amalie-motor-oil-nhra-gatornationals
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:NHRA: NHRA Gatornationals
+DESCRIPTION:NHRA: AMALIE Motor Oil NHRA Gatornationals
 TRIGGER:PT8H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:NHRA: NHRA Gatornationals
+DESCRIPTION:NHRA: AMALIE Motor Oil NHRA Gatornationals
 TRIGGER:PT9H
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-nhra-gatornationals-2027@rustlyr.github.io
+SEQUENCE:1
+DTSTAMP:20261218T184701Z
+LAST-MODIFIED:20261218T184701Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:NHRA: NHRA Gatornationals
+LOCATION:Gainesville Raceway
+DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
+ ไม่มีกำหนด
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/nhra-gatornationals
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nhra-nhra-4-wide-nationals-2027@rustlyr.github.io
