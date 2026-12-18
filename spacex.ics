@@ -554,9 +554,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-05ffd064-8ad7-417e-a36c-905f046c602f@rustlyr.github.io
-SEQUENCE:77
-DTSTAMP:20261218T224701Z
-LAST-MODIFIED:20261218T224701Z
+SEQUENCE:78
+DTSTAMP:20261218T230201Z
+LAST-MODIFIED:20261218T230201Z
 DTSTART;TZID=Asia/Bangkok:20261217T131916
 DTEND;TZID=Asia/Bangkok:20261217T141916
 SUMMARY:Falcon 9 · USSF-491
@@ -600,9 +600,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
  อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
- ล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttp
- s://www.youtube.com/watch?v=BGvEVoGb7Ck\nhttps://www.youtube.com/watch?v=a
- rdNhXWfoiM\nhttps://x.com/i/broadcasts/2lgXAnpmAebLqr
+ ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
+ ร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=B
+ GvEVoGb7Ck\nhttps://www.youtube.com/watch?v=ardNhXWfoiM\nhttps://x.com/i/b
+ roadcasts/2lgXAnpmAebLqr
 URL:https://www.youtube.com/watch?v=BGvEVoGb7Ck
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -653,15 +654,15 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261217T001701Z
-LAST-MODIFIED:20261217T001701Z
+SEQUENCE:3
+DTSTAMP:20261218T230201Z
+LAST-MODIFIED:20261218T230201Z
 DTSTART;TZID=Asia/Bangkok:20261219T155300
 DTEND;TZID=Asia/Bangkok:20261219T165300
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=X
- jiPXy16CPo\nhttps://www.youtube.com/watch?v=y1ltvm3biZM\nhttps://x.com/i/b
+ jiPXy16CPo\nhttps://www.youtube.com/watch?v=DS0Njsyy3ts\nhttps://x.com/i/b
  roadcasts/2LPQLRpKyvnjvj\nเริ่ม: ส. 19 ธ.ค. 15:53 น. (
  เวลาไทย)
 URL:https://www.youtube.com/watch?v=XjiPXy16CPo
