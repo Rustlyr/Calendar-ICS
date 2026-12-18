@@ -554,9 +554,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-05ffd064-8ad7-417e-a36c-905f046c602f@rustlyr.github.io
-SEQUENCE:42
-DTSTAMP:20261218T140201Z
-LAST-MODIFIED:20261218T140201Z
+SEQUENCE:43
+DTSTAMP:20261218T141701Z
+LAST-MODIFIED:20261218T141701Z
 DTSTART;TZID=Asia/Bangkok:20261217T131916
 DTEND;TZID=Asia/Bangkok:20261217T141916
 SUMMARY:Falcon 9 · USSF-491
@@ -579,10 +579,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
- อยสำเร็จ\nผล: ปล่อยสำเร็จ\nถ
- ่ายทอดสด:\nhttps://www.youtube.com/watch?v=BGvEVoGb7Ck\nht
- tps://www.youtube.com/watch?v=ardNhXWfoiM\nhttps://x.com/i/broadcasts/2lgX
- AnpmAebLqr
+ อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
+ ล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttp
+ s://www.youtube.com/watch?v=BGvEVoGb7Ck\nhttps://www.youtube.com/watch?v=a
+ rdNhXWfoiM\nhttps://x.com/i/broadcasts/2lgXAnpmAebLqr
 URL:https://www.youtube.com/watch?v=BGvEVoGb7Ck
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -733,6 +733,54 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · Starlink Group 15-19
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-0825dab9-0f0f-4855-818e-3e88038d5799@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261218T141701Z
+LAST-MODIFIED:20261218T141701Z
+DTSTART;TZID=Asia/Bangkok:20261228T084800
+DTEND;TZID=Asia/Bangkok:20261228T094800
+SUMMARY:Falcon 9 · USSF-xxx ("R-9")
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เริ่ม: จ. 28 ธ.ค. 08:48 น. (เวลาไ
+ ทย)
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · USSF-xxx ("R-9")
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · USSF-xxx ("R-9")
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261218T141701Z
+LAST-MODIFIED:20261218T141701Z
+DTSTART;TZID=Asia/Bangkok:20270103T155000
+DTEND;TZID=Asia/Bangkok:20270103T165000
+SUMMARY:Falcon 9 · NROL-195
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เริ่ม: อา. 3 ม.ค. 15:50 น. (เวลาไ
+ ทย)
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · NROL-195
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · NROL-195
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
