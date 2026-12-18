@@ -283,6 +283,32 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:boxcal-1000004790@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261218T184004Z
+LAST-MODIFIED:20261218T184004Z
+DTSTART;TZID=Asia/Bangkok:20261220T020000
+DTEND;TZID=Asia/Bangkok:20261220T060000
+SUMMARY:Anthony Cacace vs Nick Ball
+LOCATION:The O2 Belfast\, Belfast\, United Kingdom
+DESCRIPTION:LIVE : DAZN\n\n• Anthony Cacace Vs. Nick Ball\n• Lewis Croc
+ ker Vs. Owen Cooper\n• Adam Olaniyan Vs. Olexandr Streltsov\n• Henry T
+ urner Vs. Tyrone McKenna
+URL:https://www.boxingscene.com/events/anthony-cacace-vs-nick-ball
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthony Cacace vs Nick Ball
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthony Cacace vs Nick Ball
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:boxcal-1000000062@boxingscene.com
 SEQUENCE:1
 DTSTAMP:20261125T121707Z
