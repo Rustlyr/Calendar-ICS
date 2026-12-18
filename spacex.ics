@@ -554,9 +554,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-05ffd064-8ad7-417e-a36c-905f046c602f@rustlyr.github.io
-SEQUENCE:59
-DTSTAMP:20261218T181701Z
-LAST-MODIFIED:20261218T181701Z
+SEQUENCE:60
+DTSTAMP:20261218T183201Z
+LAST-MODIFIED:20261218T183201Z
 DTSTART;TZID=Asia/Bangkok:20261217T131916
 DTEND;TZID=Asia/Bangkok:20261217T141916
 SUMMARY:Falcon 9 · USSF-491
@@ -589,10 +589,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
- อยสำเร็จ\nผล: ปล่อยสำเร็จ\nถ
- ่ายทอดสด:\nhttps://www.youtube.com/watch?v=BGvEVoGb7Ck\nht
- tps://www.youtube.com/watch?v=ardNhXWfoiM\nhttps://x.com/i/broadcasts/2lgX
- AnpmAebLqr
+ อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
+ ล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttp
+ s://www.youtube.com/watch?v=BGvEVoGb7Ck\nhttps://www.youtube.com/watch?v=a
+ rdNhXWfoiM\nhttps://x.com/i/broadcasts/2lgXAnpmAebLqr
 URL:https://www.youtube.com/watch?v=BGvEVoGb7Ck
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -721,17 +721,34 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261213T223202Z
-LAST-MODIFIED:20261213T223202Z
+UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc-was-202612222016@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261218T183201Z
+LAST-MODIFIED:20261218T183201Z
 DTSTART;TZID=Asia/Bangkok:20261223T031600
 DTEND;TZID=Asia/Bangkok:20261223T041600
 SUMMARY:Falcon 9 · Starlink Group 15-19
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:เลื่อนไป พฤ. 24 ธ.ค. 03:02 น. (เว
+ ลาไทย)\nเริ่ม: พ. 23 ธ.ค. 03:16 น. (เวล
+ าไทย)
+URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
+SEQUENCE:4
+DTSTAMP:20261218T183201Z
+LAST-MODIFIED:20261218T183201Z
+DTSTART;TZID=Asia/Bangkok:20261224T030200
+DTEND;TZID=Asia/Bangkok:20261224T040200
+SUMMARY:Falcon 9 · Starlink Group 15-19
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=s
  S0NXLyR0k4\nhttps://x.com/i/broadcasts/2LPlgaVYRjNkQa\nเริ่ม: 
- พ. 23 ธ.ค. 03:16 น. (เวลาไทย)
+ พฤ. 24 ธ.ค. 03:02 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
