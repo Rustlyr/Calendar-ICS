@@ -18,21 +18,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-follow-raf-16@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261217T170201Z
-LAST-MODIFIED:20261217T170201Z
+SEQUENCE:4
+DTSTAMP:20261218T170201Z
+LAST-MODIFIED:20261218T170201Z
 DTSTART;TZID=Asia/Bangkok:20261220T080000
 DTEND;TZID=Asia/Bangkok:20261220T110000
 SUMMARY:Khamzat | RAF 16: Chimaev vs. Evans
 LOCATION:Nassau Coliseum\, Uniondale\, New York\, United States
-DESCRIPTION:ยืนยันจากข่าว 7 แหล่ง:\n•
-  MiddleEasy: Rashad Evans Plans Speed-Based Challenge To Khamzat Chimaev A
- t RAF 16\n• MMA Fighting: RAF 16 match card\, start time for Khamzat Chi
- maev vs. Rashad Evans\n• NewsBreak: Local News & Alerts: RAF 16 Card: Kh
- amzat Chimaev\, Sean O’Malley and more UFC fighters confirmed\n• Fight
- Book MMA: RAF 16: Khamzat Chimaev vs. Rashad Evans Set for December 19 Cro
- ssover Title Main Event\nเริ่ม: อา. 20 ธ.ค. 08:00 น. (
- เวลาไทย)
+DESCRIPTION:ยืนยันจากข่าว 8 แหล่ง:\n•
+  BJPenn.com: Khamzat Chimaev instills “no fear” in Rashad Evans\, exci
+ ted to test the intensity of RAF 16 title bout\n• MiddleEasy: Rashad Eva
+ ns Plans Speed-Based Challenge To Khamzat Chimaev At RAF 16\n• MMA Fight
+ ing: RAF 16 match card\, start time for Khamzat Chimaev vs. Rashad Evans\n
+ • NewsBreak: Local News & Alerts: RAF 16 Card: Khamzat Chimaev\, Sean O
+ ’Malley and more UFC fighters confirmed\nเริ่ม: อา. 20 ธ
+ .ค. 08:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_16
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -49,20 +49,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261217T170201Z
-LAST-MODIFIED:20261217T170201Z
+SEQUENCE:5
+DTSTAMP:20261218T170201Z
+LAST-MODIFIED:20261218T170201Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
 SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
 LOCATION:Bojangles Coliseum\, Charlotte\, North Carolina\, United States
 DESCRIPTION:ยืนยันจากข่าว 4 แหล่ง:\n•
-  mmasucka.com: Arman Tsarukyan vs. Henry Cejudo Officially Set for RAF 17 
- at 168-lb Catchweight\n• Operativ Məlumat Mərkəzi: Tsarukyan to face 
- Henry Cejudo at RAF 17\n• Yahoo Sports: Henry Cejudo vs. Arman Tsarukyan
-  Announced for RAF 17\n• MMA Fighting: Henry Cejudo vs. Arman Tsarukyan 
- headlines RAF 17\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เว
- ลาไทย)
+  Operativ Məlumat Mərkəzi: Tsarukyan to face Henry Cejudo at RAF 17\n
+ • Yahoo Sports: Henry Cejudo vs. Arman Tsarukyan Announced for RAF 17\n
+ • MMA Sucka: Henry Cejudo Vs. Arman Tsarukyan Set For RAF 17 In Charlott
+ e\n• MMA Fighting: Henry Cejudo vs. Arman Tsarukyan headlines RAF 17\n
+ เริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_17
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -79,20 +78,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261216T170201Z
-LAST-MODIFIED:20261216T170201Z
+SEQUENCE:4
+DTSTAMP:20261218T170201Z
+LAST-MODIFIED:20261218T170201Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 40 แหล่ง:\n
- • msn.com: Daytona winner Fernando Alonso reveals why he won’t be coac
- hing Max Verstappen for the 24 Hours of Daytona\n• The Palm Beach Post: 
- Daytona Rolex 24 tickets expand as Max Verstappen debut boosts sales\n• 
- Daytona Beach News-Journal: Rolex 24 at Daytona offers new ticket option a
- s Max Verstappen bump continues\n• RacingNews365: Max Verstappen handed 
- early 24 Hours of Daytona verdict as debut looms
+DESCRIPTION:ยืนยันจากข่าว 39 แหล่ง:\n
+ • RacingNews365: Max Verstappen set for ultimate Daytona 24 Hours debut 
+ honour\n• msn.com: Daytona winner Fernando Alonso reveals why he won’t
+  be coaching Max Verstappen for the 24 Hours of Daytona\n• The Palm Beac
+ h Post: Daytona Rolex 24 tickets expand as Max Verstappen debut boosts sal
+ es\n• Daytona Beach News-Journal: Rolex 24 at Daytona offers new ticket 
+ option as Max Verstappen bump continues
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
