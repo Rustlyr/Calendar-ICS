@@ -836,24 +836,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910176@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261219T050201Z
-LAST-MODIFIED:20261219T050201Z
+SEQUENCE:14
+DTSTAMP:20261219T211702Z
+LAST-MODIFIED:20261219T211702Z
 DTSTART;TZID=Asia/Bangkok:20261224T073000
 DTEND;TZID=Asia/Bangkok:20261224T100000
 SUMMARY:Brooklyn Nets - San Antonio Spurs
 LOCATION:Barclays Center\, Brooklyn\, NY
 DESCRIPTION:Brooklyn Nets\n- Tyler Bilodeau\n- Mikel Brown Jr.\n- Noah Clow
- ney\n- Egor Demin (Day-To-Day)\n- Keon Ellis\n- Joshua Jefferson\n- Chaney
-  Johnson\n- Josh Minott\n- Trey Murphy III\n- Grant Nelson\n- Jordan Poole
- \n- Drake Powell\n- Julius Randle\n- Ben Saraf\n- Day'Ron Sharpe\n- Nolan 
- Traore (Out)\n- Moritz Wagner\n- Danny Wolf\n\nSan Antonio Spurs\n- Harris
- on Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Cham
- pagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobia
- s Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- J
- ordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Va
- ssell\n- Victor Wembanyama\nเริ่ม: พฤ. 24 ธ.ค. 07:30 น
- . (เวลาไทย)
+ ney\n- Egor Demin\n- Keon Ellis\n- Joshua Jefferson\n- Chaney Johnson\n- J
+ osh Minott\n- Trey Murphy III\n- Grant Nelson\n- Jordan Poole\n- Drake Pow
+ ell\n- Julius Randle\n- Ben Saraf\n- Day'Ron Sharpe\n- Nolan Traore (Out)\
+ n- Moritz Wagner\n- Danny Wolf\n\nSan Antonio Spurs\n- Harrison Barnes\n- 
+ Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'
+ Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- K
+ eldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaugh
+ lin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Vict
+ or Wembanyama\nเริ่ม: พฤ. 24 ธ.ค. 07:30 น. (เวล
+ าไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910176/spurs-nets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
