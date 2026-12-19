@@ -111,21 +111,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261219T163501Z
-LAST-MODIFIED:20261219T163501Z
+SEQUENCE:9
+DTSTAMP:20261219T164701Z
+LAST-MODIFIED:20261219T164701Z
 DTSTART;TZID=Asia/Bangkok:20261219T230000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
 LOCATION:LDLC Arena\, Lyon\, France
 DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 R1 Submissi
  on\n\n• Parente VS Shehu\nSTATUS: W2 R2 KO/TKO\n\n• Hamou VS Bouazza\n
- \n• Clarke VS Shainidze\n\n• Brachet VS Meskini\n\n• Partida VS Pere
- ira\n\n• Garnett VS Meredith\n\n• Gassama VS Bradford\n\n• Adiguzel 
- VS Cartwright\n\nMain Card\n\n• Edwards VS Bouafia\n\n• Tandia VS Loho
- ré\n\n• Abdouraguimov VS Binder\n\n• Atangana VS Battle\n\n• Lapilu
- s VS McKee\nเริ่ม: ส. 19 ธ.ค. 23:00 น. (เวลาไ
- ทย)
+ STATUS: LIVE R1\n\n• Clarke VS Shainidze\n\n• Brachet VS Meskini\n\n
+ • Partida VS Pereira\n\n• Garnett VS Meredith\n\n• Gassama VS Bradfo
+ rd\n\n• Adiguzel VS Cartwright\n\nMain Card\n\n• Edwards VS Bouafia\n\
+ n• Tandia VS Lohoré\n\n• Abdouraguimov VS Binder\n\n• Atangana VS B
+ attle\n\n• Lapilus VS McKee\nเริ่ม: ส. 19 ธ.ค. 23:00 น
+ . (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
