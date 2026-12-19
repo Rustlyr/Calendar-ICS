@@ -670,16 +670,16 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261219T083201Z
-LAST-MODIFIED:20261219T083201Z
-DTSTART;TZID=Asia/Bangkok:20261219T161900
-DTEND;TZID=Asia/Bangkok:20261219T171900
+SEQUENCE:6
+DTSTAMP:20261219T084701Z
+LAST-MODIFIED:20261219T084701Z
+DTSTART;TZID=Asia/Bangkok:20261219T175200
+DTEND;TZID=Asia/Bangkok:20261219T185200
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=X
  jiPXy16CPo\nhttps://www.youtube.com/watch?v=DS0Njsyy3ts\nhttps://x.com/i/b
- roadcasts/2LPQLRpKyvnjvj\nเริ่ม: ส. 19 ธ.ค. 16:19 น. (
+ roadcasts/2LPQLRpKyvnjvj\nเริ่ม: ส. 19 ธ.ค. 17:52 น. (
  เวลาไทย)
 URL:https://www.youtube.com/watch?v=XjiPXy16CPo
 STATUS:CONFIRMED
@@ -694,6 +694,23 @@ ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · Amazon Leo (LF-04)
 TRIGGER:PT0S
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0-was-202612190919@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261219T084701Z
+LAST-MODIFIED:20261219T084701Z
+DTSTART;TZID=Asia/Bangkok:20261219T161900
+DTEND;TZID=Asia/Bangkok:20261219T171900
+SUMMARY:Falcon 9 · Amazon Leo (LF-04)
+LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
+DESCRIPTION:เลื่อนไป ส. 19 ธ.ค. 17:52 น. (เวล
+ าไทย)\nเริ่ม: ส. 19 ธ.ค. 16:19 น. (เวลา
+ ไทย)
+URL:https://www.youtube.com/watch?v=XjiPXy16CPo
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
