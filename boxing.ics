@@ -284,16 +284,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004790@boxingscene.com
-SEQUENCE:1
-DTSTAMP:20261219T221009Z
-LAST-MODIFIED:20261219T221009Z
+SEQUENCE:2
+DTSTAMP:20261219T233505Z
+LAST-MODIFIED:20261219T233505Z
 DTSTART;TZID=Asia/Bangkok:20261220T020000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:Anthony Cacace vs Nick Ball
 LOCATION:The O2 Belfast\, Belfast\, United Kingdom
-DESCRIPTION:LIVE : DAZN\n\n• Anthony Cacace Vs. Nick Ball\n• Lewis Croc
- ker Vs. Owen Cooper\nSTATUS: W1 TKO\n• Adam Olaniyan Vs. Olexandr Strelt
- sov\n• Henry Turner Vs. Tyrone McKenna
+DESCRIPTION:LIVE : DAZN\n\n• Anthony Cacace Vs. Nick Ball\nSTATUS: W1 Una
+ nimous Decision\n• Lewis Crocker Vs. Owen Cooper\nSTATUS: W1 TKO\n• Ad
+ am Olaniyan Vs. Olexandr Streltsov\n• Henry Turner Vs. Tyrone McKenna
 URL:https://www.boxingscene.com/events/anthony-cacace-vs-nick-ball
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
