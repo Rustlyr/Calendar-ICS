@@ -111,9 +111,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:28
-DTSTAMP:20261219T184702Z
-LAST-MODIFIED:20261219T184702Z
+SEQUENCE:29
+DTSTAMP:20261219T185501Z
+LAST-MODIFIED:20261219T185501Z
 DTSTART;TZID=Asia/Bangkok:20261219T230000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
@@ -123,10 +123,10 @@ DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 R1 Submissi
  STATUS: W1 R1 Submission\n\n• Clarke VS Shainidze\nSTATUS: W2 R3 KO/TKO\
  n\n• Brachet VS Meskini\nSTATUS: W1 R1 KO/TKO\n\n• Partida VS Pereira\
  nSTATUS: W1 R3 KO/TKO\n\n• Garnett VS Meredith\nSTATUS: W2 Unanimous Dec
- ision\n\n• Gassama VS Bradford\n\n• Adiguzel VS Cartwright\n\nMain Car
- d\n\n• Edwards VS Bouafia\n\n• Tandia VS Lohoré\n\n• Abdouraguimov 
- VS Binder\n\n• Atangana VS Battle\n\n• Lapilus VS McKee\nเริ่
- ม: ส. 19 ธ.ค. 23:00 น. (เวลาไทย)
+ ision\n\n• Gassama VS Bradford\nSTATUS: LIVE R0\n\n• Adiguzel VS Cartw
+ right\n\nMain Card\n\n• Edwards VS Bouafia\n\n• Tandia VS Lohoré\n\n
+ • Abdouraguimov VS Binder\n\n• Atangana VS Battle\n\n• Lapilus VS Mc
+ Kee\nเริ่ม: ส. 19 ธ.ค. 23:00 น. (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
