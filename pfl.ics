@@ -111,15 +111,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261219T162501Z
-LAST-MODIFIED:20261219T162501Z
+SEQUENCE:7
+DTSTAMP:20261219T163201Z
+LAST-MODIFIED:20261219T163201Z
 DTSTART;TZID=Asia/Bangkok:20261219T230000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
 LOCATION:LDLC Arena\, Lyon\, France
 DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 R1 Submissi
- on\n\n• Parente VS Shehu\nSTATUS: LIVE R1\n\n• Hamou VS Bouazza\n\n•
+ on\n\n• Parente VS Shehu\nSTATUS: LIVE R2\n\n• Hamou VS Bouazza\n\n•
   Clarke VS Shainidze\n\n• Brachet VS Meskini\n\n• Partida VS Pereira\n
  \n• Garnett VS Meredith\n\n• Gassama VS Bradford\n\n• Adiguzel VS Ca
  rtwright\n\nMain Card\n\n• Edwards VS Bouafia\n\n• Tandia VS Lohoré\n
