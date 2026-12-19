@@ -343,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873139@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261218T214701Z
-LAST-MODIFIED:20261218T214701Z
+SEQUENCE:13
+DTSTAMP:20261219T000201Z
+LAST-MODIFIED:20261219T000201Z
 DTSTART;TZID=Asia/Bangkok:20261222T081500
 DTEND;TZID=Asia/Bangkok:20261222T113000
 SUMMARY:Kansas City Chiefs - New England Patriots
@@ -354,42 +354,42 @@ DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
   Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeu
  du\n- Justin Fields\n- John FitzPatrick\n- Noah Gray\n- Creed Humphrey\n- 
  Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylo
- n Moore\n- Hunter Nourzad\n- Garrett Nussmeier\n- Jaydn Ott (Questionable)
- \n- Diego Pounds\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Ken
- neth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bassa 
- (Questionable)\n- Nick Bolton\n- Jadon Canady\n- Jack Cochrane\n- Chamarri
-  Conner\n- Mansoor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gil
- lotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n- Ge
- orge Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Questionable)\n- X
- avier Nwankpa\n- Chris Roland-Wallace\n- R Mason Thomas\n- Khyiris Tonga\n
- - Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Araiza\n- Harriso
- n Butker\n- Justin Tucker\n- James Winchester\n- Jeff Caldwell (Injured Re
- serve)\n- Ethan Downs (Injured Reserve)\n- John Michael Gyllenborg (Injure
- d Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen Royals (Injured Res
- erve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smith (Injured Reserve
- )\n- Melvin Smith Jr. (Injured Reserve)\n- L'Jarius Sneed (Injured Reserve
- )\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)
- \n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\n\nNe
- w England Patriots\n- Ben Brown\n- Marcus Bryant\n- Will Campbell (Questio
- nable)\n- Efton Chism III\n- Dametrious Crownover\n- Tommy DeVito (Questio
- nable)\n- Romeo Doubs\n- DeMario Douglas (Questionable)\n- Reggie Gilliam 
- (Questionable)\n- Hunter Henry\n- Mack Hollins\n- Corey Kiner\n- Lan Laris
- on\n- Cameron Latu\n- Caleb Lomu (Doubtful)\n- Drake Maye (Out)\n- Behren 
- Morton\n- Morgan Moses (Questionable)\n- Matt Pryor (Questionable)\n- Eli 
- Raridon\n- Walter Rouse\n- Andrew Rupcich\n- Rhamondre Stevenson (Question
- able)\n- Alijah Vera-Tucker\n- Kyle Williams\n- Jared Wilson\n- Mike Brown
- \n- Kevin Byard\n- Channing Canada\n- Carlton Davis III\n- Cory Durden\n- 
- Christian Elliss\n- Joshua Farmer\n- Christian Gonzalez\n- Eric Gregory\n-
-  Erick Hunter\n- Gabe Jacas\n- DaQuan Jones\n- Dre'Mont Jones\n- Marcus Jo
- nes\n- Darius Muasau (Questionable)\n- Namdi Obiazor\n- Elijah Ponder\n- K
- aron Prunty\n- Jaylen Reed\n- Brenden Schooler\n- Robert Spillane\n- Leona
- rd Taylor III\n- Benton Whitley\n- Milton Williams\n- Charles Woods\n- Cra
- ig Woodson\n- Julian Ashby\n- Andy Borregales\n- Mitch Wishnowsky\n- A.J. 
- Brown (Injured Reserve)\n- TreVeyon Henderson (Injured Reserve)\n- Julian 
- Hill (Injured Reserve)\n- Quintayvious Hutchins (Injured Reserve)\n- Khali
- l Jacobs (Injured Reserve)\n- Harold Landry III (Out)\n- Myles Montgomery 
- (Injured Reserve)\n- Mike Onwenu (Injured Reserve)\nเริ่ม: อ. 
- 22 ธ.ค. 08:15 น. (เวลาไทย)
+ n Moore (Questionable)\n- Hunter Nourzad\n- Garrett Nussmeier\n- Jaydn Ott
+  (Questionable)\n- Diego Pounds\n- Rashee Rice\n- Trey Smith\n- Kingsley S
+ uamataia\n- Kenneth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzomah\n-
+  Jeffrey Bassa (Questionable)\n- Nick Bolton\n- Jadon Canady\n- Jack Cochr
+ ane\n- Chamarri Conner\n- Mansoor Delane\n- Bryson Eason\n- Kristian Fulto
+ n\n- Ashton Gillotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Ch
+ ris Jones\n- George Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Que
+ stionable)\n- Xavier Nwankpa\n- Chris Roland-Wallace\n- R Mason Thomas\n- 
+ Khyiris Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Ar
+ aiza\n- Harrison Butker\n- Justin Tucker\n- James Winchester\n- Jeff Caldw
+ ell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John Michael Gyl
+ lenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen Roya
+ ls (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smith (
+ Injured Reserve)\n- Melvin Smith Jr. (Injured Reserve)\n- L'Jarius Sneed (
+ Injured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (I
+ njured Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured
+  Reserve)\n\nNew England Patriots\n- Ben Brown\n- Marcus Bryant\n- Will Ca
+ mpbell (Questionable)\n- Efton Chism III\n- Dametrious Crownover\n- Tommy 
+ DeVito (Questionable)\n- Romeo Doubs\n- DeMario Douglas (Questionable)\n- 
+ Reggie Gilliam (Questionable)\n- Hunter Henry\n- Mack Hollins\n- Corey Kin
+ er\n- Lan Larison\n- Cameron Latu\n- Caleb Lomu (Doubtful)\n- Drake Maye (
+ Out)\n- Behren Morton\n- Morgan Moses (Questionable)\n- Matt Pryor (Questi
+ onable)\n- Eli Raridon\n- Walter Rouse\n- Andrew Rupcich\n- Rhamondre Stev
+ enson (Questionable)\n- Alijah Vera-Tucker\n- Kyle Williams\n- Jared Wilso
+ n\n- Mike Brown\n- Kevin Byard\n- Channing Canada\n- Carlton Davis III\n- 
+ Cory Durden\n- Christian Elliss\n- Joshua Farmer\n- Christian Gonzalez\n- 
+ Eric Gregory\n- Erick Hunter\n- Gabe Jacas\n- DaQuan Jones\n- Dre'Mont Jon
+ es\n- Marcus Jones\n- Darius Muasau (Questionable)\n- Namdi Obiazor\n- Eli
+ jah Ponder\n- Karon Prunty\n- Jaylen Reed\n- Brenden Schooler\n- Robert Sp
+ illane\n- Leonard Taylor III\n- Benton Whitley\n- Milton Williams\n- Charl
+ es Woods\n- Craig Woodson\n- Julian Ashby\n- Andy Borregales\n- Mitch Wish
+ nowsky\n- A.J. Brown (Injured Reserve)\n- TreVeyon Henderson (Injured Rese
+ rve)\n- Julian Hill (Injured Reserve)\n- Quintayvious Hutchins (Injured Re
+ serve)\n- Khalil Jacobs (Injured Reserve)\n- Harold Landry III (Out)\n- My
+ les Montgomery (Injured Reserve)\n- Mike Onwenu (Injured Reserve)\nเร
+ ิ่ม: อ. 22 ธ.ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
