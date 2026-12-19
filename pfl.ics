@@ -111,9 +111,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:25
-DTSTAMP:20261219T183001Z
-LAST-MODIFIED:20261219T183001Z
+SEQUENCE:26
+DTSTAMP:20261219T183201Z
+LAST-MODIFIED:20261219T183201Z
 DTSTART;TZID=Asia/Bangkok:20261219T230000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
@@ -122,7 +122,7 @@ DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 R1 Submissi
  on\n\n• Parente VS Shehu\nSTATUS: W2 R2 KO/TKO\n\n• Hamou VS Bouazza\n
  STATUS: W1 R1 Submission\n\n• Clarke VS Shainidze\nSTATUS: W2 R3 KO/TKO\
  n\n• Brachet VS Meskini\nSTATUS: W1 R1 KO/TKO\n\n• Partida VS Pereira\
- nSTATUS: W1 R3 KO/TKO\n\n• Garnett VS Meredith\nSTATUS: LIVE R1\n\n• G
+ nSTATUS: W1 R3 KO/TKO\n\n• Garnett VS Meredith\nSTATUS: LIVE R2\n\n• G
  assama VS Bradford\n\n• Adiguzel VS Cartwright\n\nMain Card\n\n• Edwar
  ds VS Bouafia\n\n• Tandia VS Lohoré\n\n• Abdouraguimov VS Binder\n\n
  • Atangana VS Battle\n\n• Lapilus VS McKee\nเริ่ม: ส. 19 
