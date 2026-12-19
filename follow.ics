@@ -18,50 +18,36 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-follow-raf-16@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261218T170201Z
-LAST-MODIFIED:20261218T170201Z
+SEQUENCE:5
+DTSTAMP:20261219T170201Z
+LAST-MODIFIED:20261219T170201Z
 DTSTART;TZID=Asia/Bangkok:20261220T080000
 DTEND;TZID=Asia/Bangkok:20261220T110000
 SUMMARY:Khamzat | RAF 16: Chimaev vs. Evans
 LOCATION:Nassau Coliseum\, Uniondale\, New York\, United States
-DESCRIPTION:ยืนยันจากข่าว 8 แหล่ง:\n•
-  BJPenn.com: Khamzat Chimaev instills “no fear” in Rashad Evans\, exci
- ted to test the intensity of RAF 16 title bout\n• MiddleEasy: Rashad Eva
- ns Plans Speed-Based Challenge To Khamzat Chimaev At RAF 16\n• MMA Fight
- ing: RAF 16 match card\, start time for Khamzat Chimaev vs. Rashad Evans\n
- • NewsBreak: Local News & Alerts: RAF 16 Card: Khamzat Chimaev\, Sean O
- ’Malley and more UFC fighters confirmed\nเริ่ม: อา. 20 ธ
- .ค. 08:00 น. (เวลาไทย)
+DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
+ ไม่มีกำหนด\nเริ่ม: อา. 20 ธ.ค. 08:00
+  น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_16
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Khamzat | RAF 16: Chimaev vs. Evans
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Khamzat | RAF 16: Chimaev vs. Evans
-TRIGGER:PT0S
-END:VALARM
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261218T170201Z
-LAST-MODIFIED:20261218T170201Z
+SEQUENCE:6
+DTSTAMP:20261219T170201Z
+LAST-MODIFIED:20261219T170201Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
 SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
 LOCATION:Bojangles Coliseum\, Charlotte\, North Carolina\, United States
-DESCRIPTION:ยืนยันจากข่าว 4 แหล่ง:\n•
+DESCRIPTION:ยืนยันจากข่าว 5 แหล่ง:\n•
   Operativ Məlumat Mərkəzi: Tsarukyan to face Henry Cejudo at RAF 17\n
- • Yahoo Sports: Henry Cejudo vs. Arman Tsarukyan Announced for RAF 17\n
- • MMA Sucka: Henry Cejudo Vs. Arman Tsarukyan Set For RAF 17 In Charlott
- e\n• MMA Fighting: Henry Cejudo vs. Arman Tsarukyan headlines RAF 17\n
- เริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย)
+ • Yahoo Sports: Arman Tsarukyan vs. Henry Cejudo headlines RAF 17 in Cha
+ rlotte\n• MMA Sucka: Henry Cejudo Vs. Arman Tsarukyan Set For RAF 17 In 
+ Charlotte\n• Heavy.com: Henry Cejudo vs. Arman Tsarukyan Announced for R
+ AF 17\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไท
+ ย)
 URL:https://en.wikipedia.org/wiki/RAF_17
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -78,14 +64,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261218T170201Z
-LAST-MODIFIED:20261218T170201Z
+SEQUENCE:5
+DTSTAMP:20261219T170201Z
+LAST-MODIFIED:20261219T170201Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 39 แหล่ง:\n
+DESCRIPTION:ยืนยันจากข่าว 42 แหล่ง:\n
  • RacingNews365: Max Verstappen set for ultimate Daytona 24 Hours debut 
  honour\n• msn.com: Daytona winner Fernando Alonso reveals why he won’t
   be coaching Max Verstappen for the 24 Hours of Daytona\n• The Palm Beac
