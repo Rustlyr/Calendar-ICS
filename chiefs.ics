@@ -343,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873139@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261219T000201Z
-LAST-MODIFIED:20261219T000201Z
+SEQUENCE:14
+DTSTAMP:20261219T181701Z
+LAST-MODIFIED:20261219T181701Z
 DTSTART;TZID=Asia/Bangkok:20261222T081500
 DTEND;TZID=Asia/Bangkok:20261222T113000
 SUMMARY:Kansas City Chiefs - New England Patriots
@@ -374,22 +374,22 @@ DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
  mpbell (Questionable)\n- Efton Chism III\n- Dametrious Crownover\n- Tommy 
  DeVito (Questionable)\n- Romeo Doubs\n- DeMario Douglas (Questionable)\n- 
  Reggie Gilliam (Questionable)\n- Hunter Henry\n- Mack Hollins\n- Corey Kin
- er\n- Lan Larison\n- Cameron Latu\n- Caleb Lomu (Doubtful)\n- Drake Maye (
- Out)\n- Behren Morton\n- Morgan Moses (Questionable)\n- Matt Pryor (Questi
- onable)\n- Eli Raridon\n- Walter Rouse\n- Andrew Rupcich\n- Rhamondre Stev
- enson (Questionable)\n- Alijah Vera-Tucker\n- Kyle Williams\n- Jared Wilso
- n\n- Mike Brown\n- Kevin Byard\n- Channing Canada\n- Carlton Davis III\n- 
- Cory Durden\n- Christian Elliss\n- Joshua Farmer\n- Christian Gonzalez\n- 
- Eric Gregory\n- Erick Hunter\n- Gabe Jacas\n- DaQuan Jones\n- Dre'Mont Jon
- es\n- Marcus Jones\n- Darius Muasau (Questionable)\n- Namdi Obiazor\n- Eli
- jah Ponder\n- Karon Prunty\n- Jaylen Reed\n- Brenden Schooler\n- Robert Sp
- illane\n- Leonard Taylor III\n- Benton Whitley\n- Milton Williams\n- Charl
- es Woods\n- Craig Woodson\n- Julian Ashby\n- Andy Borregales\n- Mitch Wish
- nowsky\n- A.J. Brown (Injured Reserve)\n- TreVeyon Henderson (Injured Rese
- rve)\n- Julian Hill (Injured Reserve)\n- Quintayvious Hutchins (Injured Re
- serve)\n- Khalil Jacobs (Injured Reserve)\n- Harold Landry III (Out)\n- My
- les Montgomery (Injured Reserve)\n- Mike Onwenu (Injured Reserve)\nเร
- ิ่ม: อ. 22 ธ.ค. 08:15 น. (เวลาไทย)
+ er\n- Lan Larison\n- Cameron Latu\n- Caleb Lomu (Out)\n- Drake Maye (Out)\
+ n- Behren Morton\n- Morgan Moses (Questionable)\n- Matt Pryor (Questionabl
+ e)\n- Eli Raridon\n- Walter Rouse\n- Andrew Rupcich\n- Rhamondre Stevenson
+  (Questionable)\n- Alijah Vera-Tucker\n- Kyle Williams\n- Jared Wilson\n- 
+ Mike Brown\n- Kevin Byard\n- Channing Canada\n- Carlton Davis III\n- Cory 
+ Durden\n- Christian Elliss\n- Joshua Farmer\n- Christian Gonzalez\n- Eric 
+ Gregory\n- Erick Hunter\n- Gabe Jacas\n- DaQuan Jones\n- Dre'Mont Jones\n-
+  Marcus Jones\n- Darius Muasau (Questionable)\n- Namdi Obiazor\n- Elijah P
+ onder\n- Karon Prunty\n- Jaylen Reed\n- Brenden Schooler\n- Robert Spillan
+ e\n- Leonard Taylor III\n- Benton Whitley\n- Milton Williams\n- Charles Wo
+ ods\n- Craig Woodson\n- Julian Ashby\n- Andy Borregales\n- Mitch Wishnowsk
+ y\n- A.J. Brown (Injured Reserve)\n- TreVeyon Henderson (Injured Reserve)\
+ n- Julian Hill (Injured Reserve)\n- Quintayvious Hutchins (Injured Reserve
+ )\n- Khalil Jacobs (Injured Reserve)\n- Harold Landry III (Out)\n- Myles M
+ ontgomery (Injured Reserve)\n- Mike Onwenu (Injured Reserve)\nเริ่
+ ม: อ. 22 ธ.ค. 08:15 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
