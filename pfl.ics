@@ -111,9 +111,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:40
-DTSTAMP:20261219T200501Z
-LAST-MODIFIED:20261219T200501Z
+SEQUENCE:41
+DTSTAMP:20261219T201501Z
+LAST-MODIFIED:20261219T201501Z
 DTSTART;TZID=Asia/Bangkok:20261219T230000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
@@ -125,7 +125,7 @@ DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 R1 Submissi
  nSTATUS: W1 R3 KO/TKO\n\n• Garnett VS Meredith\nSTATUS: W2 Unanimous Dec
  ision\n\n• Gassama VS Bradford\nSTATUS: W1 R1 KO/TKO\n\n• Adiguzel VS 
  Cartwright\nSTATUS: W1 R2 TKO - Injury\n\nMain Card\n\n• Edwards VS Boua
- fia\nSTATUS: W1 R1 Submission\n\n• Tandia VS Lohoré\nSTATUS: LIVE R1\n\
+ fia\nSTATUS: W1 R1 Submission\n\n• Tandia VS Lohoré\nSTATUS: LIVE R2\n\
  n• Abdouraguimov VS Binder\n\n• Atangana VS Battle\n\n• Lapilus VS M
  cKee\nเริ่ม: ส. 19 ธ.ค. 23:00 น. (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl
