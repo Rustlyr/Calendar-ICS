@@ -111,9 +111,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-pfl-600061422@rustlyr.github.io
-SEQUENCE:32
-DTSTAMP:20261219T191510Z
-LAST-MODIFIED:20261219T191510Z
+SEQUENCE:33
+DTSTAMP:20261219T192010Z
+LAST-MODIFIED:20261219T192010Z
 DTSTART;TZID=Asia/Bangkok:20261219T230000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:PFL Lyon: Lapilus vs. McKee
@@ -124,7 +124,7 @@ DESCRIPTION:Prelims\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 R1 Submissi
  n\n• Brachet VS Meskini\nSTATUS: W1 R1 KO/TKO\n\n• Partida VS Pereira\
  nSTATUS: W1 R3 KO/TKO\n\n• Garnett VS Meredith\nSTATUS: W2 Unanimous Dec
  ision\n\n• Gassama VS Bradford\nSTATUS: W1 R1 KO/TKO\n\n• Adiguzel VS 
- Cartwright\nSTATUS: LIVE R1\n\nMain Card\n\n• Edwards VS Bouafia\n\n• 
+ Cartwright\nSTATUS: LIVE R2\n\nMain Card\n\n• Edwards VS Bouafia\n\n• 
  Tandia VS Lohoré\n\n• Abdouraguimov VS Binder\n\n• Atangana VS Battle
  \n\n• Lapilus VS McKee\nเริ่ม: ส. 19 ธ.ค. 23:00 น. (
  เวลาไทย)
