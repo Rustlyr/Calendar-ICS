@@ -653,9 +653,9 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261220T121701Z
-LAST-MODIFIED:20261220T121701Z
+SEQUENCE:14
+DTSTAMP:20261220T123201Z
+LAST-MODIFIED:20261220T123201Z
 DTSTART;TZID=Asia/Bangkok:20261219T181800
 DTEND;TZID=Asia/Bangkok:20261219T191800
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
@@ -663,9 +663,9 @@ LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
- จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=8aPGY74
- 1lMg\nhttps://www.youtube.com/watch?v=DS0Njsyy3ts\nhttps://x.com/i/broadca
- sts/2LPQLRpKyvnjvj
+ จ\nผล: ปล่อยสำเร็จ\nถ่ายทอดส
+ ด:\nhttps://www.youtube.com/watch?v=8aPGY741lMg\nhttps://www.youtube.com
+ /watch?v=DS0Njsyy3ts\nhttps://x.com/i/broadcasts/2LPQLRpKyvnjvj
 URL:https://www.youtube.com/watch?v=8aPGY741lMg
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
