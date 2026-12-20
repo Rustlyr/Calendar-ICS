@@ -635,27 +635,10 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7-was-202612191635@r
- ustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261218T011701Z
-LAST-MODIFIED:20261218T011701Z
-DTSTART;TZID=Asia/Bangkok:20261219T233500
-DTEND;TZID=Asia/Bangkok:20261220T003500
-SUMMARY:Falcon 9 · Starlink Group 15-21
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เลื่อนไป จ. 21 ธ.ค. 03:45 น. (เวล
- าไทย)\nเริ่ม: ส. 19 ธ.ค. 23:35 น. (เวลา
- ไทย)
-URL:https://www.youtube.com/watch?v=z9uME3O2xHk
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:31
-DTSTAMP:20261220T164702Z
-LAST-MODIFIED:20261220T164702Z
+SEQUENCE:32
+DTSTAMP:20261220T170201Z
+LAST-MODIFIED:20261220T170201Z
 DTSTART;TZID=Asia/Bangkok:20261219T181800
 DTEND;TZID=Asia/Bangkok:20261219T191800
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
@@ -673,9 +656,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
- จ\nผล: ปล่อยสำเร็จ\nถ่ายทอดส
- ด:\nhttps://www.youtube.com/watch?v=8aPGY741lMg\nhttps://www.youtube.com
- /watch?v=DS0Njsyy3ts\nhttps://x.com/i/broadcasts/2LPQLRpKyvnjvj
+ จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อยส
+ ำเร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/wat
+ ch?v=8aPGY741lMg\nhttps://www.youtube.com/watch?v=DS0Njsyy3ts\nhttps://x.c
+ om/i/broadcasts/2LPQLRpKyvnjvj
 URL:https://www.youtube.com/watch?v=8aPGY741lMg
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -691,30 +675,21 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261220T020201Z
-LAST-MODIFIED:20261220T020201Z
+UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7-was-202612202059@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261220T170201Z
+LAST-MODIFIED:20261220T170201Z
 DTSTART;TZID=Asia/Bangkok:20261221T035929
 DTEND;TZID=Asia/Bangkok:20261221T045929
 SUMMARY:Falcon 9 · Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=z
- 9uME3O2xHk\nhttps://x.com/i/broadcasts/2dKrPqEaKJeVlP\nเริ่ม: 
- จ. 21 ธ.ค. 03:59 น. (เวลาไทย)
+DESCRIPTION:เลื่อนไป พฤ. 24 ธ.ค. 03:02 น. (เว
+ ลาไทย)\nเริ่ม: จ. 21 ธ.ค. 03:59 น. (เวล
+ าไทย)
 URL:https://www.youtube.com/watch?v=z9uME3O2xHk
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · Starlink Group 15-21
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · Starlink Group 15-21
-TRIGGER:PT0S
-END:VALARM
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
@@ -762,28 +737,28 @@ STATUS:CANCELLED
 X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261218T183201Z
-LAST-MODIFIED:20261218T183201Z
+UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
+SEQUENCE:5
+DTSTAMP:20261220T170201Z
+LAST-MODIFIED:20261220T170201Z
 DTSTART;TZID=Asia/Bangkok:20261224T030200
 DTEND;TZID=Asia/Bangkok:20261224T040200
-SUMMARY:Falcon 9 · Starlink Group 15-19
+SUMMARY:Falcon 9 · Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=s
- S0NXLyR0k4\nhttps://x.com/i/broadcasts/2LPlgaVYRjNkQa\nเริ่ม: 
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=z
+ 9uME3O2xHk\nhttps://x.com/i/broadcasts/2dKrPqEaKJeVlP\nเริ่ม: 
  พฤ. 24 ธ.ค. 03:02 น. (เวลาไทย)
-URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
+URL:https://www.youtube.com/watch?v=z9uME3O2xHk
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · Starlink Group 15-19
+DESCRIPTION:Falcon 9 · Starlink Group 15-21
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · Starlink Group 15-19
+DESCRIPTION:Falcon 9 · Starlink Group 15-21
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -811,6 +786,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · USSF-494
 TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
+SEQUENCE:5
+DTSTAMP:20261220T170201Z
+LAST-MODIFIED:20261220T170201Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Falcon 9 · Starlink Group 15-19
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=s
+ S0NXLyR0k4\nhttps://x.com/i/broadcasts/2LPlgaVYRjNkQa
+URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Starlink Group 15-19
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Starlink Group 15-19
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
