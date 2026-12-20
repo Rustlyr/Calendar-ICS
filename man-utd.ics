@@ -787,17 +787,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879204@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261220T163201Z
+LAST-MODIFIED:20261220T163201Z
 DTSTART;TZID=Asia/Bangkok:20261220T233000
 DTEND;TZID=Asia/Bangkok:20261221T013000
 SUMMARY:Arsenal - Manchester United
 LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:English Premier League\nเริ่ม: อา. 20 ธ.ค. 23
- :30 น. (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-
- arsenal
+DESCRIPTION:LIVE : 5'\n0-0\n\n1st Half 0-0\nเริ่ม: อา. 20 ธ
+ .ค. 23:30 น. (เวลาไทย)
+URL:https://www.espn.com/soccer/match/_/gameId/401879204
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
