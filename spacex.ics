@@ -636,9 +636,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:47
-DTSTAMP:20261220T204701Z
-LAST-MODIFIED:20261220T204701Z
+SEQUENCE:48
+DTSTAMP:20261220T210201Z
+LAST-MODIFIED:20261220T210201Z
 DTSTART;TZID=Asia/Bangkok:20261219T181800
 DTEND;TZID=Asia/Bangkok:20261219T191800
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
@@ -666,9 +666,9 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
  ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
- จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=8aPGY74
- 1lMg\nhttps://www.youtube.com/watch?v=DS0Njsyy3ts\nhttps://x.com/i/broadca
- sts/2LPQLRpKyvnjvj
+ จ\nผล: ปล่อยสำเร็จ\nถ่ายทอดส
+ ด:\nhttps://www.youtube.com/watch?v=8aPGY741lMg\nhttps://www.youtube.com
+ /watch?v=DS0Njsyy3ts\nhttps://x.com/i/broadcasts/2LPQLRpKyvnjvj
 URL:https://www.youtube.com/watch?v=8aPGY741lMg
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -701,19 +701,36 @@ STATUS:CANCELLED
 X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261220T200201Z
-LAST-MODIFIED:20261220T200201Z
+UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27-was-202612202110@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261220T210201Z
+LAST-MODIFIED:20261220T210201Z
 DTSTART;TZID=Asia/Bangkok:20261221T041045
 DTEND;TZID=Asia/Bangkok:20261221T051045
+SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
+LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
+DESCRIPTION:เลื่อนไป อ. 22 ธ.ค. 04:00 น. (เวล
+ าไทย)\nเริ่ม: จ. 21 ธ.ค. 04:10 น. (เวลา
+ ไทย)
+URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
+SEQUENCE:6
+DTSTAMP:20261220T210201Z
+LAST-MODIFIED:20261220T210201Z
+DTSTART;TZID=Asia/Bangkok:20261222T040000
+DTEND;TZID=Asia/Bangkok:20261222T050000
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=x
  f5Wf5uXIdI\nhttps://x.com/i/broadcasts/2MELkbklKBlopK\nhttps://www.youtube
  .com/watch?v=kzja17_1Lmc\nhttps://www.youtube.com/watch?v=HP8cnsgYsn8\nhtt
- ps://www.youtube.com/watch?v=4JHyMzjx-o4\nเริ่ม: จ. 21 ธ.ค
- . 04:10 น. (เวลาไทย)
+ ps://www.youtube.com/watch?v=4JHyMzjx-o4\nเริ่ม: อ. 22 ธ.ค
+ . 04:00 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
