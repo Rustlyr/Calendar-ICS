@@ -787,14 +787,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879204@rustlyr.github.io
-SEQUENCE:15
-DTSTAMP:20261220T174702Z
-LAST-MODIFIED:20261220T174702Z
+SEQUENCE:16
+DTSTAMP:20261220T175519Z
+LAST-MODIFIED:20261220T175519Z
 DTSTART;TZID=Asia/Bangkok:20261220T233000
 DTEND;TZID=Asia/Bangkok:20261221T013000
 SUMMARY:Arsenal - Manchester United
 LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:LIVE : 61'\n3-2\n\n1st Half 2-1\n2nd Half 1-1\n\nGoals:\n7' Chr
+DESCRIPTION:LIVE : 66'\n3-2\n\n1st Half 2-1\n2nd Half 1-1\n\nGoals:\n7' Chr
  istos Tzolis · Arsenal\n32' Piero Hincapié · Arsenal\n45'+4' Bruno Fern
  andes · Manchester United\n49' Kai Havertz · Arsenal\n52' Bruno Fernande
  s · Manchester United\nเริ่ม: อา. 20 ธ.ค. 23:30 น. (
