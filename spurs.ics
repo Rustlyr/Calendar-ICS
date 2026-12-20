@@ -905,15 +905,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910202@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261220T170201Z
+LAST-MODIFIED:20261220T170201Z
 DTSTART;TZID=Asia/Bangkok:20261228T070000
 DTEND;TZID=Asia/Bangkok:20261228T093000
 SUMMARY:San Antonio Spurs - Atlanta Hawks
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:เริ่ม: จ. 28 ธ.ค. 07:00 น. (เวลาไ
- ทย)
+DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
+ ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'K
+ obi Gillespie\n- Dylan Harper\n- Tobias Harris (Out)\n- Keldon Johnson (Ou
+ t)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qua
+ intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\n
+ Atlanta Hawks\n- Nickeil Alexander-Walker\n- Rafael Castro\n- Dyson Daniel
+ s\n- RayJ Dennis\n- Luguentz Dort\n- Zuby Ejiofor\n- Dorian Finney-Smith\n
+ - Kingston Flemings\n- Mouhamed Gueye (Out)\n- Jalen Johnson (Out)\n- Core
+ y Kispert\n- Jock Landale\n- CJ McCollum (Out)\n- Asa Newell (Out)\n- Onye
+ ka Okongwu\n- Henri Veesaar (Out)\n- Aaron Wiggins (Out)\n- Jalen Wilson\n
+ เริ่ม: จ. 28 ธ.ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910202/hawks-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
