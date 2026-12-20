@@ -636,9 +636,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-9b9db235-8ffb-4569-b09b-0e852ad231a0@rustlyr.github.io
-SEQUENCE:57
-DTSTAMP:20261220T231702Z
-LAST-MODIFIED:20261220T231702Z
+SEQUENCE:58
+DTSTAMP:20261220T233201Z
+LAST-MODIFIED:20261220T233201Z
 DTSTART;TZID=Asia/Bangkok:20261219T181800
 DTEND;TZID=Asia/Bangkok:20261219T191800
 SUMMARY:Falcon 9 · Amazon Leo (LF-04)
@@ -671,10 +671,10 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
- อยสำเร็จ\nผล: ปล่อยสำเร็จ\nถ
- ่ายทอดสด:\nhttps://www.youtube.com/watch?v=8aPGY741lMg\nht
- tps://www.youtube.com/watch?v=DS0Njsyy3ts\nhttps://x.com/i/broadcasts/2LPQ
- LRpKyvnjvj
+ อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
+ ล: ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttp
+ s://www.youtube.com/watch?v=8aPGY741lMg\nhttps://www.youtube.com/watch?v=D
+ S0Njsyy3ts\nhttps://x.com/i/broadcasts/2LPQLRpKyvnjvj
 URL:https://www.youtube.com/watch?v=8aPGY741lMg
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
