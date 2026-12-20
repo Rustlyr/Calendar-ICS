@@ -807,14 +807,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882763@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261220T214019Z
-LAST-MODIFIED:20261220T214019Z
+SEQUENCE:23
+DTSTAMP:20261220T214508Z
+LAST-MODIFIED:20261220T214508Z
 DTSTART;TZID=Asia/Bangkok:20261221T030000
 DTEND;TZID=Asia/Bangkok:20261221T050000
 SUMMARY:Deportivo - Real Madrid
 LOCATION:Riazor\, La Coruña\, Spain
-DESCRIPTION:LIVE : 81'\n0-3\n\n1st Half 0-1\n2nd Half 0-2\n\nGoals:\n20' Ky
+DESCRIPTION:LIVE : 86'\n0-3\n\n1st Half 0-1\n2nd Half 0-2\n\nGoals:\n20' Ky
  lian Mbappé · Real Madrid\n65' Kylian Mbappé · Real Madrid\n78' Jude B
  ellingham · Real Madrid\nเริ่ม: จ. 21 ธ.ค. 03:00 น. (
  เวลาไทย)
