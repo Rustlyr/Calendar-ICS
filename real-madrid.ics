@@ -807,17 +807,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882763@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261130T114702Z
-LAST-MODIFIED:20261130T114702Z
+SEQUENCE:2
+DTSTAMP:20261220T200201Z
+LAST-MODIFIED:20261220T200201Z
 DTSTART;TZID=Asia/Bangkok:20261221T030000
 DTEND;TZID=Asia/Bangkok:20261221T050000
 SUMMARY:Deportivo - Real Madrid
 LOCATION:Riazor\, La Coruña\, Spain
-DESCRIPTION:Spanish LALIGA\nเริ่ม: จ. 21 ธ.ค. 03:00 น. (
- เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deport
- ivo
+DESCRIPTION:LIVE : 4'\n0-0\n\n1st Half 0-0\nเริ่ม: จ. 21 ธ.
+ ค. 03:00 น. (เวลาไทย)
+URL:https://www.espn.com/soccer/match/_/gameId/401882763
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
