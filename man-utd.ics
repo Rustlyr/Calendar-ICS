@@ -787,16 +787,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879204@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261220T170001Z
-LAST-MODIFIED:20261220T170001Z
+SEQUENCE:7
+DTSTAMP:20261220T170201Z
+LAST-MODIFIED:20261220T170201Z
 DTSTART;TZID=Asia/Bangkok:20261220T233000
 DTEND;TZID=Asia/Bangkok:20261221T013000
 SUMMARY:Arsenal - Manchester United
 LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:LIVE : 30'\n1-0\n\n1st Half 1-0\n\nGoals:\n7' Christos Tzolis 
- · Arsenal\nเริ่ม: อา. 20 ธ.ค. 23:30 น. (เวลา
- ไทย)
+DESCRIPTION:LIVE : 34'\n2-0\n\n1st Half 2-0\n\nGoals:\n7' Christos Tzolis 
+ · Arsenal\n32' Piero Hincapié · Arsenal\nเริ่ม: อา. 20 
+ ธ.ค. 23:30 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879204
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
