@@ -787,14 +787,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879204@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261220T182501Z
-LAST-MODIFIED:20261220T182501Z
+SEQUENCE:23
+DTSTAMP:20261220T183202Z
+LAST-MODIFIED:20261220T183202Z
 DTSTART;TZID=Asia/Bangkok:20261220T233000
-DTEND;TZID=Asia/Bangkok:20261221T011813
+DTEND;TZID=Asia/Bangkok:20261221T012418
 SUMMARY:Arsenal - Manchester United
 LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:FINAL : Manchester United DRAW\n3-2\n\n1st Half 2-1\n2nd Half 1
+DESCRIPTION:FINAL : Manchester United LOSE\n3-2\n\n1st Half 2-1\n2nd Half 1
  -1\n\nGoals:\n7' Christos Tzolis · Arsenal\n32' Piero Hincapié · Arsena
  l\n45'+4' Bruno Fernandes · Manchester United\n49' Kai Havertz · Arsenal
  \n52' Bruno Fernandes · Manchester United
