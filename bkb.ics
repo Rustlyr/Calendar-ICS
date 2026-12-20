@@ -48,32 +48,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-bkb-bkb-63-foxwoods@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261123T072730Z
-LAST-MODIFIED:20261123T072730Z
-DTSTART;TZID=Asia/Bangkok:20261220T060000
-DTEND;TZID=Asia/Bangkok:20261220T100000
-SUMMARY:BKB 63 Foxwoods: Nelson vs. Winiarski
-LOCATION:Foxwoods Resort Casino\, Mashantucket\, CT
-DESCRIPTION:Main Event: Nelson vs. Winiarski\nถ่ายทอดสด: 
- bkbbareknuckle.com/watch\nเริ่ม: อา. 20 ธ.ค. 06:00 น. 
- (เวลาไทย)
-URL:https://bkbbareknuckle.com/schedule/bkb-63-foxwoods/
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BKB 63 Foxwoods: Nelson vs. Winiarski
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BKB 63 Foxwoods: Nelson vs. Winiarski
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-bkb-bkb-64-tijuana@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261217T063202Z
