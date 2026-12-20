@@ -256,23 +256,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000044@boxingscene.com
-SEQUENCE:6
-DTSTAMP:20261220T115507Z
-LAST-MODIFIED:20261220T115507Z
+SEQUENCE:7
+DTSTAMP:20261220T125507Z
+LAST-MODIFIED:20261220T125507Z
 DTSTART;TZID=Asia/Bangkok:20261220T080000
 DTEND;TZID=Asia/Bangkok:20261220T120000
 SUMMARY:Devin Haney vs Liam Paro
 LOCATION:Chase Center\, San Francisco\, California
 DESCRIPTION:LIVE : DAZN\n\n• Devin Haney Vs. Liam Paro\nSTATUS: W1 Unanim
  ous Decision\n• Brian Norman Jr. Vs. Abel Ramos\nSTATUS: W1 Unanimous De
- cision\n• Jesus Ramos Vs. Francis Hogan\nSTATUS: W1 R12 TKO\n• Tiger J
- ohnson Vs. Julio Luna\nSTATUS: W1 R2 TKO\n• Paulo Aokuso Vs. Lawrence Ki
- ng\n• Benjamin Johnson Vs. Juan Aranda\n• Julius Ballo Vs. Luis Hernan
- dez\n• Jordan Roach Vs. Guillermo Gutierrez\nSTATUS: W1 Unanimous Decisi
- on
+ cision\n• Jesus Ramos Vs. Francis Hogan\nSTATUS: W1 R12 TKO\n• Delante
+  Johnson Vs. Julio Luna\nSTATUS: W1 R2 KO\n• Benjamin Johnson Vs. Juan A
+ randa\nSTATUS: W1 R4 KO\n• Julius Ballo Vs. Luis Hernandez\nSTATUS: W1 U
+ nanimous Decision\n• Jordan Roach Vs. Guillermo Gutierrez\nSTATUS: W1 Un
+ animous Decision
 URL:https://www.boxingscene.com/events/devin-haney-vs-liam-paro
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Devin Haney vs Liam Paro
@@ -286,17 +286,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004790@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261220T115507Z
-LAST-MODIFIED:20261220T115507Z
+SEQUENCE:4
+DTSTAMP:20261220T125507Z
+LAST-MODIFIED:20261220T125507Z
 DTSTART;TZID=Asia/Bangkok:20261220T020000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:Anthony Cacace vs Nick Ball
 LOCATION:The O2 Belfast\, Belfast\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Anthony Cacace Vs. Nick Ball\nSTATUS: W1 Una
  nimous Decision\n• Lewis Crocker Vs. Owen Cooper\nSTATUS: W1 TKO\n• Ad
- am Olaniyan Vs. Olexandr Streltsov\n• Henry Turner Vs. Tyrone McKenna\nS
- TATUS: W1 Unanimous Decision
+ am Olaniyan Vs. Olexandr Streltsov\nSTATUS: W1 R1 TKO\n• Henry Turner Vs
+ . Tyrone McKenna\nSTATUS: W1 Unanimous Decision\n• Steven Cairns Vs. Jos
+ h Blenkiron\nSTATUS: W1 Unanimous Decision\n• Reese Lynch Vs. Paddy Wals
+ h\nSTATUS: W1 KO\n• Eoghan Lavin Vs. Graham McCormack\n• Teo Alin Vs. 
+ Rashid Omar\nSTATUS: W2 R1 KO\n• Machlan Arthur Vs. Liam Macmillan\nSTAT
+ US: W1 R1 KO\n• Kyle Smith Vs. Connor Goulding
 URL:https://www.boxingscene.com/events/anthony-cacace-vs-nick-ball
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
