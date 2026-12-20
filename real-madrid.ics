@@ -807,16 +807,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-86-401882763@rustlyr.github.io
-SEQUENCE:21
-DTSTAMP:20261220T213201Z
-LAST-MODIFIED:20261220T213201Z
+SEQUENCE:22
+DTSTAMP:20261220T214019Z
+LAST-MODIFIED:20261220T214019Z
 DTSTART;TZID=Asia/Bangkok:20261221T030000
 DTEND;TZID=Asia/Bangkok:20261221T050000
 SUMMARY:Deportivo - Real Madrid
 LOCATION:Riazor\, La Coruña\, Spain
-DESCRIPTION:LIVE : 76'\n0-2\n\n1st Half 0-1\n2nd Half 0-1\n\nGoals:\n20' Ky
- lian Mbappé · Real Madrid\n65' Kylian Mbappé · Real Madrid\nเริ
- ่ม: จ. 21 ธ.ค. 03:00 น. (เวลาไทย)
+DESCRIPTION:LIVE : 81'\n0-3\n\n1st Half 0-1\n2nd Half 0-2\n\nGoals:\n20' Ky
+ lian Mbappé · Real Madrid\n65' Kylian Mbappé · Real Madrid\n78' Jude B
+ ellingham · Real Madrid\nเริ่ม: จ. 21 ธ.ค. 03:00 น. (
+ เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401882763
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
