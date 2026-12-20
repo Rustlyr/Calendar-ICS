@@ -870,9 +870,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401909097@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261220T224701Z
-LAST-MODIFIED:20261220T224701Z
+SEQUENCE:8
+DTSTAMP:20261220T230202Z
+LAST-MODIFIED:20261220T230202Z
 DTSTART;TZID=Asia/Bangkok:20261226T000000
 DTEND;TZID=Asia/Bangkok:20261226T023000
 SUMMARY:New York Knicks - San Antonio Spurs
@@ -881,13 +881,13 @@ DESCRIPTION:New York Knicks\n- Jaden Akins\n- Jose Alvarado\n- OG Anunoby\n
  - Mikal Bridges\n- Jalen Brunson (Out)\n- Jordan Clarkson (Out)\n- Pacome 
  Dadiet\n- Mohamed Diawara (Out)\n- Andre Drummond\n- Josh Hart\n- Dalton K
  necht\n- Tyler Kolek\n- Miles McBride (Out)\n- Tyler Nickel\n- Landry Sham
- et (Day-To-Day)\n- Karl-Anthony Towns\n- James Wiseman\n\nSan Antonio Spur
- s\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- 
- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harp
- er\n- Tobias Harris (Out)\n- Keldon Johnson (Out)\n- David Jones Garcia\n-
-  Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Ree
- d Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: ส. 26 ธ.
- ค. 00:00 น. (เวลาไทย)
+ et (Out)\n- Karl-Anthony Towns\n- James Wiseman\n\nSan Antonio Spurs\n- Ha
+ rrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian 
+ Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- T
+ obias Harris (Out)\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke K
+ ornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n
+ - Devin Vassell\n- Victor Wembanyama\nเริ่ม: ส. 26 ธ.ค. 00
+ :00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
