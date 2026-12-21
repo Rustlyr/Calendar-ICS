@@ -48,6 +48,37 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sportcal-bkb-bkb-63-foxwoods@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261221T084701Z
+LAST-MODIFIED:20261221T084701Z
+DTSTART;TZID=Asia/Bangkok:20261220T060000
+DTEND;TZID=Asia/Bangkok:20261220T100000
+SUMMARY:BKB 63 Foxwoods: Nelson vs. Winiarski
+LOCATION:Foxwoods Resort Casino\, Mashantucket\, CT
+DESCRIPTION:Fight Card\n\n• Gracias VS Pereira\nSTATUS: W1 Split Decision
+ \n\n• Venable VS Williams\nSTATUS: W1 Unanimous Decision\n\n• Zaibak V
+ S Harrison\nSTATUS: DS END OF RD 4\n\n• Weaver VS Freeman\nSTATUS: W2 Un
+ animous Decision\n\n• Aaron VS Conroy\nSTATUS: W2 R2 TKO\n\n• Sparks V
+ S Carmack\nSTATUS: W1 R1 KO [KOTN]\n\n• Adams VS Ursery\nSTATUS: W2 R3 T
+ KO\n\n• Ramirez VS Martinez\nSTATUS: W1 Unanimous Decision\n\n• Bono V
+ S Jenkins\nSTATUS: W1 R3 TKO\n\n• Nelson VS Montgomery\nSTATUS: W2 UD [F
+ OTN]
+URL:https://bkbbareknuckle.com/schedule/bkb-63-foxwoods/
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BKB 63 Foxwoods: Nelson vs. Winiarski
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BKB 63 Foxwoods: Nelson vs. Winiarski
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-bkb-bkb-64-tijuana@rustlyr.github.io
 SEQUENCE:0
 DTSTAMP:20261217T063202Z
