@@ -17,32 +17,6 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:boxcal-8092@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261121T055002Z
-LAST-MODIFIED:20261121T055002Z
-DTSTART;TZID=Asia/Bangkok:20261121T080000
-DTEND;TZID=Asia/Bangkok:20261121T120000
-SUMMARY:Gabriela Fundora vs Jasmina Zapotoczna
-LOCATION:Fantasy Springs Resort Casino\, Indio\, California
-DESCRIPTION:GOLDEN BOY\nLIVE : DAZN\n\n• Gabriela Fundora Vs. Jasmina Zap
- otoczna\nSTATUS: W1 Unanimous Decision\n• Amari Jones Vs. DeAundre Pettu
- s
-URL:https://www.boxingscene.com/events/gabriela-fundora-jasmina-zapotoczna
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gabriela Fundora vs Jasmina Zapotoczna
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gabriela Fundora vs Jasmina Zapotoczna
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:boxcal-7926@boxingscene.com
 SEQUENCE:6
 DTSTAMP:20261129T153002Z
