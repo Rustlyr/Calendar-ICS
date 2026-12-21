@@ -92,18 +92,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-bkfc-2027-bkfc-99-sheffield@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261221T013201Z
-LAST-MODIFIED:20261221T013201Z
-DTSTART;TZID=Asia/Bangkok:20270214T020000
-DTEND;TZID=Asia/Bangkok:20270214T060000
+SEQUENCE:4
+DTSTAMP:20261221T154702Z
+LAST-MODIFIED:20261221T154702Z
+DTSTART;TZID=Asia/Bangkok:20270214T030000
+DTEND;TZID=Asia/Bangkok:20270214T070000
 SUMMARY:BKFC 99 Sheffield: Bonner vs. Franco
 LOCATION:Utilita Arena Sheffield\, Sheffield\, England
 DESCRIPTION:Fight Card\n\n• Bonner VS Franco\n\n• Sweeney VS Lilley\n\n
  • Hodgson VS Cohoon\n\n• Hawthorn VS Morel\n\n• Martin VS Kennerdale
  \n\n• Lowe VS Bray\n\n• Bevan VS Blakesley\n\n• Nawaz VS Singh\n\n
  • McDonald VS Ashfield\n\n• Vaznys VS Fornalski\n\n• Lister VS Fail\
- n\n• Devenport VS Hardy\nเริ่ม: อา. 14 ก.พ. 02:00 น.
+ n\n• Devenport VS Hardy\nเริ่ม: อา. 14 ก.พ. 03:00 น.
   (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
  p
