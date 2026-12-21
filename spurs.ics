@@ -827,9 +827,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910176@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261221T184701Z
-LAST-MODIFIED:20261221T184701Z
+SEQUENCE:21
+DTSTAMP:20261221T214701Z
+LAST-MODIFIED:20261221T214701Z
 DTSTART;TZID=Asia/Bangkok:20261224T073000
 DTEND;TZID=Asia/Bangkok:20261224T100000
 SUMMARY:Brooklyn Nets - San Antonio Spurs
@@ -838,13 +838,13 @@ DESCRIPTION:Brooklyn Nets\n- Tyler Bilodeau\n- Mikel Brown Jr. (Out)\n- Noa
  h Clowney\n- Egor Demin (Day-To-Day)\n- Keon Ellis\n- Joshua Jefferson\n- 
  Chaney Johnson\n- Josh Minott\n- Trey Murphy III (Out)\n- Grant Nelson\n- 
  Jordan Poole\n- Drake Powell\n- Julius Randle\n- Ben Saraf\n- Day'Ron Shar
- pe (Day-To-Day)\n- Nolan Traore (Out)\n- Moritz Wagner\n- Danny Wolf\n\nSa
- n Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Step
- hon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie
- \n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones G
- arcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Ta
- rris Reed Jr.\n- Devin Vassell (Out)\n- Victor Wembanyama (Out)\nเริ
- ่ม: พฤ. 24 ธ.ค. 07:30 น. (เวลาไทย)
+ pe (Out)\n- Nolan Traore (Out)\n- Moritz Wagner\n- Danny Wolf\n\nSan Anton
+ io Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Cas
+ tle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dyl
+ an Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n
+ - Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Re
+ ed Jr.\n- Devin Vassell (Out)\n- Victor Wembanyama (Out)\nเริ่ม:
+  พฤ. 24 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910176/spurs-nets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
