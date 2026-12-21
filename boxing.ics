@@ -364,6 +364,32 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:boxcal-1000004798@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261221T205506Z
+LAST-MODIFIED:20261221T205506Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Molly McCann vs Chloe Watson
+LOCATION:M&S Bank Arena Liverpool\, Liverpool\, United Kingdom
+DESCRIPTION:LIVE : DAZN\n\n• Molly McCann Vs. Chloe Watson\n• Joe McGra
+ il Vs. Ionut Baluta\n• Ibraheem Sulaimaan Vs. Colm Murphy\n• Tom Raffe
+ rty Vs. Troy Coleman
+URL:https://www.boxingscene.com/events/molly-mccann-vs-chloe-watson
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Molly McCann vs Chloe Watson
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Molly McCann vs Chloe Watson
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:boxcal-1000004764@boxingscene.com
 SEQUENCE:0
 DTSTAMP:20261221T191009Z
