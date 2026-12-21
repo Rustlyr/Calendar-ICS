@@ -17,38 +17,55 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sportcal-bkfc-2027-bkfsea-bruise-cruise@rustlyr.github.io
+UID:sportcal-bkfc-2027-bkfc-98-at-sea@rustlyr.github.io
 SEQUENCE:0
-DTSTAMP:20261123T071857Z
-LAST-MODIFIED:20261123T071857Z
+DTSTAMP:20261221T013201Z
+LAST-MODIFIED:20261221T013201Z
 DTSTART;TZID=Asia/Bangkok:20270124T090000
 DTEND;TZID=Asia/Bangkok:20270124T130000
-SUMMARY:BKFSea Bruise Cruise: Stewart vs. Duran
+SUMMARY:BKFC 98 at Sea: Stewart vs. Duran
 LOCATION:Norwegian Jewel\, The Bahamas
 DESCRIPTION:Fight Card\n\n• Stewart VS Duran\n\n• Thorpe VS Kuhne\n\n
  • Rivera VS Meneses\n\n• Rodriguez VS Mota\n\n• Figueroa VS Whitehea
- d\n\n• Famez VS Marer\n\n• Gambino VS Denning\n\n• Ferrell VS Collin
- s\nเริ่ม: อา. 24 ม.ค. 09:00 น. (เวลาไทย)
+ d\n\n• Famez VS Marer\n\n• Gambino VS Denning\n\n• Ferrell VS Armas\
+ nเริ่ม: อา. 24 ม.ค. 09:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
  p
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BKFSea Bruise Cruise: Stewart vs. Duran
+DESCRIPTION:BKFC 98 at Sea: Stewart vs. Duran
 TRIGGER:-PT1H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BKFSea Bruise Cruise: Stewart vs. Duran
+DESCRIPTION:BKFC 98 at Sea: Stewart vs. Duran
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-bkfc-2027-bkfc-fight-night-palm-desert@rustlyr.github.io
+UID:sportcal-bkfc-2027-bkfsea-bruise-cruise@rustlyr.github.io
 SEQUENCE:1
-DTSTAMP:20261213T041701Z
-LAST-MODIFIED:20261213T041701Z
+DTSTAMP:20261221T013201Z
+LAST-MODIFIED:20261221T013201Z
+DTSTART;TZID=Asia/Bangkok:20270124T090000
+DTEND;TZID=Asia/Bangkok:20270124T130000
+SUMMARY:BKFSea Bruise Cruise: Stewart vs. Duran
+LOCATION:Norwegian Jewel\, The Bahamas
+DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
+ ไม่มีกำหนด\nเริ่ม: อา. 24 ม.ค. 09:00
+  น. (เวลาไทย)
+URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
+ p
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-bkfc-2027-bkfc-fight-night-palm-desert@rustlyr.github.io
+SEQUENCE:2
+DTSTAMP:20261221T013201Z
+LAST-MODIFIED:20261221T013201Z
 DTSTART;TZID=Asia/Bangkok:20270206T090000
 DTEND;TZID=Asia/Bangkok:20270206T130000
 SUMMARY:BKFC Fight Night Palm Desert: Kurdanov vs. Peralta
@@ -56,8 +73,8 @@ LOCATION:Acrisure Arena\, Palm Desert\, California
 DESCRIPTION:Fight Card\n\n• Kurdanov VS Peralta\n\n• Petersen VS Silva\
  n\n• Gonzalez VS Russ\n\n• Williams VS Schultz\n\n• Soto VS Figuerva
  \n\n• Hansen VS Lennon\n\n• Bradley VS Thomas\n\n• Gormley VS Rumsey
- \n\n• Avila VS Delsid\nเริ่ม: ส. 6 ก.พ. 09:00 น. (เ
- วลาไทย)
+ \n\n• Avila VS Delsid\n\n• Williams VS Rivera\nเริ่ม: ส. 6
+  ก.พ. 09:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
  p
 STATUS:CONFIRMED
@@ -75,17 +92,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-bkfc-2027-bkfc-99-sheffield@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261213T041701Z
-LAST-MODIFIED:20261213T041701Z
+SEQUENCE:3
+DTSTAMP:20261221T013201Z
+LAST-MODIFIED:20261221T013201Z
 DTSTART;TZID=Asia/Bangkok:20270214T020000
 DTEND;TZID=Asia/Bangkok:20270214T060000
 SUMMARY:BKFC 99 Sheffield: Bonner vs. Franco
 LOCATION:Utilita Arena Sheffield\, Sheffield\, England
 DESCRIPTION:Fight Card\n\n• Bonner VS Franco\n\n• Sweeney VS Lilley\n\n
  • Hodgson VS Cohoon\n\n• Hawthorn VS Morel\n\n• Martin VS Kennerdale
- \n\n• Lowe VS Bray\nเริ่ม: อา. 14 ก.พ. 02:00 น. (เ
- วลาไทย)
+ \n\n• Lowe VS Bray\n\n• Bevan VS Blakesley\n\n• Nawaz VS Singh\n\n
+ • McDonald VS Ashfield\n\n• Vaznys VS Fornalski\n\n• Lister VS Fail\
+ n\n• Devenport VS Hardy\nเริ่ม: อา. 14 ก.พ. 02:00 น.
+  (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championshi
  p
 STATUS:CONFIRMED
