@@ -718,18 +718,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:10
-DTSTAMP:20261221T181702Z
-LAST-MODIFIED:20261221T181702Z
-DTSTART;TZID=Asia/Bangkok:20261222T041035
-DTEND;TZID=Asia/Bangkok:20261222T051035
+SEQUENCE:11
+DTSTAMP:20261221T211700Z
+LAST-MODIFIED:20261221T211700Z
+DTSTART;TZID=Asia/Bangkok:20261222T041356
+DTEND;TZID=Asia/Bangkok:20261222T051356
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=s
  Z1Q-9AcoAs\nhttps://x.com/i/broadcasts/2YRrVkRznZoApm\nhttps://www.youtube
  .com/watch?v=7A95TdC6PCg\nhttps://www.youtube.com/watch?v=Mx-Z-yyhORk\nhtt
  ps://www.youtube.com/watch?v=fMIxeBzASrA\nเริ่ม: อ. 22 ธ.ค
- . 04:10 น. (เวลาไทย)
+ . 04:13 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=sZ1Q-9AcoAs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
