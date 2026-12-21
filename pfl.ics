@@ -143,4 +143,36 @@ DESCRIPTION:PFL Lyon: Lapilus vs. McKee
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-pfl-web-pfl-lyon-2026@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261221T170200Z
+LAST-MODIFIED:20261221T170200Z
+DTSTART;TZID=Asia/Bangkok:20261219T230000
+DTEND;TZID=Asia/Bangkok:20261220T040000
+SUMMARY:PFL Lyon: Lapilus vs. McKee
+LOCATION:LDLC Arena\, Lyon\, France
+DESCRIPTION:Fight Card\n\n• Aschenbrenner VS Chipito\nSTATUS: W1 Submissi
+ on\n\n• Parente VS Shehu\nSTATUS: W2 TKO\n\n• Hamou VS Bouazza\nSTATUS
+ : W1 Submission\n\n• Clarke VS Shainidze\nSTATUS: W2 Submission\n\n• B
+ rachet VS Meskini\nSTATUS: W1 TKO\n\n• Partida VS Pereira\nSTATUS: W1 TK
+ O\n\n• Garnett VS Meredith\nSTATUS: W2 Decision\n\n• Gassama VS Bradfo
+ rd\nSTATUS: W1 KO\n\n• Adiguzel VS Cartwright\nSTATUS: W1 TKO\n\n• Edw
+ ards VS Bouafia\nSTATUS: W1 Submission\n\n• Tandia VS Lohoré\nSTATUS: W
+ 2 Decision\n\n• Abdouraguimov VS Binder\nSTATUS: W1 TKO\n\n• Atangana 
+ VS Battle\nSTATUS: W2 Submission\n\n• Lapilus VS McKee\nSTATUS: W1 KO
+URL:https://pflmma.com/event/pfl-lyon-2026
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PFL Lyon: Lapilus vs. McKee
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PFL Lyon: Lapilus vs. McKee
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
 END:VCALENDAR
