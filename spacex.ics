@@ -717,40 +717,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7-was-202612202059@r
- ustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261220T170201Z
-LAST-MODIFIED:20261220T170201Z
-DTSTART;TZID=Asia/Bangkok:20261221T035929
-DTEND;TZID=Asia/Bangkok:20261221T045929
-SUMMARY:Falcon 9 · Starlink Group 15-21
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เลื่อนไป พฤ. 24 ธ.ค. 03:02 น. (เว
- ลาไทย)\nเริ่ม: จ. 21 ธ.ค. 03:59 น. (เวล
- าไทย)
-URL:https://www.youtube.com/watch?v=z9uME3O2xHk
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
-UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27-was-202612202110@r
- ustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261220T210201Z
-LAST-MODIFIED:20261220T210201Z
-DTSTART;TZID=Asia/Bangkok:20261221T041045
-DTEND;TZID=Asia/Bangkok:20261221T051045
-SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
-LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:เลื่อนไป อ. 22 ธ.ค. 04:00 น. (เวล
- าไทย)\nเริ่ม: จ. 21 ธ.ค. 04:10 น. (เวลา
- ไทย)
-URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
 SEQUENCE:9
 DTSTAMP:20261221T150201Z
