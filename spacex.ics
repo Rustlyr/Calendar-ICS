@@ -752,18 +752,18 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261220T210201Z
-LAST-MODIFIED:20261220T210201Z
-DTSTART;TZID=Asia/Bangkok:20261222T040000
-DTEND;TZID=Asia/Bangkok:20261222T050000
+SEQUENCE:7
+DTSTAMP:20261221T134702Z
+LAST-MODIFIED:20261221T134702Z
+DTSTART;TZID=Asia/Bangkok:20261222T040135
+DTEND;TZID=Asia/Bangkok:20261222T050135
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=x
  f5Wf5uXIdI\nhttps://x.com/i/broadcasts/2MELkbklKBlopK\nhttps://www.youtube
  .com/watch?v=kzja17_1Lmc\nhttps://www.youtube.com/watch?v=HP8cnsgYsn8\nhtt
  ps://www.youtube.com/watch?v=4JHyMzjx-o4\nเริ่ม: อ. 22 ธ.ค
- . 04:00 น. (เวลาไทย)
+ . 04:01 น. (เวลาไทย)
 URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
