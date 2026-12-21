@@ -802,9 +802,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910166@rustlyr.github.io
-SEQUENCE:37
-DTSTAMP:20261220T233201Z
-LAST-MODIFIED:20261220T233201Z
+SEQUENCE:38
+DTSTAMP:20261221T001009Z
+LAST-MODIFIED:20261221T001009Z
 DTSTART;TZID=Asia/Bangkok:20261222T080000
 DTEND;TZID=Asia/Bangkok:20261222T103000
 SUMMARY:San Antonio Spurs - Milwaukee Bucks
@@ -815,11 +815,11 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter B
  t)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qua
  intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\n\n
  Milwaukee Bucks\n- Nate Ament (Out)\n- Brayden Burries\n- Ousmane Dieng\n-
-  AJ Green\n- Tyler Herro (Day-To-Day)\n- Kasparas Jakucionis\n- Jaime Jaqu
- ez Jr. (Out)\n- Kam Jones\n- Kyle Kuzma\n- Caris LeVert (Out)\n- Bogoljub 
- Markovic\n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sims\n- G
- ary Trent Jr.\n- Myles Turner (Out)\n- Kel'el Ware\nเริ่ม: อ. 
- 22 ธ.ค. 08:00 น. (เวลาไทย)
+  AJ Green\n- Tyler Herro (Out)\n- Kasparas Jakucionis\n- Jaime Jaquez Jr. 
+ (Out)\n- Kam Jones\n- Kyle Kuzma\n- Caris LeVert (Out)\n- Bogoljub Markovi
+ c\n- Pete Nance\n- Ryan Rollins\n- Cormac Ryan\n- Jericho Sims\n- Gary Tre
+ nt Jr.\n- Myles Turner (Out)\n- Kel'el Ware\nเริ่ม: อ. 22 ธ.
+ ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910166/bucks-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
