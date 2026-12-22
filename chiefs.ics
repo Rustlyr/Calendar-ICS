@@ -343,53 +343,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873139@rustlyr.github.io
-SEQUENCE:23
-DTSTAMP:20261222T000201Z
-LAST-MODIFIED:20261222T000201Z
+SEQUENCE:24
+DTSTAMP:20261222T011701Z
+LAST-MODIFIED:20261222T011701Z
 DTSTART;TZID=Asia/Bangkok:20261222T081500
 DTEND;TZID=Asia/Bangkok:20261222T113000
 SUMMARY:Kansas City Chiefs - New England Patriots
 LOCATION:Arrowhead Stadium\, Kansas City\, MO
-DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
-  Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeu
- du\n- Justin Fields\n- Noah Gray\n- Creed Humphrey\n- Emmett Johnson\n- Fr
- ed Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore (Out)\n- Hun
- ter Nourzad\n- Garrett Nussmeier (Out)\n- Jaydn Ott\n- Diego Pounds (Out)\
- n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker III\n
- - Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bassa\n- Nick Bolton\n-
-  Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Mansoor Delane\n- Bry
- son Eason (Out)\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- M
- arcus Harris\n- Jaden Hicks\n- Chris Jones\n- George Karlaftis\n- Cooper M
- cDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- D'Arco Perkins-McA
- llister\n- Chris Roland-Wallace\n- L'Jarius Sneed\n- R Mason Thomas\n- Khy
- iris Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Araiz
- a\n- Harrison Butker (Out)\n- Justin Tucker\n- James Winchester\n- Jeff Ca
- ldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John Michael 
- Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen R
- oyals (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smit
- h (Injured Reserve)\n- Melvin Smith Jr. (Injured Reserve)\n- Tyquan Thornt
- on (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko 
- (Injured Reserve)\n- Jared Wiley (Injured Reserve)\n\nNew England Patriots
- \n- Ben Brown\n- Marcus Bryant\n- Will Campbell\n- Efton Chism III\n- Dame
- trious Crownover (Out)\n- Tommy DeVito\n- Romeo Doubs\n- DeMario Douglas\n
- - Reggie Gilliam\n- Hunter Henry\n- Mack Hollins\n- Corey Kiner\n- Lan Lar
- ison\n- Cameron Latu\n- Drake Maye (Out)\n- Behren Morton\n- Morgan Moses\
- n- Matt Pryor\n- Eli Raridon\n- Walter Rouse\n- Andrew Rupcich\n- Rhamondr
- e Stevenson\n- Alijah Vera-Tucker\n- Kyle Williams\n- Jared Wilson\n- Mike
-  Brown\n- Kevin Byard\n- Channing Canada (Out)\n- Carlton Davis III\n- Cor
- y Durden\n- Christian Elliss\n- Joshua Farmer\n- Christian Gonzalez\n- Eri
- c Gregory\n- Erick Hunter\n- Gabe Jacas\n- DaQuan Jones\n- Dre'Mont Jones\
- n- Marcus Jones\n- Darius Muasau\n- Namdi Obiazor\n- Elijah Ponder\n- Karo
- n Prunty (Out)\n- Jaylen Reed\n- Brenden Schooler\n- Robert Spillane\n- Le
- onard Taylor III\n- Benton Whitley\n- Milton Williams\n- Charles Woods\n- 
- Craig Woodson\n- Julian Ashby\n- Andy Borregales\n- Mitch Wishnowsky\n- A.
- J. Brown (Injured Reserve)\n- TreVeyon Henderson (Injured Reserve)\n- Juli
- an Hill (Injured Reserve)\n- Quintayvious Hutchins (Injured Reserve)\n- Kh
- alil Jacobs (Injured Reserve)\n- Harold Landry III (Out)\n- Caleb Lomu (In
- jured Reserve)\n- Myles Montgomery (Injured Reserve)\n- Mike Onwenu (Injur
- ed Reserve)\nเริ่ม: อ. 22 ธ.ค. 08:15 น. (เวลาไ
- ทย)
-URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
+DESCRIPTION:LIVE : 13:38 - 1st\n0-0\n\nQ1 0-0\nเริ่ม: อ. 22 ธ
+ .ค. 08:15 น. (เวลาไทย)
+URL:https://www.espn.com/nfl/game?gameId=401873139
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
