@@ -923,15 +923,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910215@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261222T170201Z
+LAST-MODIFIED:20261222T170201Z
 DTSTART;TZID=Asia/Bangkok:20261230T080000
 DTEND;TZID=Asia/Bangkok:20261230T103000
 SUMMARY:Memphis Grizzlies - San Antonio Spurs
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:เริ่ม: พ. 30 ธ.ค. 08:00 น. (เวลาไ
- ทย)
+DESCRIPTION:Memphis Grizzlies\n- Cameron Boozer\n- Cedric Coward\n- Zach Ed
+ ey\n- Jerami Grant\n- Taylor Hendricks\n- GG Jackson (Out)\n- Ty Jerome (O
+ ut)\n- Karim Lopez (Out)\n- Lawson Lovering (Day-To-Day)\n- Jahmai Mashack
+ \n- Kris Murray\n- Scotty Pippen Jr.\n- Quinten Post (Out)\n- Olivier-Maxe
+ nce Prosper\n- Richie Saunders (Out)\n- Javon Small\n- Cam Spencer\n- Isai
+ ah Stewart\n- Jaylen Wells (Day-To-Day)\n\nSan Antonio Spurs\n- Harrison B
+ arnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Stephon Castle\n- Ju
+ lian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper
+ \n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Ko
+ rnet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n-
+  Devin Vassell (Day-To-Day)\n- Victor Wembanyama (Day-To-Day)\nเริ
+ ่ม: พ. 30 ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910215/spurs-grizzlies
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
