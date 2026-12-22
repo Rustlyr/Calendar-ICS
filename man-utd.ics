@@ -1075,15 +1075,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879148@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
-DTSTART;TZID=Asia/Bangkok:20270206T220000
-DTEND;TZID=Asia/Bangkok:20270207T000000
+SEQUENCE:1
+DTSTAMP:20261222T163202Z
+LAST-MODIFIED:20261222T163202Z
+DTSTART;TZID=Asia/Bangkok:20270207T003000
+DTEND;TZID=Asia/Bangkok:20270207T023000
 SUMMARY:Manchester United - Chelsea
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:English Premier League\nเริ่ม: ส. 6 ก.พ. 22:00 
- น. (เวลาไทย)
+DESCRIPTION:English Premier League\nเริ่ม: อา. 7 ก.พ. 00:
+ 30 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879148/chelsea-manchester
  -united
 STATUS:CONFIRMED
@@ -1101,15 +1101,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879142@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
-DTSTART;TZID=Asia/Bangkok:20270211T030000
-DTEND;TZID=Asia/Bangkok:20270211T050000
+SEQUENCE:1
+DTSTAMP:20261222T163202Z
+LAST-MODIFIED:20261222T163202Z
+DTSTART;TZID=Asia/Bangkok:20270210T031500
+DTEND;TZID=Asia/Bangkok:20270210T051500
 SUMMARY:Manchester United - Brighton & Hove Albion
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:English Premier League\nเริ่ม: พฤ. 11 ก.พ. 03
- :00 น. (เวลาไทย)
+DESCRIPTION:English Premier League\nเริ่ม: พ. 10 ก.พ. 03:15
+  น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879142/brighton-hove-albi
  on-manchester-united
 STATUS:CONFIRMED
@@ -1127,15 +1127,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879134@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
-DTSTART;TZID=Asia/Bangkok:20270220T220000
-DTEND;TZID=Asia/Bangkok:20270221T000000
+SEQUENCE:1
+DTSTAMP:20261222T163202Z
+LAST-MODIFIED:20261222T163202Z
+DTSTART;TZID=Asia/Bangkok:20270221T233000
+DTEND;TZID=Asia/Bangkok:20270222T013000
 SUMMARY:Nottingham Forest - Manchester United
 LOCATION:The City Ground\, Nottingham\, England
-DESCRIPTION:English Premier League\nเริ่ม: ส. 20 ก.พ. 22:00
-  น. (เวลาไทย)
+DESCRIPTION:English Premier League\nเริ่ม: อา. 21 ก.พ. 23
+ :30 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879134/manchester-united-
  nottingham-forest
 STATUS:CONFIRMED
@@ -1153,15 +1153,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401878697@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
-DTSTART;TZID=Asia/Bangkok:20270227T220000
-DTEND;TZID=Asia/Bangkok:20270228T000000
+SEQUENCE:1
+DTSTAMP:20261222T163202Z
+LAST-MODIFIED:20261222T163202Z
+DTSTART;TZID=Asia/Bangkok:20270228T233000
+DTEND;TZID=Asia/Bangkok:20270301T013000
 SUMMARY:Manchester United - Arsenal
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:English Premier League\nเริ่ม: ส. 27 ก.พ. 22:00
-  น. (เวลาไทย)
+DESCRIPTION:English Premier League\nเริ่ม: อา. 28 ก.พ. 23
+ :30 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401878697/arsenal-manchester
  -united
 STATUS:CONFIRMED
