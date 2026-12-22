@@ -368,9 +368,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873153@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261222T000201Z
-LAST-MODIFIED:20261222T000201Z
+SEQUENCE:8
+DTSTAMP:20261222T041701Z
+LAST-MODIFIED:20261222T041701Z
 DTSTART;TZID=Asia/Bangkok:20261228T042500
 DTEND;TZID=Asia/Bangkok:20261228T074000
 SUMMARY:Kansas City Chiefs - San Francisco 49ers
@@ -381,43 +381,43 @@ DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
  ed Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore (Out)\n- Hun
  ter Nourzad\n- Garrett Nussmeier (Out)\n- Jaydn Ott\n- Diego Pounds (Out)\
  n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker III\n
- - Xavier Worthy\n- Felix Anudike-Uzomah\n- Jeffrey Bassa\n- Nick Bolton\n-
-  Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Mansoor Delane\n- Bry
- son Eason (Out)\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- M
- arcus Harris\n- Jaden Hicks\n- Chris Jones\n- George Karlaftis\n- Cooper M
- cDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- D'Arco Perkins-McA
- llister\n- Chris Roland-Wallace\n- L'Jarius Sneed\n- R Mason Thomas\n- Khy
- iris Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Araiz
- a\n- Harrison Butker (Out)\n- Justin Tucker\n- James Winchester\n- Jeff Ca
- ldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John Michael 
- Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen R
- oyals (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smit
- h (Injured Reserve)\n- Melvin Smith Jr. (Injured Reserve)\n- Tyquan Thornt
- on (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko 
- (Injured Reserve)\n- Jared Wiley (Injured Reserve)\n\nSan Francisco 49ers\
- n- Keenan Allen\n- Kaelon Black\n- Jake Brendel\n- Connor Colby\n- Brandin
-  Cooks\n- Jacob Cowing\n- Enrique Cruz Jr.\n- Mike Evans (Questionable)\n-
-  Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jones\n- Kyle Juszc
- zyk\n- George Kittle\n- Vederian Lowe\n- Christian McCaffrey\n- Jarrett Pa
- tterson\n- Austen Pleasants\n- Dominick Puni\n- Brock Purdy\n- Demarcus Ro
- binson\n- Kurtis Rourke\n- Deebo Samuel Sr. (Questionable)\n- Jordan Watki
- ns\n- Trent Williams\n- Brayden Willis\n- Carver Willis\n- Nick Bosa\n- Ji
- 'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gi
- fford\n- Jalen Graham\n- Renardo Green\n- Dre Greenlaw\n- Romello Height\n
- - Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem\n- Deommodore Lenoir (O
- ut)\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Ephesians Prysock
- \n- Marques Sigle\n- Upton Stout\n- Jalen Stroman\n- James Thompson Jr.\n-
-  Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- Keion White\n- Mykel 
- Williams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon Weeks\n- Alfred Collins
-  (Injured Reserve)\n- Andrew Farmer II (Injured Reserve)\n- Darrick Forres
- t (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gracen Halton (Injured Rese
- rve)\n- Mikail Kamara (Injured Reserve)\n- Christian Kirk (Injured Reserve
- )\n- Nick Martin (Injured Reserve)\n- Colton McKivitz (Injured Reserve)\n-
-  Malik Mustapha (Injured Reserve)\n- Sam Okuayinonu (Injured Reserve)\n- R
- icky Pearsall (Injured Reserve)\n- De'Zhaun Stribling (Injured Reserve)\n-
-  Jake Tonges (Injured Reserve)\n- Brett Toth (Questionable)\n- C.J. West (
- Injured Reserve)\n- Nick Zakelj (Injured Reserve)\nเริ่ม: จ. 2
- 8 ธ.ค. 04:25 น. (เวลาไทย)
+ - Xavier Worthy\n- Felix Anudike-Uzomah (Questionable)\n- Jeffrey Bassa\n-
+  Nick Bolton\n- Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Mansoo
+ r Delane\n- Bryson Eason (Out)\n- Kristian Fulton\n- Ashton Gillotte\n- Al
+ ohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n- George Karlaf
+ tis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- D'A
+ rco Perkins-McAllister\n- Chris Roland-Wallace\n- L'Jarius Sneed\n- R Maso
+ n Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Wood
+ s\n- Matt Araiza\n- Harrison Butker (Out)\n- Justin Tucker\n- James Winche
+ ster\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n
+ - John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Rese
+ rve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n
+ - Brashard Smith (Injured Reserve)\n- Melvin Smith Jr. (Injured Reserve)\n
+ - Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n-
+  Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\n\nSan F
+ rancisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Brendel\n- Connor C
+ olby\n- Brandin Cooks\n- Jacob Cowing\n- Enrique Cruz Jr.\n- Mike Evans (Q
+ uestionable)\n- Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jone
+ s\n- Kyle Juszczyk\n- George Kittle\n- Vederian Lowe\n- Christian McCaffre
+ y\n- Jarrett Patterson\n- Austen Pleasants\n- Dominick Puni\n- Brock Purdy
+ \n- Demarcus Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr. (Questionable)\
+ n- Jordan Watkins\n- Trent Williams\n- Brayden Willis\n- Carver Willis\n- 
+ Nick Bosa\n- Ji'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Du
+ gger\n- Luke Gifford\n- Jalen Graham\n- Renardo Green\n- Dre Greenlaw\n- R
+ omello Height\n- Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem\n- Deomm
+ odore Lenoir (Out)\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Ep
+ hesians Prysock\n- Marques Sigle\n- Upton Stout\n- Jalen Stroman\n- James 
+ Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\n- Keion 
+ White\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon Weeks\n-
+  Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injured Reserve)\n-
+  Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gracen Halto
+ n (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Christian Kirk (
+ Injured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton McKivitz (Inju
+ red Reserve)\n- Malik Mustapha (Injured Reserve)\n- Sam Okuayinonu (Injure
+ d Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribling (Inju
+ red Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Questionable)
+ \n- C.J. West (Injured Reserve)\n- Nick Zakelj (Injured Reserve)\nเร
+ ิ่ม: จ. 28 ธ.ค. 04:25 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
