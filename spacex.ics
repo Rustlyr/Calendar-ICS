@@ -717,34 +717,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261222T004701Z
-LAST-MODIFIED:20261222T004701Z
-DTSTART;TZID=Asia/Bangkok:20261222T041357
-DTEND;TZID=Asia/Bangkok:20261222T051357
-SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
-LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:ผล: ปล่อยสำเร็จ\nถ่ายทอ
- ดสด:\nhttps://www.youtube.com/watch?v=sZ1Q-9AcoAs\nhttps://x.com/i/b
- roadcasts/2YRrVkRznZoApm\nhttps://www.youtube.com/watch?v=7A95TdC6PCg\nhtt
- ps://www.youtube.com/watch?v=Mx-Z-yyhORk\nhttps://www.youtube.com/watch?v=
- fMIxeBzASrA
-URL:https://www.youtube.com/watch?v=sZ1Q-9AcoAs
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:final
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starship · Starlink Group 31-3 (Starship Flight 16)
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starship · Starlink Group 31-3 (Starship Flight 16)
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc-was-202612222016@r
  ustlyr.github.io
 SEQUENCE:0
