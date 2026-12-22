@@ -291,15 +291,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000047@boxingscene.com
-SEQUENCE:0
-DTSTAMP:20261221T191009Z
-LAST-MODIFIED:20261221T191009Z
+SEQUENCE:1
+DTSTAMP:20261222T181004Z
+LAST-MODIFIED:20261222T181004Z
 DTSTART;TZID=Asia/Bangkok:20261225T020000
 DTEND;TZID=Asia/Bangkok:20261225T060000
 SUMMARY:Jake Paul vs Cédric Doumbé
 LOCATION:Coca-Cola Arena\, Dubai\, United Arab Emirates
-DESCRIPTION:THE RING\nLIVE : DAZN & Prime Video\n\n• Jake Paul Vs. Cédri
- c Doumbé\n• Chantelle Cameron Vs. Mikaela Mayer
+DESCRIPTION:THE RING\nLIVE : Amazon Prime\, DAZN\n\n• Jake Paul Vs. Cédr
+ ic Doumbé\n• Chantelle Cameron Vs. Mikaela Mayer\n• Alistair Overeem 
+ Vs. Errol Zimmerman\n• Tamm Thibeault Vs. Melinda Watpool\n• Jahmal Ha
+ rvey Vs. Craig Morgan\n• Skye Nicolson Vs. Narymane Benloucif Berche\n
+ • Mizuki Hiruta Vs. Stephanie Silva\n• Avious Griffin Vs. Jhan Carlos 
+ Ubarnes\n• Yokasta Valle Vs. Brook Sibrian\n• Luan Medeiros Vs. Keshan
+  Jacoby Koaly\n• Albina Moldazhanova Vs. Helene Connart\n• Pedro Conce
+ ição Vs. Noah Villaverde\n• Anahit Aroyan Vs. Sharadene Fortuin
 URL:https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
