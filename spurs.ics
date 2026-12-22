@@ -818,24 +818,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910176@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261222T001701Z
-LAST-MODIFIED:20261222T001701Z
+SEQUENCE:23
+DTSTAMP:20261222T154700Z
+LAST-MODIFIED:20261222T154700Z
 DTSTART;TZID=Asia/Bangkok:20261224T073000
 DTEND;TZID=Asia/Bangkok:20261224T100000
 SUMMARY:Brooklyn Nets - San Antonio Spurs
 LOCATION:Barclays Center\, Brooklyn\, NY
-DESCRIPTION:Brooklyn Nets\n- Tyler Bilodeau\n- Mikel Brown Jr. (Out)\n- Noa
- h Clowney\n- Egor Demin\n- Keon Ellis\n- Joshua Jefferson\n- Chaney Johnso
- n\n- Josh Minott\n- Trey Murphy III (Out)\n- Grant Nelson\n- Jordan Poole\
- n- Drake Powell\n- Julius Randle\n- Ben Saraf\n- Day'Ron Sharpe (Out)\n- N
- olan Traore (Out)\n- Moritz Wagner\n- Danny Wolf\n\nSan Antonio Spurs\n- H
- arrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian
-  Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- 
- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet
- \n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Dev
- in Vassell (Out)\n- Victor Wembanyama (Out)\nเริ่ม: พฤ. 24 
- ธ.ค. 07:30 น. (เวลาไทย)
+DESCRIPTION:Brooklyn Nets\n- Tyler Bilodeau\n- Mikel Brown Jr. (Day-To-Day)
+ \n- Noah Clowney\n- Egor Demin\n- Keon Ellis\n- Joshua Jefferson\n- Chaney
+  Johnson\n- Josh Minott\n- Trey Murphy III (Day-To-Day)\n- Grant Nelson\n-
+  Jordan Poole\n- Drake Powell\n- Julius Randle\n- Ben Saraf\n- Day'Ron Sha
+ rpe (Day-To-Day)\n- Nolan Traore (Out)\n- Moritz Wagner\n- Danny Wolf\n\nS
+ an Antonio Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Ste
+ phon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespi
+ e\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones 
+ Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- T
+ arris Reed Jr.\n- Devin Vassell (Out)\n- Victor Wembanyama (Out)\nเร
+ ิ่ม: พฤ. 24 ธ.ค. 07:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910176/spurs-nets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -852,24 +852,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401909097@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261221T181702Z
-LAST-MODIFIED:20261221T181702Z
+SEQUENCE:12
+DTSTAMP:20261222T154700Z
+LAST-MODIFIED:20261222T154700Z
 DTSTART;TZID=Asia/Bangkok:20261226T000000
 DTEND;TZID=Asia/Bangkok:20261226T023000
 SUMMARY:New York Knicks - San Antonio Spurs
 LOCATION:Madison Square Garden\, New York\, NY
 DESCRIPTION:New York Knicks\n- Jaden Akins\n- Jose Alvarado\n- OG Anunoby\n
- - Mikal Bridges\n- Jalen Brunson (Out)\n- Jordan Clarkson (Out)\n- Pacome 
- Dadiet\n- Mohamed Diawara (Out)\n- Andre Drummond\n- Josh Hart\n- Dalton K
- necht\n- Tyler Kolek\n- Miles McBride (Out)\n- Tyler Nickel\n- Landry Sham
- et (Out)\n- Karl-Anthony Towns\n- James Wiseman\n\nSan Antonio Spurs\n- Ha
- rrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Castle\n- Julian 
- Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- T
- obias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\
- n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devi
- n Vassell (Out)\n- Victor Wembanyama (Out)\nเริ่ม: ส. 26 ธ.
- ค. 00:00 น. (เวลาไทย)
+ - Mikal Bridges\n- Jalen Brunson (Day-To-Day)\n- Jordan Clarkson (Out)\n- 
+ Pacome Dadiet\n- Mohamed Diawara (Out)\n- Andre Drummond\n- Josh Hart\n- D
+ alton Knecht\n- Tyler Kolek\n- Miles McBride (Out)\n- Tyler Nickel\n- Land
+ ry Shamet (Day-To-Day)\n- Karl-Anthony Towns\n- James Wiseman\n\nSan Anton
+ io Spurs\n- Harrison Barnes\n- Maliq Brown\n- Carter Bryant\n- Stephon Cas
+ tle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dyl
+ an Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n
+ - Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Re
+ ed Jr.\n- Devin Vassell (Out)\n- Victor Wembanyama (Out)\nเริ่ม:
+  ส. 26 ธ.ค. 00:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
