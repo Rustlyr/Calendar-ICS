@@ -718,19 +718,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20261222T214701Z
-LAST-MODIFIED:20261222T214701Z
+SEQUENCE:4
+DTSTAMP:20261222T220201Z
+LAST-MODIFIED:20261222T220201Z
 DTSTART;TZID=Asia/Bangkok:20261222T041357
 DTEND;TZID=Asia/Bangkok:20261222T051357
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ยสำเร็จ\nผล: ปล่อยสำเร็จ\nผล: 
- ปล่อยสำเร็จ\nถ่ายทอดสด:\nhttps://w
- ww.youtube.com/watch?v=sZ1Q-9AcoAs\nhttps://x.com/i/broadcasts/2YRrVkRznZo
- Apm\nhttps://www.youtube.com/watch?v=7A95TdC6PCg\nhttps://www.youtube.com/
- watch?v=Mx-Z-yyhORk\nhttps://www.youtube.com/watch?v=fMIxeBzASrA
+ ปล่อยสำเร็จ\nผล: ปล่อยสำเร็
+ จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=sZ1Q-9A
+ coAs\nhttps://x.com/i/broadcasts/2YRrVkRznZoApm\nhttps://www.youtube.com/w
+ atch?v=7A95TdC6PCg\nhttps://www.youtube.com/watch?v=Mx-Z-yyhORk\nhttps://w
+ ww.youtube.com/watch?v=fMIxeBzASrA
 URL:https://www.youtube.com/watch?v=sZ1Q-9AcoAs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
