@@ -718,9 +718,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-82873f6f-dc68-46bd-a3cb-456a3871ed27@rustlyr.github.io
-SEQUENCE:62
-DTSTAMP:20261223T130202Z
-LAST-MODIFIED:20261223T130202Z
+SEQUENCE:63
+DTSTAMP:20261223T131701Z
+LAST-MODIFIED:20261223T131701Z
 DTSTART;TZID=Asia/Bangkok:20261222T041357
 DTEND;TZID=Asia/Bangkok:20261222T051357
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
@@ -762,10 +762,11 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  ำเร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล
  ่อยสำเร็จ\nผล: ปล่อยสำเร็จ\n
  ผล: ปล่อยสำเร็จ\nผล: ปล่อยสำ
- เร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?
- v=sZ1Q-9AcoAs\nhttps://x.com/i/broadcasts/2YRrVkRznZoApm\nhttps://www.yout
- ube.com/watch?v=7A95TdC6PCg\nhttps://www.youtube.com/watch?v=Mx-Z-yyhORk\n
- https://www.youtube.com/watch?v=fMIxeBzASrA
+ เร็จ\nผล: ปล่อยสำเร็จ\nถ่ายท
+ อดสด:\nhttps://www.youtube.com/watch?v=sZ1Q-9AcoAs\nhttps://x.com/
+ i/broadcasts/2YRrVkRznZoApm\nhttps://www.youtube.com/watch?v=7A95TdC6PCg\n
+ https://www.youtube.com/watch?v=Mx-Z-yyhORk\nhttps://www.youtube.com/watch
+ ?v=fMIxeBzASrA
 URL:https://www.youtube.com/watch?v=sZ1Q-9AcoAs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
