@@ -291,30 +291,46 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-nhra-fvp-nhra-brainerd-nationals-presented-fmp-2027@rustlyr.gi
- thub.io
+UID:sportcal-nhra-brainerd-nationals-2027@rustlyr.github.io
 SEQUENCE:0
-DTSTAMP:20261210T174527Z
-LAST-MODIFIED:20261210T174527Z
+DTSTAMP:20261223T214702Z
+LAST-MODIFIED:20261223T214702Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270823
-SUMMARY:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+SUMMARY:NHRA: Brainerd Nationals
 LOCATION:Brainerd International Raceway
 DESCRIPTION:
 URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
- s/fvp-nhra-brainerd-nationals-presented-fmp
+ s/brainerd-nationals
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+DESCRIPTION:NHRA: Brainerd Nationals
 TRIGGER:PT8H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+DESCRIPTION:NHRA: Brainerd Nationals
 TRIGGER:PT9H
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-nhra-fvp-nhra-brainerd-nationals-presented-fmp-2027@rustlyr.gi
+ thub.io
+SEQUENCE:1
+DTSTAMP:20261223T214702Z
+LAST-MODIFIED:20261223T214702Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270823
+SUMMARY:NHRA: FVP NHRA Brainerd Nationals presented by FMP
+LOCATION:Brainerd International Raceway
+DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
+ ไม่มีกำหนด
+URL:https://www.nhra.com/schedule/2027/nhra-mission-foods-drag-racing-serie
+ s/fvp-nhra-brainerd-nationals-presented-fmp
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nhra-cornwell-quality-tools-nhra-us-nationals-2027@rustlyr.git
