@@ -801,18 +801,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261223T220201Z
-LAST-MODIFIED:20261223T220201Z
+SEQUENCE:9
+DTSTAMP:20261223T224701Z
+LAST-MODIFIED:20261223T224701Z
 DTSTART;TZID=Asia/Bangkok:20261224T060847
 DTEND;TZID=Asia/Bangkok:20261224T070847
 SUMMARY:Falcon 9 · Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=z
- 9uME3O2xHk\nhttps://www.youtube.com/watch?v=tPTZZkW_K4Y\nhttps://x.com/i/b
- roadcasts/2dKrPqEaKJeVlP\nhttps://www.youtube.com/watch?v=Rz3I3dsrDwM\nเ
- ริ่ม: พฤ. 24 ธ.ค. 06:08 น. (เวลาไทย)
-URL:https://www.youtube.com/watch?v=z9uME3O2xHk
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=R
+ z3I3dsrDwM\nhttps://www.youtube.com/watch?v=tPTZZkW_K4Y\nhttps://x.com/i/b
+ roadcasts/2dKrPqEaKJeVlP\nเริ่ม: พฤ. 24 ธ.ค. 06:08 น. 
+ (เวลาไทย)
+URL:https://www.youtube.com/watch?v=Rz3I3dsrDwM
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
