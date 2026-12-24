@@ -18,9 +18,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261220T170201Z
-LAST-MODIFIED:20261220T170201Z
+SEQUENCE:8
+DTSTAMP:20261224T170201Z
+LAST-MODIFIED:20261224T170201Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
 SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
@@ -29,9 +29,8 @@ DESCRIPTION:ยืนยันจากข่าว 5 แหล่ง:\n•
   Operativ Məlumat Mərkəzi: Tsarukyan to face Henry Cejudo at RAF 17\n
  • MMA Sucka: Tsarukyan and Cejudo Agree on 168 Pounds for RAF 17 Clash\n
  • Yahoo Sports: Arman Tsarukyan vs. Henry Cejudo headlines RAF 17 in Cha
- rlotte\n• Heavy.com: Henry Cejudo vs. Arman Tsarukyan Announced for RAF 
- 17\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย
- )
+ rlotte\n• MMA Fighting: Henry Cejudo vs. Arman Tsarukyan headlines RAF 1
+ 7\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_17
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -48,20 +47,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261223T170201Z
-LAST-MODIFIED:20261223T170201Z
+SEQUENCE:10
+DTSTAMP:20261224T170201Z
+LAST-MODIFIED:20261224T170201Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 40 แหล่ง:\n
- • F1i.com: Verstappen gets the ultimate gift for his Daytona 24 debut\n
- • Motorsport Week: Max Verstappen set to receive special honour during m
- aiden Daytona 24 bow\n• RacingNews365: Max Verstappen plan revealed for 
- ultimate Daytona 24 Hours debut honour\n• Yahoo Sports: Daytona Winner F
- ernando Alonso Reveals Why He Won't Be Coaching Max Verstappen for the 24 
- Hours of Daytona
+DESCRIPTION:ยืนยันจากข่าว 41 แหล่ง:\n
+ • RacingNews365: Max Verstappen handed Daytona 24 Hours compliment: 'It'
+ s big words'\n• F1i.com: Verstappen gets the ultimate gift for his Dayto
+ na 24 debut\n• Motorsport Week: Max Verstappen set to receive special ho
+ nour during maiden Daytona 24 bow\n• Yahoo Sports: Daytona Winner Fernan
+ do Alonso Reveals Why He Won't Be Coaching Max Verstappen for the 24 Hours
+  of Daytona
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
