@@ -884,31 +884,21 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261224T164701Z
-LAST-MODIFIED:20261224T164701Z
+UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc-was-202612301821@r
+ ustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261224T180200Z
+LAST-MODIFIED:20261224T180200Z
 DTSTART;TZID=Asia/Bangkok:20261231T012100
 DTEND;TZID=Asia/Bangkok:20261231T022100
 SUMMARY:Falcon 9 · Starlink Group 15-19
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=M
- ZD8P9Wz-BY\nhttps://www.youtube.com/watch?v=sS0NXLyR0k4\nhttps://x.com/i/b
- roadcasts/2LPlgaVYRjNkQa\nเริ่ม: พฤ. 31 ธ.ค. 01:21 น. 
- (เวลาไทย)
+DESCRIPTION:เลื่อนไป อา. 3 ม.ค. 00:38 น. (เว
+ ลาไทย)\nเริ่ม: พฤ. 31 ธ.ค. 01:21 น. (เว
+ ลาไทย)
 URL:https://www.youtube.com/watch?v=MZD8P9Wz-BY
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · Starlink Group 15-19
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Falcon 9 · Starlink Group 15-19
-TRIGGER:PT0S
-END:VALARM
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rustlyr.github.io
@@ -931,6 +921,33 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Falcon 9 · NROL-195
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-spacex-935c53f8-218c-425f-9644-6d083e9aa2fc@rustlyr.github.io
+SEQUENCE:8
+DTSTAMP:20261224T180200Z
+LAST-MODIFIED:20261224T180200Z
+DTSTART;TZID=Asia/Bangkok:20270103T003800
+DTEND;TZID=Asia/Bangkok:20270103T013800
+SUMMARY:Falcon 9 · Starlink Group 15-19
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=M
+ ZD8P9Wz-BY\nhttps://www.youtube.com/watch?v=sS0NXLyR0k4\nhttps://x.com/i/b
+ roadcasts/2LPlgaVYRjNkQa\nเริ่ม: อา. 3 ม.ค. 00:38 น. (
+ เวลาไทย)
+URL:https://www.youtube.com/watch?v=MZD8P9Wz-BY
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Starlink Group 15-19
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falcon 9 · Starlink Group 15-19
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
