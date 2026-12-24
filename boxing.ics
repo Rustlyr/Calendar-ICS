@@ -291,9 +291,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000047@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261224T164503Z
-LAST-MODIFIED:20261224T164503Z
+SEQUENCE:4
+DTSTAMP:20261224T210003Z
+LAST-MODIFIED:20261224T210003Z
 DTSTART;TZID=Asia/Bangkok:20261225T020000
 DTEND;TZID=Asia/Bangkok:20261225T060000
 SUMMARY:Jake Paul vs Cédric Doumbé
@@ -302,11 +302,12 @@ DESCRIPTION:THE RING\nLIVE : Amazon Prime\, DAZN\n\n• Jake Paul Vs. Cédr
  ic Doumbé\n• Chantelle Cameron Vs. Mikaela Mayer\n• Alistair Overeem 
  Vs. Errol Zimmerman\n• Tamm Thibeault Vs. Melinda Watpool\n• Jahmal Ha
  rvey Vs. Craig Morgan\n• Skye Nicolson Vs. Narymane Benloucif Berche\n
- • Mizuki Hiruta Vs. Stephanie Silva\n• Avious Griffin Vs. Jhan Carlos 
- Ubarnes\n• Yokasta Valle Vs. Brook Sibrian\nSTATUS: W1 Unanimous Decisio
- n\n• Nelvie Tiafack Vs. Sergio Sarabia\n• Luan Medeiros Vs. Keshan Jac
- oby Koaly\n• Albina Moldazhanova Vs. Helene Connart\n• Pedro Conceiç
- ão Vs. Noah Villaverde\n• Anahit Aroyan Vs. Sharadene Fortuin
+ • Mizuki Hiruta Vs. Stephanie Silva\nSTATUS: W1 TKO\n• Avious Griffin 
+ Vs. Jhan Carlos Ubarnes\n• Yokasta Valle Vs. Brook Sibrian\nSTATUS: W1 U
+ nanimous Decision\n• Nelvie Tiafack Vs. Sergio Sarabia\n• Luan Medeiro
+ s Vs. Keshan Jacoby Koaly\n• Albina Moldazhanova Vs. Helene Connart\n•
+  Pedro Conceição Vs. Noah Villaverde\n• Anahit Aroyan Vs. Sharadene Fo
+ rtuin
 URL:https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
