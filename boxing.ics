@@ -291,23 +291,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000047@boxingscene.com
-SEQUENCE:7
-DTSTAMP:20261224T213004Z
-LAST-MODIFIED:20261224T213004Z
+SEQUENCE:8
+DTSTAMP:20261224T225506Z
+LAST-MODIFIED:20261224T225506Z
 DTSTART;TZID=Asia/Bangkok:20261225T020000
 DTEND;TZID=Asia/Bangkok:20261225T060000
 SUMMARY:Jake Paul vs Cédric Doumbé
 LOCATION:Coca-Cola Arena\, Dubai\, United Arab Emirates
 DESCRIPTION:THE RING\nLIVE : Amazon Prime\, DAZN\n\n• Jake Paul Vs. Cédr
- ic Doumbé\n• Chantelle Cameron Vs. Mikaela Mayer\n• Alistair Overeem 
- Vs. Errol Zimmerman\n• Tamm Thibeault Vs. Melinda Watpool\nSTATUS: W1 TK
- O\n• Jahmal Harvey Vs. Craig Morgan\n• Skye Nicolson Vs. Narymane Benl
- oucif Berche\nSTATUS: W1 Unanimous Decision\n• Mizuki Hiruta Vs. Stephan
- ie Silva\nSTATUS: W1 TKO\n• Avious Griffin Vs. Jhan Carlos Ubarnes\n• 
- Yokasta Valle Vs. Brook Sibrian\nSTATUS: W1 Unanimous Decision\n• Nelvie
-  Tiafack Vs. Sergio Sarabia\n• Luan Medeiros Vs. Keshan Jacoby Koaly\n
- • Albina Moldazhanova Vs. Helene Connart\n• Pedro Conceição Vs. Noah
-  Villaverde\n• Anahit Aroyan Vs. Sharadene Fortuin
+ ic Doumbé\nSTATUS: W2 R6 KO\n• Chantelle Cameron Vs. Mikaela Mayer\n•
+  Alistair Overeem Vs. Errol Zimmerman\n• Tamm Thibeault Vs. Melinda Watp
+ ool\nSTATUS: W1 TKO\n• Jahmal Harvey Vs. Craig Morgan\n• Skye Nicolson
+  Vs. Narymane Benloucif Berche\nSTATUS: W1 Unanimous Decision\n• Mizuki 
+ Hiruta Vs. Stephanie Silva\nSTATUS: W1 TKO\n• Avious Griffin Vs. Jhan Ca
+ rlos Ubarnes\n• Yokasta Valle Vs. Brook Sibrian\nSTATUS: W1 Unanimous De
+ cision\n• Nelvie Tiafack Vs. Sergio Sarabia\n• Luan Medeiros Vs. Kesha
+ n Jacoby Koaly\n• Albina Moldazhanova Vs. Helene Connart\n• Pedro Conc
+ eição Vs. Noah Villaverde\n• Anahit Aroyan Vs. Sharadene Fortuin
 URL:https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
