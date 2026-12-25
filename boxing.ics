@@ -291,9 +291,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000047@boxingscene.com
-SEQUENCE:15
-DTSTAMP:20261225T044003Z
-LAST-MODIFIED:20261225T044003Z
+SEQUENCE:16
+DTSTAMP:20261225T085507Z
+LAST-MODIFIED:20261225T085507Z
 DTSTART;TZID=Asia/Bangkok:20261225T020000
 DTEND;TZID=Asia/Bangkok:20261225T060000
 SUMMARY:Jake Paul vs Cédric Doumbé
@@ -302,16 +302,18 @@ DESCRIPTION:THE RING\nLIVE : Amazon Prime\, DAZN\n\n• Jake Paul Vs. Cédr
  ic Doumbé\nSTATUS: W2 KO\n• Chantelle Cameron Vs. Mikaela Mayer\nSTATUS
  : W1 Unanimous Decision\n• Alistair Overeem Vs. Errol Zimmerman\nSTATUS:
   W1 KO\n• Tamm Thibeault Vs. Melinda Watpool\nSTATUS: W1 TKO\n• Jahmal
-  Harvey Vs. Craig Morgan\n• Skye Nicolson Vs. Narymane Benloucif Berche\
- nSTATUS: W1 Unanimous Decision\n• Mizuki Hiruta Vs. Stephanie Silva\nSTA
- TUS: W1 TKO\n• Avious Griffin Vs. Jhan Carlos Ubarnes\n• Yokasta Valle
-  Vs. Brook Sibrian\nSTATUS: W1 Unanimous Decision\n• Nelvie Tiafack Vs. 
- Sergio Sarabia\nSTATUS: W1 TKO\n• Luan Medeiros Vs. Keshan Jacoby Koaly\
- n• Albina Moldazhanova Vs. Helene Connart\n• Pedro Conceição Vs. Noa
- h Villaverde\n• Anahit Aroyan Vs. Sharadene Fortuin
+  Harvey Vs. Craig Morgan\nSTATUS: W1 R1 KO\n• Skye Nicolson Vs. Narymane
+  Benloucif Berche\nSTATUS: W1 Unanimous Decision\n• Mizuki Hiruta Vs. St
+ ephanie Silva\nSTATUS: W1 TKO\n• Avious Griffin Vs. Jhan Carlos Ubarnes\
+ nSTATUS: W2 Unanimous Decision\n• Yokasta Valle Vs. Brook Sibrian\nSTATU
+ S: W1 Unanimous Decision\n• Nelvie Tiafack Vs. Sergio Sarabia\nSTATUS: W
+ 1 TKO\n• Luan Medeiros Vs. Keshan Jacoby Koaly\nSTATUS: W1 Unanimous Dec
+ ision\n• Albina Moldazhanova Vs. Helene Connart\nSTATUS: W1 R4 TKO\n• 
+ Pedro Conceição Vs. Noah Villaverde\nSTATUS: W1 Unanimous Decision\n• 
+ Anahit Aroyan Vs. Sharadene Fortuin\nSTATUS: W1 Unanimous Decision
 URL:https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jake Paul vs Cédric Doumbé
