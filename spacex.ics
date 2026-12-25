@@ -817,15 +817,17 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20261224T034700Z
-LAST-MODIFIED:20261224T034700Z
+SEQUENCE:13
+DTSTAMP:20261225T064701Z
+LAST-MODIFIED:20261225T064701Z
 DTSTART;TZID=Asia/Bangkok:20261227T021800
 DTEND;TZID=Asia/Bangkok:20261227T031800
 SUMMARY:Falcon 9 · Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:เริ่ม: อา. 27 ธ.ค. 02:18 น. (เวลา
- ไทย)
+DESCRIPTION:ถ่ายทอดสด:\nhttps://x.com/i/broadcasts/2LPEkl
+ XbaRzaPX\nเริ่ม: อา. 27 ธ.ค. 02:18 น. (เวลาไ
+ ทย)
+URL:https://x.com/i/broadcasts/2LPEklXbaRzaPX
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
