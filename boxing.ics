@@ -291,9 +291,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000047@boxingscene.com
-SEQUENCE:14
-DTSTAMP:20261225T024504Z
-LAST-MODIFIED:20261225T024504Z
+SEQUENCE:15
+DTSTAMP:20261225T044003Z
+LAST-MODIFIED:20261225T044003Z
 DTSTART;TZID=Asia/Bangkok:20261225T020000
 DTEND;TZID=Asia/Bangkok:20261225T060000
 SUMMARY:Jake Paul vs Cédric Doumbé
@@ -306,9 +306,9 @@ DESCRIPTION:THE RING\nLIVE : Amazon Prime\, DAZN\n\n• Jake Paul Vs. Cédr
  nSTATUS: W1 Unanimous Decision\n• Mizuki Hiruta Vs. Stephanie Silva\nSTA
  TUS: W1 TKO\n• Avious Griffin Vs. Jhan Carlos Ubarnes\n• Yokasta Valle
   Vs. Brook Sibrian\nSTATUS: W1 Unanimous Decision\n• Nelvie Tiafack Vs. 
- Sergio Sarabia\n• Luan Medeiros Vs. Keshan Jacoby Koaly\n• Albina Mold
- azhanova Vs. Helene Connart\n• Pedro Conceição Vs. Noah Villaverde\n
- • Anahit Aroyan Vs. Sharadene Fortuin
+ Sergio Sarabia\nSTATUS: W1 TKO\n• Luan Medeiros Vs. Keshan Jacoby Koaly\
+ n• Albina Moldazhanova Vs. Helene Connart\n• Pedro Conceição Vs. Noa
+ h Villaverde\n• Anahit Aroyan Vs. Sharadene Fortuin
 URL:https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
