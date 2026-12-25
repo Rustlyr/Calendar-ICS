@@ -18,9 +18,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261224T170201Z
-LAST-MODIFIED:20261224T170201Z
+SEQUENCE:9
+DTSTAMP:20261225T170202Z
+LAST-MODIFIED:20261225T170202Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
 SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
@@ -29,8 +29,9 @@ DESCRIPTION:ยืนยันจากข่าว 5 แหล่ง:\n•
   Operativ Məlumat Mərkəzi: Tsarukyan to face Henry Cejudo at RAF 17\n
  • MMA Sucka: Tsarukyan and Cejudo Agree on 168 Pounds for RAF 17 Clash\n
  • Yahoo Sports: Arman Tsarukyan vs. Henry Cejudo headlines RAF 17 in Cha
- rlotte\n• MMA Fighting: Henry Cejudo vs. Arman Tsarukyan headlines RAF 1
- 7\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย)
+ rlotte\n• Heavy.com: Henry Cejudo vs. Arman Tsarukyan Announced for RAF 
+ 17\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย
+ )
 URL:https://en.wikipedia.org/wiki/RAF_17
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
