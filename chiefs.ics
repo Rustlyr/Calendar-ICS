@@ -368,9 +368,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873153@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261224T023202Z
-LAST-MODIFIED:20261224T023202Z
+SEQUENCE:17
+DTSTAMP:20261225T211701Z
+LAST-MODIFIED:20261225T211701Z
 DTSTART;TZID=Asia/Bangkok:20261228T042500
 DTEND;TZID=Asia/Bangkok:20261228T074000
 SUMMARY:Kansas City Chiefs - San Francisco 49ers
@@ -396,29 +396,28 @@ DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
  ed Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko (Injured 
  Reserve)\n- Jared Wiley (Injured Reserve)\n\nSan Francisco 49ers\n- Keenan
   Allen\n- Kaelon Black\n- Jake Brendel\n- Connor Colby\n- Brandin Cooks\n-
-  Jacob Cowing\n- Enrique Cruz Jr.\n- Mike Evans (Questionable)\n- Luke Far
- rell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jones\n- Kyle Juszczyk\n- Ge
- orge Kittle\n- Vederian Lowe\n- Christian McCaffrey\n- Jarrett Patterson\n
- - Austen Pleasants\n- Dominick Puni (Questionable)\n- Brock Purdy\n- Demar
- cus Robinson\n- Kurtis Rourke\n- Deebo Samuel Sr. (Questionable)\n- Jordan
-  Watkins\n- Trent Williams\n- Brayden Willis\n- Carver Willis\n- Nick Bosa
- \n- Ji'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- L
- uke Gifford\n- Jalen Graham\n- Renardo Green\n- Dre Greenlaw\n- Romello He
- ight\n- Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem\n- Deommodore Len
- oir (Questionable)\n- Siran Neal (Questionable)\n- Osa Odighizuwa\n- Ogbo 
- Okoronkwo\n- Ephesians Prysock\n- Marques Sigle\n- Upton Stout (Questionab
- le)\n- Jalen Stroman\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret W
- allow\n- Fred Warner\n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- C
- orliss Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew 
- Farmer II (Injured Reserve)\n- Darrick Forrest (Injured Reserve)\n- Isaac 
- Guerendo (Out)\n- Gracen Halton (Injured Reserve)\n- Mikail Kamara (Injure
- d Reserve)\n- Christian Kirk (Injured Reserve)\n- Nick Martin (Injured Res
- erve)\n- Colton McKivitz (Injured Reserve)\n- Malik Mustapha (Injured Rese
- rve)\n- Sam Okuayinonu (Injured Reserve)\n- Ricky Pearsall (Injured Reserv
- e)\n- De'Zhaun Stribling (Injured Reserve)\n- Jake Tonges (Injured Reserve
- )\n- Brett Toth (Questionable)\n- C.J. West (Injured Reserve)\n- Nick Zake
- lj (Injured Reserve)\nเริ่ม: จ. 28 ธ.ค. 04:25 น. (เว
- ลาไทย)
+  Jacob Cowing\n- Enrique Cruz Jr.\n- Mike Evans (Out)\n- Luke Farrell\n- K
+ haDarel Hodge\n- Jordan James\n- Mac Jones\n- Kyle Juszczyk\n- George Kitt
+ le\n- Vederian Lowe\n- Christian McCaffrey\n- Jarrett Patterson\n- Austen 
+ Pleasants\n- Dominick Puni (Questionable)\n- Brock Purdy\n- Demarcus Robin
+ son\n- Kurtis Rourke\n- Deebo Samuel Sr. (Out)\n- Jordan Watkins\n- Trent 
+ Williams\n- Brayden Willis\n- Carver Willis\n- Nick Bosa\n- Ji'Ayir Brown\
+ n- DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gifford\n- Jal
+ en Graham\n- Renardo Green\n- Dre Greenlaw\n- Romello Height\n- Nate Hobbs
+ \n- McKinnley Jackson\n- Khalid Kareem\n- Deommodore Lenoir (Questionable)
+ \n- Siran Neal (Questionable)\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Ephes
+ ians Prysock\n- Marques Sigle\n- Upton Stout (Questionable)\n- Jalen Strom
+ an\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warn
+ er\n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n- 
+ Jon Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injured
+  Reserve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- 
+ Gracen Halton (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Chri
+ stian Kirk (Injured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton Mc
+ Kivitz (Injured Reserve)\n- Malik Mustapha (Injured Reserve)\n- Sam Okuayi
+ nonu (Injured Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Str
+ ibling (Injured Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Q
+ uestionable)\n- C.J. West (Injured Reserve)\n- Nick Zakelj (Injured Reserv
+ e)\nเริ่ม: จ. 28 ธ.ค. 04:25 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
