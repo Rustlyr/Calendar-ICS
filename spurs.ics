@@ -938,24 +938,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910226@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261226T224702Z
-LAST-MODIFIED:20261226T224702Z
+SEQUENCE:8
+DTSTAMP:20261226T231702Z
+LAST-MODIFIED:20261226T231702Z
 DTSTART;TZID=Asia/Bangkok:20270101T010000
 DTEND;TZID=Asia/Bangkok:20270101T033000
 SUMMARY:Charlotte Hornets - San Antonio Spurs
 LOCATION:Spectrum Center\, Charlotte\, NC
-DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen (Out)\n- Ch
- ristian Anderson\n- Kylan Boswell\n- Moussa Diabate (Out)\n- PJ Hall\n- Si
- on James\n- Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam McNeeley\n- Bra
- ndon Miller\n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n- Dennis Schro
- der\n- Hannes Steinbach\n- Coby White (Out)\n- Grant Williams\n\nSan Anton
- io Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n
- - Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gil
- lespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David J
- ones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)
- \n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\n
- เริ่ม: ศ. 1 ม.ค. 01:00 น. (เวลาไทย)
+DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen (Day-To-Day
+ )\n- Christian Anderson\n- Kylan Boswell\n- Moussa Diabate (Day-To-Day)\n-
+  PJ Hall\n- Sion James\n- Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam M
+ cNeeley\n- Brandon Miller\n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n
+ - Dennis Schroder\n- Hannes Steinbach\n- Coby White (Day-To-Day)\n- Grant 
+ Williams\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Da
+ y)\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox
+  (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Joh
+ nson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Ja
+ yden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wemban
+ yama (Day-To-Day)\nเริ่ม: ศ. 1 ม.ค. 01:00 น. (เวล
+ าไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -972,24 +973,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910235@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261226T224702Z
-LAST-MODIFIED:20261226T224702Z
+SEQUENCE:8
+DTSTAMP:20261226T231702Z
+LAST-MODIFIED:20261226T231702Z
 DTSTART;TZID=Asia/Bangkok:20270102T050000
 DTEND;TZID=Asia/Bangkok:20270102T073000
 SUMMARY:Washington Wizards - San Antonio Spurs
 LOCATION:Capital One Arena\, Washington\, DC
 DESCRIPTION:Washington Wizards\n- Deandre Ayton\n- Bub Carrington\n- Justin
-  Champagnie (Out)\n- Bilal Coulibaly\n- Anthony Davis (Out)\n- AJ Dybantsa
- \n- Kyshawn George (Out)\n- Anthony Gill\n- Tre Johnson\n- Tre Mann\n- Khr
- is Middleton\n- Felix Okpara\n- Will Riley\n- Alex Sarr\n- John Ukomadu\n-
-  Tristan Vukcevic (Out)\n- Jamir Watkins (Out)\n- Trae Young\n\nSan Antoni
- o Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n-
-  Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gill
- espie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jo
- nes Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\
- n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\nเ
- ริ่ม: ส. 2 ม.ค. 05:00 น. (เวลาไทย)
+  Champagnie (Out)\n- Bilal Coulibaly\n- Anthony Davis (Day-To-Day)\n- AJ D
+ ybantsa\n- Kyshawn George (Day-To-Day)\n- Anthony Gill\n- Tre Johnson\n- T
+ re Mann\n- Khris Middleton\n- Felix Okpara\n- Will Riley\n- Alex Sarr\n- J
+ ohn Ukomadu\n- Tristan Vukcevic (Out)\n- Jamir Watkins (Out)\n- Trae Young
+ \n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Ca
+ rter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n
+ - Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Ou
+ t)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qua
+ intance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Da
+ y-To-Day)\nเริ่ม: ส. 2 ม.ค. 05:00 น. (เวลาไท
+ ย)
 URL:https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
