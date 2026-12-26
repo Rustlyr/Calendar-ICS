@@ -48,20 +48,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:10
-DTSTAMP:20261224T170201Z
-LAST-MODIFIED:20261224T170201Z
+SEQUENCE:11
+DTSTAMP:20261226T170201Z
+LAST-MODIFIED:20261226T170201Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 41 แหล่ง:\n
+DESCRIPTION:ยืนยันจากข่าว 37 แหล่ง:\n
  • RacingNews365: Max Verstappen handed Daytona 24 Hours compliment: 'It'
- s big words'\n• F1i.com: Verstappen gets the ultimate gift for his Dayto
- na 24 debut\n• Motorsport Week: Max Verstappen set to receive special ho
- nour during maiden Daytona 24 bow\n• Yahoo Sports: Daytona Winner Fernan
- do Alonso Reveals Why He Won't Be Coaching Max Verstappen for the 24 Hours
-  of Daytona
+ s big words'\n• Motorsport Week: Max Verstappen set to receive special h
+ onour during maiden Daytona 24 bow\n• Yahoo Sports: Daytona Winner Ferna
+ ndo Alonso Reveals Why He Won't Be Coaching Max Verstappen for the 24 Hour
+ s of Daytona\n• PlanetF1: Max Verstappen complication emerges ahead of D
+ aytona 24 Hours debut
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
