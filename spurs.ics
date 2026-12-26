@@ -938,24 +938,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910226@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20261225T224701Z
-LAST-MODIFIED:20261225T224701Z
+SEQUENCE:6
+DTSTAMP:20261226T191701Z
+LAST-MODIFIED:20261226T191701Z
 DTSTART;TZID=Asia/Bangkok:20270101T010000
 DTEND;TZID=Asia/Bangkok:20270101T033000
 SUMMARY:Charlotte Hornets - San Antonio Spurs
 LOCATION:Spectrum Center\, Charlotte\, NC
-DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen (Day-To-Day
- )\n- Christian Anderson\n- Kylan Boswell\n- Moussa Diabate (Out)\n- PJ Hal
- l\n- Sion James\n- Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam McNeeley
- \n- Brandon Miller\n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n- Denni
- s Schroder\n- Hannes Steinbach\n- Coby White (Out)\n- Grant Williams\n\nSa
- n Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter B
- ryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'K
- obi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- 
- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintanc
- e (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเร
- ิ่ม: ศ. 1 ม.ค. 01:00 น. (เวลาไทย)
+DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen (Out)\n- Ch
+ ristian Anderson\n- Kylan Boswell\n- Moussa Diabate (Out)\n- PJ Hall\n- Si
+ on James\n- Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam McNeeley\n- Bra
+ ndon Miller\n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n- Dennis Schro
+ der\n- Hannes Steinbach\n- Coby White (Out)\n- Grant Williams\n\nSan Anton
+ io Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n
+ - Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gil
+ lespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David J
+ ones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)
+ \n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม
+ : ศ. 1 ม.ค. 01:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
