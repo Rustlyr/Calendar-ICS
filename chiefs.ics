@@ -368,57 +368,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873153@rustlyr.github.io
-SEQUENCE:22
-DTSTAMP:20261227T201702Z
-LAST-MODIFIED:20261227T201702Z
+SEQUENCE:23
+DTSTAMP:20261227T213002Z
+LAST-MODIFIED:20261227T213002Z
 DTSTART;TZID=Asia/Bangkok:20261228T042500
 DTEND;TZID=Asia/Bangkok:20261228T074000
 SUMMARY:Kansas City Chiefs - San Francisco 49ers
 LOCATION:Arrowhead Stadium\, Kansas City\, MO
-DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
-  Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeu
- du\n- Justin Fields\n- Noah Gray\n- Creed Humphrey\n- Emmett Johnson\n- Fr
- ed Johnson (Out)\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore\n- Hun
- ter Nourzad\n- Garrett Nussmeier (Out)\n- Jaydn Ott\n- Diego Pounds (Out)\
- n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker III\n
- - Xavier Worthy\n- Felix Anudike-Uzomah (Out)\n- Jeffrey Bassa\n- Nick Bol
- ton\n- Jadon Canady\n- Jack Cochrane\n- Chamarri Conner\n- Mansoor Delane\
- n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- M
- arcus Harris (Out)\n- Jaden Hicks\n- Chris Jones\n- George Karlaftis\n- Co
- oper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- Emmanuel Ogb
- ah\n- D'Arco Perkins-McAllister\n- Chris Roland-Wallace\n- L'Jarius Sneed\
- n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Williams\n- P
- eter Woods\n- Matt Araiza\n- Harrison Butker (Out)\n- Justin Tucker\n- Jam
- es Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured R
- eserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Inj
- ured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (Injured R
- eserve)\n- Brashard Smith (Injured Reserve)\n- Melvin Smith Jr. (Injured R
- eserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Re
- serve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)
- \n\nSan Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Brendel\n-
-  Connor Colby\n- Brandin Cooks\n- Jacob Cowing\n- Enrique Cruz Jr.\n- Mike
-  Evans (Out)\n- Luke Farrell\n- KhaDarel Hodge\n- Jordan James\n- Mac Jone
- s\n- Kyle Juszczyk\n- George Kittle\n- Vederian Lowe\n- Christian McCaffre
- y\n- Jarrett Patterson\n- Austen Pleasants\n- Dominick Puni (Out)\n- Brock
-  Purdy\n- Demarcus Robinson\n- Kurtis Rourke (Out)\n- Deebo Samuel Sr. (Ou
- t)\n- Jordan Watkins\n- Trent Williams\n- Brayden Willis\n- Carver Willis\
- n- Nick Bosa\n- Ji'Ayir Brown\n- DeForest Buckner\n- Ashtyn Davis\n- Jaden
-  Dugger\n- Luke Gifford\n- Jalen Graham\n- Renardo Green\n- Dre Greenlaw\n
- - Romello Height\n- Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem (Out)
- \n- Deommodore Lenoir (Out)\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoron
- kwo\n- Ephesians Prysock\n- Marques Sigle\n- Upton Stout\n- Jalen Stroman\
- n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- Fred Warner\
- n- Keion White\n- Mykel Williams\n- Eddy Pineiro\n- Corliss Waitman\n- Jon
-  Weeks\n- Alfred Collins (Injured Reserve)\n- Andrew Farmer II (Injured Re
- serve)\n- Darrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gra
- cen Halton (Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Christi
- an Kirk (Injured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton McKiv
- itz (Injured Reserve)\n- Malik Mustapha (Injured Reserve)\n- Sam Okuayinon
- u (Injured Reserve)\n- Ricky Pearsall (Injured Reserve)\n- De'Zhaun Stribl
- ing (Injured Reserve)\n- Jake Tonges (Injured Reserve)\n- Brett Toth (Ques
- tionable)\n- C.J. West (Injured Reserve)\n- Nick Zakelj (Injured Reserve)\
- nเริ่ม: จ. 28 ธ.ค. 04:25 น. (เวลาไทย)
-URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
+DESCRIPTION:LIVE : 13:00 - 1st\n0-0\n\nQ1 0-0\nเริ่ม: จ. 28 ธ
+ .ค. 04:25 น. (เวลาไทย)
+URL:https://www.espn.com/nfl/game?gameId=401873153
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
