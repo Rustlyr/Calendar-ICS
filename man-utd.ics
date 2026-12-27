@@ -815,14 +815,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879195@rustlyr.github.io
-SEQUENCE:19
-DTSTAMP:20261227T175001Z
-LAST-MODIFIED:20261227T175001Z
+SEQUENCE:20
+DTSTAMP:20261227T175500Z
+LAST-MODIFIED:20261227T175500Z
 DTSTART;TZID=Asia/Bangkok:20261227T233000
 DTEND;TZID=Asia/Bangkok:20261228T013000
 SUMMARY:Manchester United - Nottingham Forest
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 62'\n2-0\n\n1st Half 0-0\n2nd Half 2-0\n\nGoals:\n47' Yo
+DESCRIPTION:LIVE : 67'\n2-0\n\n1st Half 0-0\n2nd Half 2-0\n\nGoals:\n47' Yo
  uri Tielemans · Manchester United\n51' Marcus Rashford · Manchester Unit
  ed\nเริ่ม: อา. 27 ธ.ค. 23:30 น. (เวลาไทย
  )
