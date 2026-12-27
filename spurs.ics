@@ -938,9 +938,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910226@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261226T231702Z
-LAST-MODIFIED:20261226T231702Z
+SEQUENCE:9
+DTSTAMP:20261227T151701Z
+LAST-MODIFIED:20261227T151701Z
 DTSTART;TZID=Asia/Bangkok:20270101T010000
 DTEND;TZID=Asia/Bangkok:20270101T033000
 SUMMARY:Charlotte Hornets - San Antonio Spurs
@@ -949,14 +949,14 @@ DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen (Day-To-Day
  )\n- Christian Anderson\n- Kylan Boswell\n- Moussa Diabate (Day-To-Day)\n-
   PJ Hall\n- Sion James\n- Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam M
  cNeeley\n- Brandon Miller\n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n
- - Dennis Schroder\n- Hannes Steinbach\n- Coby White (Day-To-Day)\n- Grant 
- Williams\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Da
- y)\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox
-  (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Joh
- nson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Ja
- yden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wemban
- yama (Day-To-Day)\nเริ่ม: ศ. 1 ม.ค. 01:00 น. (เวล
- าไทย)
+ - Dennis Schroder\n- Hannes Steinbach\n- Coby White (Out)\n- Grant William
+ s\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- C
+ arter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\
+ n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (O
+ ut)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Qu
+ aintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (D
+ ay-To-Day)\nเริ่ม: ศ. 1 ม.ค. 01:00 น. (เวลาไ
+ ทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
