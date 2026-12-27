@@ -815,17 +815,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879195@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261106T220159Z
-LAST-MODIFIED:20261106T220159Z
+SEQUENCE:1
+DTSTAMP:20261227T163201Z
+LAST-MODIFIED:20261227T163201Z
 DTSTART;TZID=Asia/Bangkok:20261227T233000
 DTEND;TZID=Asia/Bangkok:20261228T013000
 SUMMARY:Manchester United - Nottingham Forest
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:English Premier League\nเริ่ม: อา. 27 ธ.ค. 23
- :30 น. (เวลาไทย)
-URL:https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-
- manchester-united
+DESCRIPTION:LIVE : 3'\n0-0\n\n1st Half 0-0\nเริ่ม: อา. 27 ธ
+ .ค. 23:30 น. (เวลาไทย)
+URL:https://www.espn.com/soccer/match/_/gameId/401879195
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
