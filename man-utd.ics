@@ -815,20 +815,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879195@rustlyr.github.io
-SEQUENCE:27
-DTSTAMP:20261227T182001Z
-LAST-MODIFIED:20261227T182001Z
+SEQUENCE:28
+DTSTAMP:20261227T182501Z
+LAST-MODIFIED:20261227T182501Z
 DTSTART;TZID=Asia/Bangkok:20261227T233000
-DTEND;TZID=Asia/Bangkok:20261228T013000
+DTEND;TZID=Asia/Bangkok:20261228T012324
 SUMMARY:Manchester United - Nottingham Forest
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : 90'+2'\n2-0\n\n1st Half 0-0\n2nd Half 2-0\n\nGoals:\n47'
-  Youri Tielemans · Manchester United\n51' Marcus Rashford · Manchester U
- nited\nเริ่ม: อา. 27 ธ.ค. 23:30 น. (เวลาไท
- ย)
-URL:https://www.espn.com/soccer/match/_/gameId/401879195
+DESCRIPTION:FINAL : Manchester United WIN\n2-0\n\n1st Half 0-0\n2nd Half 2-
+ 0\n\nGoals:\n47' Youri Tielemans · Manchester United\n51' Marcus Rashford
+  · Manchester United
+URL:https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-
+ manchester-united
 STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
+X-BOXCAL-PHASE:final
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Manchester United - Nottingham Forest
