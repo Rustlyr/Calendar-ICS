@@ -801,9 +801,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rustlyr.github.io
-SEQUENCE:88
-DTSTAMP:20261228T151702Z
-LAST-MODIFIED:20261228T151702Z
+SEQUENCE:89
+DTSTAMP:20261228T153201Z
+LAST-MODIFIED:20261228T153201Z
 DTSTART;TZID=Asia/Bangkok:20261227T052802
 DTEND;TZID=Asia/Bangkok:20261227T062802
 SUMMARY:Falcon 9 · Starlink Group 15-21
@@ -848,9 +848,9 @@ DESCRIPTION:ผล: ปล่อยสำเร็จ\nผล: ปล่อ
  เร็จ\nผล: ปล่อยสำเร็จ\nผล: ปล่
  อยสำเร็จ\nผล: ปล่อยสำเร็จ\nผ
  ล: ปล่อยสำเร็จ\nผล: ปล่อยสำเ
- ร็จ\nถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=u
- sLQWdGPMII\nhttps://www.youtube.com/watch?v=YQo5e6UHRyY\nhttps://x.com/i/b
- roadcasts/2LPEklXbaRzaPX
+ ร็จ\nผล: ปล่อยสำเร็จ\nถ่ายทอ
+ ดสด:\nhttps://www.youtube.com/watch?v=usLQWdGPMII\nhttps://www.youtu
+ be.com/watch?v=YQo5e6UHRyY\nhttps://x.com/i/broadcasts/2LPEklXbaRzaPX
 URL:https://www.youtube.com/watch?v=usLQWdGPMII
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
