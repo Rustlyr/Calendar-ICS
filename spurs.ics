@@ -868,14 +868,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910202@rustlyr.github.io
-SEQUENCE:24
-DTSTAMP:20261228T005001Z
-LAST-MODIFIED:20261228T005001Z
+SEQUENCE:25
+DTSTAMP:20261228T005501Z
+LAST-MODIFIED:20261228T005501Z
 DTSTART;TZID=Asia/Bangkok:20261228T070000
 DTEND;TZID=Asia/Bangkok:20261228T093000
 SUMMARY:San Antonio Spurs - Atlanta Hawks
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:LIVE : 5:59 - 2nd\n45-29\n\nQ1 28-19\nQ2 17-10\nเริ่ม
+DESCRIPTION:LIVE : 4:43 - 2nd\n52-29\n\nQ1 28-19\nQ2 24-10\nเริ่ม
  : จ. 28 ธ.ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game?gameId=401910202
 STATUS:CONFIRMED
@@ -996,9 +996,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910257@rustlyr.github.io
-SEQUENCE:4
-DTSTAMP:20261227T231701Z
-LAST-MODIFIED:20261227T231701Z
+SEQUENCE:5
+DTSTAMP:20261228T005501Z
+LAST-MODIFIED:20261228T005501Z
 DTSTART;TZID=Asia/Bangkok:20270104T070000
 DTEND;TZID=Asia/Bangkok:20270104T093000
 SUMMARY:Minnesota Timberwolves - San Antonio Spurs
@@ -1006,15 +1006,14 @@ LOCATION:Target Center\, Minneapolis\, MN
 DESCRIPTION:Minnesota Timberwolves\n- LaMelo Ball\n- Joan Beringer (Out)\n-
   Johni Broome\n- Jaylen Clark (Out)\n- Donte DiVincenzo (Out)\n- Ayo Dosun
  mu\n- Anthony Edwards (Out)\n- Isaiah Evans\n- Rudy Gobert\n- Bones Hyland
-  (Out)\n- Jonathan Kuminga (Day-To-Day)\n- Trey Lyles\n- Jaden McDaniels\n
- - Zyon Pullin\n- Terrence Shannon Jr. (Out)\n- Cody Williams\n- Rocco Zika
- rsky\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n
- - Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Ou
- t)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson
-  (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin (Out)\n- 
- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wemb
- anyama (Out)\nเริ่ม: จ. 4 ม.ค. 07:00 น. (เวลาไ
- ทย)
+  (Out)\n- Jonathan Kuminga\n- Trey Lyles\n- Jaden McDaniels\n- Zyon Pullin
+ \n- Terrence Shannon Jr. (Out)\n- Cody Williams\n- Rocco Zikarsky\n\nSan A
+ ntonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Brya
+ nt\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi
+  Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- Dav
+ id Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin (Out)\n- Jayden Quaint
+ ance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Out)\
+ nเริ่ม: จ. 4 ม.ค. 07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910257/spurs-timberwolves
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
