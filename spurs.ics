@@ -962,9 +962,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910235@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261227T231701Z
-LAST-MODIFIED:20261227T231701Z
+SEQUENCE:14
+DTSTAMP:20261228T011002Z
+LAST-MODIFIED:20261228T011002Z
 DTSTART;TZID=Asia/Bangkok:20270102T050000
 DTEND;TZID=Asia/Bangkok:20270102T073000
 SUMMARY:Washington Wizards - San Antonio Spurs
@@ -972,14 +972,14 @@ LOCATION:Capital One Arena\, Washington\, DC
 DESCRIPTION:Washington Wizards\n- Deandre Ayton\n- Bub Carrington\n- Justin
   Champagnie (Out)\n- Bilal Coulibaly\n- Anthony Davis\n- AJ Dybantsa\n- Ky
  shawn George (Out)\n- Anthony Gill\n- Tre Johnson\n- Tre Mann\n- Khris Mid
- dleton\n- Felix Okpara\n- Will Riley\n- Alex Sarr\n- John Ukomadu\n- Trist
- an Vukcevic (Out)\n- Jamir Watkins (Out)\n- Trae Young\n\nSan Antonio Spur
- s\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Steph
- on Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\
- n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Ga
- rcia\n- Luke Kornet\n- Jordan McLaughlin (Out)\n- Jayden Quaintance (Out)\
- n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Out)\nเริ
- ่ม: ส. 2 ม.ค. 05:00 น. (เวลาไทย)
+ dleton\n- Felix Okpara\n- Will Riley (Day-To-Day)\n- Alex Sarr\n- John Uko
+ madu\n- Tristan Vukcevic (Out)\n- Jamir Watkins (Out)\n- Trae Young\n\nSan
+  Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Br
+ yant\n- Stephon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Ko
+ bi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- D
+ avid Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin (Out)\n- Jayden Quai
+ ntance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Out
+ )\nเริ่ม: ส. 2 ม.ค. 05:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
