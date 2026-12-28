@@ -327,9 +327,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000062@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261228T181007Z
-LAST-MODIFIED:20261228T181007Z
+SEQUENCE:4
+DTSTAMP:20261228T185503Z
+LAST-MODIFIED:20261228T185503Z
 DTSTART;TZID=Asia/Bangkok:20270110T070000
 DTEND;TZID=Asia/Bangkok:20270110T110000
 SUMMARY:Amanda Serrano vs Skye Falzon
@@ -337,7 +337,8 @@ LOCATION:Coliseo de Puerto Rico\, San Juan\, Puerto Rico
 DESCRIPTION:LIVE : DAZN\, TNT (US)\, truTV\n\n• Amanda Serrano Vs. Skye F
  alzon\n• Oscar Collazo Vs. Joey Canoy\n• Shurretta Metcalf Vs. Krystal
   Rosado\n• Adelaida Ruiz Vs. LeAnna Cruz\n• Elise Soto Vs. Mia Ellis\n
- • Alexis Chaparro Vs. Daine Smikle
+ • Alexis Chaparro Vs. Daine Smikle\n• Juanmita Lopez De Jesus Vs. Mari
+ o Hernandez\n• Jerryanis Morales-Perez Vs. Yadira Jazmin Mendoza Alonso
 URL:https://www.boxingscene.com/events/amanda-serrano-vs-skye-falzon
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -493,9 +494,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004787@boxingscene.com
-SEQUENCE:3
-DTSTAMP:20261228T181007Z
-LAST-MODIFIED:20261228T181007Z
+SEQUENCE:4
+DTSTAMP:20261228T185503Z
+LAST-MODIFIED:20261228T185503Z
 DTSTART;TZID=Asia/Bangkok:20270207T020000
 DTEND;TZID=Asia/Bangkok:20270207T060000
 SUMMARY:Moses Itauma vs Arslanbek Makhmudov
@@ -503,7 +504,8 @@ LOCATION:The O2 Arena\, London\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Moses Itauma Vs. Arslanbek Makhmudov\n• Ha
  mzah Sheeraz Vs. Shakiel Thompson\n• Jono Carroll Vs. Royston Barney-Smi
  th\n• Constantin Ursu Vs. Ben Crocker\n• Tony Curtis Vs. Matt McHale\n
- • Harvey Smith Vs. Quaise Khademi\n• Arbnor Jashari Vs. Sonny Hardy
+ • Harvey Smith Vs. Quaise Khademi\n• Arbnor Jashari Vs. Sonny Hardy\n
+ • Zayn Ahmed Vs. Billy Goodall
 URL:https://www.boxingscene.com/events/moses-itauma-vs-arslanbek-makhmudov
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
