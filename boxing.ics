@@ -392,6 +392,81 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:boxcal-1000004807@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261228T175512Z
+LAST-MODIFIED:20261228T175512Z
+DTSTART;TZID=Asia/Bangkok:20270124T010000
+DTEND;TZID=Asia/Bangkok:20270124T050000
+SUMMARY:Jacob Bank vs Janibek Alimkhanuly
+LOCATION:Forum Horsens\, Horsens\, Denmark
+DESCRIPTION:LIVE : DAZN\n\n• Jacob Bank Vs. Janibek Alimkhanuly
+URL:https://www.boxingscene.com/events/jacob-bank-vs-janibek-alimkhanuly
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jacob Bank vs Janibek Alimkhanuly
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jacob Bank vs Janibek Alimkhanuly
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:boxcal-1000004808@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261228T175512Z
+LAST-MODIFIED:20261228T175512Z
+DTSTART;TZID=Asia/Bangkok:20270131T020000
+DTEND;TZID=Asia/Bangkok:20270131T060000
+SUMMARY:Daniel Dubois vs Joseph Parker
+LOCATION:Co-op Live\, Manchester\, United Kingdom
+DESCRIPTION:LIVE : DAZN\n\n• Daniel Dubois Vs. Joseph Parker\n• Lewis E
+ dmondson Vs. Bradley Rea\n• Louie O'Doherty Vs. Michael Gomez Jr.
+URL:https://www.boxingscene.com/events/daniel-dubois-vs-joseph-parker-2
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daniel Dubois vs Joseph Parker
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daniel Dubois vs Joseph Parker
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:boxcal-1000004809@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261228T175512Z
+LAST-MODIFIED:20261228T175512Z
+DTSTART;TZID=Asia/Bangkok:20270131T080000
+DTEND;TZID=Asia/Bangkok:20270131T120000
+SUMMARY:Lindolfo Delgado vs Arthur Biyarslanov
+LOCATION:BleauLive Theater at Fontainebleau Las Vegas\, Las Vegas\, Nevada
+DESCRIPTION:LIVE : DAZN\n\n• Lindolfo Delgado Vs. Arthur Biyarslanov\n•
+  Albert Gonzalez Vs. Sebastian Hernandez Reyes
+URL:https://www.boxingscene.com/events/lindolfo-delgado-vs-arthur-biyarslan
+ ov
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lindolfo Delgado vs Arthur Biyarslanov
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lindolfo Delgado vs Arthur Biyarslanov
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:boxcal-1000004764@boxingscene.com
 SEQUENCE:0
 DTSTAMP:20261221T191009Z
@@ -464,6 +539,54 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Junto Nakatani vs Ramon Cardenas
 TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:boxcal-1000004811@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261228T175512Z
+LAST-MODIFIED:20261228T175512Z
+DTSTART;TZID=Asia/Bangkok:20270228T080000
+DTEND;TZID=Asia/Bangkok:20270228T120000
+SUMMARY:Jaron Ennis vs Josh Kelly
+LOCATION:State Farm Arena\, Atlanta\, Georgia
+DESCRIPTION:LIVE : DAZN\n\n• Jaron Ennis Vs. Josh Kelly
+URL:https://www.boxingscene.com/events/jaron-ennis-vs-josh-kelly
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaron Ennis vs Josh Kelly
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaron Ennis vs Josh Kelly
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:boxcal-1000004812@boxingscene.com
+SEQUENCE:0
+DTSTAMP:20261228T175512Z
+LAST-MODIFIED:20261228T175512Z
+DTSTART;TZID=Asia/Bangkok:20270307T020000
+DTEND;TZID=Asia/Bangkok:20270307T060000
+SUMMARY:Chris Eubank Jr. vs Kell Brook
+LOCATION:AO Arena\, Manchester\, United Kingdom
+DESCRIPTION:BOXXER\nLIVE : DAZN\n\n• Chris Eubank Jr. Vs. Kell Brook
+URL:https://www.boxingscene.com/events/chris-eubank-jr-vs-kell-brook
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chris Eubank Jr. vs Kell Brook
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chris Eubank Jr. vs Kell Brook
+TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
