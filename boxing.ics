@@ -327,16 +327,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000062@boxingscene.com
-SEQUENCE:2
-DTSTAMP:20261228T174004Z
-LAST-MODIFIED:20261228T174004Z
+SEQUENCE:3
+DTSTAMP:20261228T181007Z
+LAST-MODIFIED:20261228T181007Z
 DTSTART;TZID=Asia/Bangkok:20270110T070000
 DTEND;TZID=Asia/Bangkok:20270110T110000
 SUMMARY:Amanda Serrano vs Skye Falzon
 LOCATION:Coliseo de Puerto Rico\, San Juan\, Puerto Rico
-DESCRIPTION:LIVE : DAZN\n\n• Amanda Serrano Vs. Skye Falzon\n• Oscar Co
- llazo Vs. Joey Canoy\n• Shurretta Metcalf Vs. Krystal Rosado\n• Adelai
- da Ruiz Vs. LeAnna Cruz\n• Elise Soto Vs. Mia Ellis
+DESCRIPTION:LIVE : DAZN\, TNT (US)\, truTV\n\n• Amanda Serrano Vs. Skye F
+ alzon\n• Oscar Collazo Vs. Joey Canoy\n• Shurretta Metcalf Vs. Krystal
+  Rosado\n• Adelaida Ruiz Vs. LeAnna Cruz\n• Elise Soto Vs. Mia Ellis\n
+ • Alexis Chaparro Vs. Daine Smikle
 URL:https://www.boxingscene.com/events/amanda-serrano-vs-skye-falzon
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -492,15 +493,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004787@boxingscene.com
-SEQUENCE:2
-DTSTAMP:20261216T125505Z
-LAST-MODIFIED:20261216T125505Z
+SEQUENCE:3
+DTSTAMP:20261228T181007Z
+LAST-MODIFIED:20261228T181007Z
 DTSTART;TZID=Asia/Bangkok:20270207T020000
 DTEND;TZID=Asia/Bangkok:20270207T060000
 SUMMARY:Moses Itauma vs Arslanbek Makhmudov
 LOCATION:The O2 Arena\, London\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Moses Itauma Vs. Arslanbek Makhmudov\n• Ha
- mzah Sheeraz Vs. Shakiel Thompson
+ mzah Sheeraz Vs. Shakiel Thompson\n• Jono Carroll Vs. Royston Barney-Smi
+ th\n• Constantin Ursu Vs. Ben Crocker\n• Tony Curtis Vs. Matt McHale\n
+ • Harvey Smith Vs. Quaise Khademi\n• Arbnor Jashari Vs. Sonny Hardy
 URL:https://www.boxingscene.com/events/moses-itauma-vs-arslanbek-makhmudov
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -543,14 +546,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004811@boxingscene.com
-SEQUENCE:0
-DTSTAMP:20261228T175512Z
-LAST-MODIFIED:20261228T175512Z
+SEQUENCE:1
+DTSTAMP:20261228T181007Z
+LAST-MODIFIED:20261228T181007Z
 DTSTART;TZID=Asia/Bangkok:20270228T080000
 DTEND;TZID=Asia/Bangkok:20270228T120000
 SUMMARY:Jaron Ennis vs Josh Kelly
 LOCATION:State Farm Arena\, Atlanta\, Georgia
-DESCRIPTION:LIVE : DAZN\n\n• Jaron Ennis Vs. Josh Kelly
+DESCRIPTION:LIVE : DAZN\, TNT (US)\, truTV\n\n• Jaron Ennis Vs. Josh Kell
+ y
 URL:https://www.boxingscene.com/events/jaron-ennis-vs-josh-kelly
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
