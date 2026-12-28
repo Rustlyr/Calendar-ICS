@@ -327,15 +327,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000062@boxingscene.com
-SEQUENCE:1
-DTSTAMP:20261125T121707Z
-LAST-MODIFIED:20261125T121707Z
+SEQUENCE:2
+DTSTAMP:20261228T174004Z
+LAST-MODIFIED:20261228T174004Z
 DTSTART;TZID=Asia/Bangkok:20270110T070000
 DTEND;TZID=Asia/Bangkok:20270110T110000
 SUMMARY:Amanda Serrano vs Skye Falzon
 LOCATION:Coliseo de Puerto Rico\, San Juan\, Puerto Rico
 DESCRIPTION:LIVE : DAZN\n\n• Amanda Serrano Vs. Skye Falzon\n• Oscar Co
- llazo Vs. Joey Canoy\n• Shurretta Metcalf Vs. Krystal Rosado
+ llazo Vs. Joey Canoy\n• Shurretta Metcalf Vs. Krystal Rosado\n• Adelai
+ da Ruiz Vs. LeAnna Cruz\n• Elise Soto Vs. Mia Ellis
 URL:https://www.boxingscene.com/events/amanda-serrano-vs-skye-falzon
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -352,27 +353,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000063@boxingscene.com
-SEQUENCE:0
-DTSTAMP:20261122T151709Z
-LAST-MODIFIED:20261122T151709Z
+SEQUENCE:1
+DTSTAMP:20261228T174004Z
+LAST-MODIFIED:20261228T174004Z
 DTSTART;TZID=Asia/Bangkok:20270110T000000
 DTEND;TZID=Asia/Bangkok:20270110T040000
 SUMMARY:Ryan Garner vs Jazza Dickens
 LOCATION:Bournemouth International Centre\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Ryan Garner Vs. Jazza Dickens
 URL:https://www.boxingscene.com/events/ryan-garner-vs-jazza-dickens
-STATUS:CONFIRMED
-X-BOXCAL-PHASE:scheduled
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ryan Garner vs Jazza Dickens
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ryan Garner vs Jazza Dickens
-TRIGGER:PT0S
-END:VALARM
+STATUS:CANCELLED
+X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004798@boxingscene.com
@@ -451,14 +442,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004762@boxingscene.com
-SEQUENCE:0
-DTSTAMP:20261221T191009Z
-LAST-MODIFIED:20261221T191009Z
+SEQUENCE:1
+DTSTAMP:20261228T174004Z
+LAST-MODIFIED:20261228T174004Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Junto Nakatani vs Ramon Cardenas
 LOCATION:Ryogoku Kokugikan\, Tokyo\, Japan
-DESCRIPTION:LIVE : DAZN\n\n• Junto Nakatani Vs. Ramon Cardenas
+DESCRIPTION:LIVE : DAZN\n\n• Junto Nakatani Vs. Ramon Cardenas\n• Andre
+ w Moloney Vs. Kyosuke Takami\n• Anthony Olascuaga Vs. Kosuke Tomioka\n
+ • Ryusei Matsumoto Vs. Junior Zarate
 URL:https://www.boxingscene.com/events/junto-nakatani-vs-ramon-cardenas
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
