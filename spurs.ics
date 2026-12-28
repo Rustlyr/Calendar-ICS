@@ -998,9 +998,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910257@rustlyr.github.io
-SEQUENCE:7
-DTSTAMP:20261228T153201Z
-LAST-MODIFIED:20261228T153201Z
+SEQUENCE:8
+DTSTAMP:20261228T200201Z
+LAST-MODIFIED:20261228T200201Z
 DTSTART;TZID=Asia/Bangkok:20270104T070000
 DTEND;TZID=Asia/Bangkok:20270104T093000
 SUMMARY:Minnesota Timberwolves - San Antonio Spurs
@@ -1008,15 +1008,15 @@ LOCATION:Target Center\, Minneapolis\, MN
 DESCRIPTION:Minnesota Timberwolves\n- LaMelo Ball\n- Joan Beringer (Out)\n-
   Johni Broome\n- Jaylen Clark (Day-To-Day)\n- Donte DiVincenzo (Day-To-Day
  )\n- Ayo Dosunmu\n- Anthony Edwards (Out)\n- Isaiah Evans\n- Rudy Gobert\n
- - Bones Hyland (Day-To-Day)\n- Jonathan Kuminga (Day-To-Day)\n- Trey Lyles
- \n- Jaden McDaniels\n- Zyon Pullin\n- Terrence Shannon Jr. (Out)\n- Cody W
- illiams\n- Rocco Zikarsky\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq
-  Brown (Day-To-Day)\n- Carter Bryant\n- Stephon Castle\n- Julian Champagni
- e\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Har
- ris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan
-  McLaughlin (Day-To-Day)\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- 
- Devin Vassell\n- Victor Wembanyama (Day-To-Day)\nเริ่ม: จ. 4 
- ม.ค. 07:00 น. (เวลาไทย)
+ - Bones Hyland (Out)\n- Jonathan Kuminga (Day-To-Day)\n- Trey Lyles\n- Jad
+ en McDaniels\n- Zyon Pullin\n- Terrence Shannon Jr. (Out)\n- Cody Williams
+ \n- Rocco Zikarsky\n\nSan Antonio Spurs\n- Harrison Barnes\n- Maliq Brown 
+ (Day-To-Day)\n- Carter Bryant\n- Stephon Castle\n- Julian Champagnie\n- De
+ 'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- 
+ Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaug
+ hlin (Day-To-Day)\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin V
+ assell\n- Victor Wembanyama (Day-To-Day)\nเริ่ม: จ. 4 ม.ค.
+  07:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910257/spurs-timberwolves
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
