@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873158@rustlyr.github.io
-SEQUENCE:8
-DTSTAMP:20261228T004701Z
-LAST-MODIFIED:20261228T004701Z
+SEQUENCE:9
+DTSTAMP:20261228T183201Z
+LAST-MODIFIED:20261228T183201Z
 DTSTART;TZID=Asia/Bangkok:20270103T080000
 DTEND;TZID=Asia/Bangkok:20270103T111500
 SUMMARY:Los Angeles Chargers - Kansas City Chiefs
@@ -423,25 +423,25 @@ DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
   World (Out)\n\nKansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- K
  ahlil Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua
   Ezeudu\n- Justin Fields\n- Noah Gray\n- Creed Humphrey\n- Emmett Johnson\
- n- Fred Johnson (Out)\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore\n
- - Hunter Nourzad\n- Garrett Nussmeier (Out)\n- Jaydn Ott\n- Diego Pounds (
- Out)\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker 
- III\n- Xavier Worthy\n- Felix Anudike-Uzomah (Out)\n- Jeffrey Bassa\n- Nic
- k Bolton\n- Jadon Canady (Questionable)\n- Jack Cochrane\n- Chamarri Conne
- r\n- Mansoor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte\
- n- Alohi Gilman\n- Marcus Harris (Out)\n- Jaden Hicks\n- Chris Jones\n- Ge
- orge Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwa
- nkpa\n- Emmanuel Ogbah\n- D'Arco Perkins-McAllister\n- Chris Roland-Wallac
- e\n- L'Jarius Sneed\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n
- - Nohl Williams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker (Out)\n- 
- Justin Tucker\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Et
- han Downs (Injured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n
- - Jimmy Holiday (Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Jos
- h Simmons (Injured Reserve)\n- Brashard Smith (Injured Reserve)\n- Melvin 
- Smith Jr. (Injured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben Va
- nSumeren (Injured Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wil
- ey (Injured Reserve)\nเริ่ม: อา. 3 ม.ค. 08:00 น. (เ
- วลาไทย)
+ n- Fred Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore\n- Hunt
+ er Nourzad\n- Garrett Nussmeier (Active)\n- Jaydn Ott\n- Diego Pounds\n- R
+ ashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker III\n- Xa
+ vier Worthy\n- Felix Anudike-Uzomah (Out)\n- Jeffrey Bassa\n- Nick Bolton\
+ n- Jadon Canady (Questionable)\n- Jack Cochrane\n- Chamarri Conner\n- Mans
+ oor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi 
+ Gilman\n- Marcus Harris (Out)\n- Jaden Hicks\n- Chris Jones\n- George Karl
+ aftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\n- E
+ mmanuel Ogbah\n- D'Arco Perkins-McAllister\n- Chris Roland-Wallace\n- L'Ja
+ rius Sneed\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Wi
+ lliams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker (Active)\n- Justin
+  Tucker\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Do
+ wns (Injured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimm
+ y Holiday (Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simm
+ ons (Injured Reserve)\n- Brashard Smith (Injured Reserve)\n- Melvin Smith 
+ Jr. (Injured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumer
+ en (Injured Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (In
+ jured Reserve)\nเริ่ม: อา. 3 ม.ค. 08:00 น. (เวล
+ าไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
