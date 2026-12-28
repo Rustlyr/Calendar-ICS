@@ -893,9 +893,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910215@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261227T231701Z
-LAST-MODIFIED:20261227T231701Z
+SEQUENCE:12
+DTSTAMP:20261228T011501Z
+LAST-MODIFIED:20261228T011501Z
 DTSTART;TZID=Asia/Bangkok:20261230T080000
 DTEND;TZID=Asia/Bangkok:20261230T103000
 SUMMARY:Memphis Grizzlies - San Antonio Spurs
@@ -903,15 +903,15 @@ LOCATION:FedExForum\, Memphis\, TN
 DESCRIPTION:Memphis Grizzlies\n- Cameron Boozer\n- Cedric Coward\n- Zach Ed
  ey\n- Jerami Grant\n- Taylor Hendricks\n- GG Jackson (Out)\n- Ty Jerome (O
  ut)\n- Karim Lopez (Out)\n- Lawson Lovering (Day-To-Day)\n- Jahmai Mashack
- \n- Kris Murray (Day-To-Day)\n- Scotty Pippen Jr. (Day-To-Day)\n- Quinten 
- Post (Out)\n- Olivier-Maxence Prosper\n- Richie Saunders (Out)\n- Javon Sm
- all\n- Cam Spencer\n- Isaiah Stewart\n- Jaylen Wells\n\nSan Antonio Spurs\
- n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Stephon
-  Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n-
-  Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garc
- ia\n- Luke Kornet\n- Jordan McLaughlin (Out)\n- Jayden Quaintance (Out)\n-
-  Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama (Out)\nเริ่
- ม: พ. 30 ธ.ค. 08:00 น. (เวลาไทย)
+ \n- Kris Murray (Day-To-Day)\n- Scotty Pippen Jr.\n- Quinten Post (Out)\n-
+  Olivier-Maxence Prosper\n- Richie Saunders (Out)\n- Javon Small\n- Cam Sp
+ encer\n- Isaiah Stewart\n- Jaylen Wells\n\nSan Antonio Spurs\n- Harrison B
+ arnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Stephon Castle\n- Ju
+ lian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper
+ \n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Ko
+ rnet\n- Jordan McLaughlin (Out)\n- Jayden Quaintance (Out)\n- Tarris Reed 
+ Jr.\n- Devin Vassell\n- Victor Wembanyama (Out)\nเริ่ม: พ. 30 
+ ธ.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910215/spurs-grizzlies
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
