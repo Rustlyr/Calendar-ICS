@@ -48,20 +48,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261228T170201Z
-LAST-MODIFIED:20261228T170201Z
+SEQUENCE:14
+DTSTAMP:20261229T170200Z
+LAST-MODIFIED:20261229T170200Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 41 แหล่ง:\n
+DESCRIPTION:ยืนยันจากข่าว 36 แหล่ง:\n
  • NewsBreak: Local News & Alerts: Max Verstappen Is Making His Daytona 2
  4 Hour Debut and Nobody in Motorsport Expected This Kind of Move\n• Raci
  ngNews365: Max Verstappen handed Daytona 24 Hours compliment: 'It's big wo
- rds'\n• F1i.com: Verstappen gets the ultimate gift for his Daytona 24 de
- but\n• Motorsport Week: Max Verstappen set to receive special honour dur
- ing maiden Daytona 24 bow
+ rds'\n• Yahoo Sports: Rolex 24 at Daytona offers new ticket option as Ma
+ x Verstappen bump continues\n• AutoRacing1.com: IMSA News: Verstappen ex
+ pected to shatter Rolex 24 at Daytona tickets sales
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
