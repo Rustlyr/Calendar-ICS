@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873170@rustlyr.github.io
-SEQUENCE:10
-DTSTAMP:20261229T123202Z
-LAST-MODIFIED:20261229T123202Z
+SEQUENCE:11
+DTSTAMP:20261229T161701Z
+LAST-MODIFIED:20261229T161701Z
 DTSTART;TZID=Asia/Bangkok:20270104T042500
 DTEND;TZID=Asia/Bangkok:20270104T074000
 SUMMARY:San Francisco 49ers - Philadelphia Eagles
@@ -434,15 +434,15 @@ DESCRIPTION:San Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Bre
  J. Epenesa\n- Marcus Epps\n- Gabe Hall\n- Keyshawn James-Newby\n- Jonathan
   Jones (Questionable)\n- Mac McWilliams\n- Quinyon Mitchell\n- Smael Mondo
  n Jr.\n- Kenny Moore II\n- Andrew Mukuba\n- Moro Ojomo\n- Mason Reiger\n- 
- Kelee Ringo\n- Ty Robinson\n- Nolan Smith Jr.\n- Jeremiah Trotter Jr. (Dou
- btful)\n- Zion Wilson\n- Cole Wisniewski\n- Riq Woolen (Questionable)\n- J
- ake Elliott\n- Braden Mann\n- Rocco Underwood\n- Saquon Barkley (Injured R
- eserve)\n- Zack Baun (Injured Reserve)\n- Jonathan Greenard (Injured Reser
- ve)\n- Jalyx Hunt (Injured Reserve)\n- Jalen Hurts (Injured Reserve)\n- Tu
- cker Large (Out)\n- Joe Milton III (Injured Reserve)\n- Andre' Sam (Injure
- d Reserve)\n- Dontayvion Wicks (Injured Reserve)\n- Johnny Wilson (Injured
-  Reserve)\n- Byron Young (Injured Reserve)\nเริ่ม: จ. 4 ม.
- ค. 04:25 น. (เวลาไทย)
+ Kelee Ringo\n- Ty Robinson\n- Nolan Smith Jr.\n- Jeremiah Trotter Jr. (Out
+ )\n- Zion Wilson\n- Cole Wisniewski\n- Riq Woolen (Questionable)\n- Jake E
+ lliott\n- Braden Mann\n- Rocco Underwood\n- Saquon Barkley (Injured Reserv
+ e)\n- Zack Baun (Injured Reserve)\n- Jonathan Greenard (Injured Reserve)\n
+ - Jalyx Hunt (Injured Reserve)\n- Jalen Hurts (Injured Reserve)\n- Tucker 
+ Large (Out)\n- Joe Milton III (Injured Reserve)\n- Andre' Sam (Injured Res
+ erve)\n- Dontayvion Wicks (Injured Reserve)\n- Johnny Wilson (Injured Rese
+ rve)\n- Byron Young (Injured Reserve)\nเริ่ม: จ. 4 ม.ค. 04
+ :25 น. (เวลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
