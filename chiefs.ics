@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873158@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261228T230201Z
-LAST-MODIFIED:20261228T230201Z
+SEQUENCE:12
+DTSTAMP:20261229T121701Z
+LAST-MODIFIED:20261229T121701Z
 DTSTART;TZID=Asia/Bangkok:20270103T080000
 DTEND;TZID=Asia/Bangkok:20270103T111500
 SUMMARY:Los Angeles Chargers - Kansas City Chiefs
@@ -403,43 +403,44 @@ LOCATION:SoFi Stadium\, Inglewood\, CA
 DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
  asz (Injured Reserve)\n- Jake Browning\n- Travis Burke\n- Derius Davis\n- 
  Greg Desrosiers Jr.\n- Oronde Gadsden\n- Omarion Hampton\n- Alex Harkey\n-
-  Tre' Harris (Out)\n- Justin Herbert\n- Patrick Herbert\n- Quentin Johnsto
- n\n- Charlie Kolar\n- KeAndre Lambert-Smith\n- Scott Matlock\n- Ladd McCon
- key\n- Jaleel McLaughlin\n- Keaton Mitchell\n- David Njoku\n- Trey Pipkins
-  III\n- Jake Slaughter\n- Jacob Spomer\n- Cole Strange\n- Logan Taylor\n- 
- DJ Uiagalelei\n- Kimani Vidal\n- Myles Adams\n- Jalyn Armour-Davis\n- Nick
-  Barrett\n- Jamaree Caldwell\n- Andre Carter II\n- Troy Dye\n- Justin Eboi
- gbe\n- Cam Hart\n- Daiyan Henley (Out)\n- Donte Jackson\n- Derwin James Jr
- .\n- Tony Jefferson\n- Kyu Blu Kelly\n- Khalil Mack\n- Akheem Mesidor\n- R
- J Mickens (Out)\n- Elijah Molden\n- Caleb Murphy\n- Del'Shawn Phillips\n- 
- Rodney Shelley (Injured Reserve)\n- Avery Smith\n- Genesis Smith\n- Tarhee
- b Still\n- Teair Tart (Questionable)\n- Dalvin Tomlinson\n- Tuli Tuipulotu
- \n- Marlowe Wax\n- Isas Waxter\n- Kendall Williamson\n- Cameron Dicker\n- 
- Josh Harris\n- JK Scott\n- Alec Ingold (Injured Reserve)\n- Trey Lance (In
- jured Reserve)\n- Deane Leonard (Injured Reserve)\n- Trevor Penning (Injur
- ed Reserve)\n- Denzel Perryman (Injured Reserve)\n- Rashawn Slater (Injure
- d Reserve)\n- Branson Taylor (Injured Reserve)\n- Brenen Thompson (Injured
-  Reserve)\n- Isaiah World (Out)\n\nKansas City Chiefs\n- Cyrus Allen\n- An
- drew Armstrong\n- Kahlil Benson\n- Jake Briningstool\n- Mike Caliendo\n- J
- osh Downs\n- Joshua Ezeudu\n- Justin Fields\n- Noah Gray\n- Creed Humphrey
- \n- Emmett Johnson\n- Fred Johnson\n- Travis Kelce\n- Patrick Mahomes\n- J
- aylon Moore\n- Hunter Nourzad\n- Garrett Nussmeier\n- Jaydn Ott\n- Diego P
- ounds\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker
-  III\n- Xavier Worthy\n- Felix Anudike-Uzomah (Out)\n- Jeffrey Bassa\n- Ni
- ck Bolton\n- Jadon Canady (Questionable)\n- Jack Cochrane\n- Chamarri Conn
- er\n- Mansoor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillotte
- \n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n- George 
- Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwankpa\
- n- Chris Roland-Wallace\n- L'Jarius Sneed\n- R Mason Thomas\n- Khyiris Ton
- ga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Araiza\n- Har
- rison Butker\n- Justin Tucker\n- James Winchester\n- Jeff Caldwell (Injure
- d Reserve)\n- Ethan Downs (Injured Reserve)\n- John Michael Gyllenborg (In
- jured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen Royals (Injured
-  Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smith (Injured Res
- erve)\n- Melvin Smith Jr. (Injured Reserve)\n- Tyquan Thornton (Injured Re
- serve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko (Injured Reser
- ve)\n- Jared Wiley (Injured Reserve)\nเริ่ม: อา. 3 ม.ค. 
- 08:00 น. (เวลาไทย)
+  Tre' Harris (Questionable)\n- Justin Herbert\n- Patrick Herbert\n- Quenti
+ n Johnston\n- Charlie Kolar\n- KeAndre Lambert-Smith\n- Scott Matlock\n- L
+ add McConkey\n- Jaleel McLaughlin\n- Keaton Mitchell\n- David Njoku\n- Tre
+ y Pipkins III\n- Jake Slaughter\n- Jacob Spomer\n- Cole Strange\n- Logan T
+ aylor\n- DJ Uiagalelei\n- Kimani Vidal\n- Myles Adams\n- Jalyn Armour-Davi
+ s\n- Nick Barrett\n- Jamaree Caldwell\n- Andre Carter II\n- Troy Dye\n- Ju
+ stin Eboigbe\n- Cam Hart\n- Daiyan Henley (Questionable)\n- Donte Jackson\
+ n- Derwin James Jr.\n- Tony Jefferson\n- Kyu Blu Kelly\n- Khalil Mack\n- A
+ kheem Mesidor\n- RJ Mickens (Questionable)\n- Elijah Molden\n- Caleb Murph
+ y\n- Del'Shawn Phillips\n- Rodney Shelley (Injured Reserve)\n- Avery Smith
+ \n- Genesis Smith\n- Tarheeb Still\n- Teair Tart (Questionable)\n- Dalvin 
+ Tomlinson\n- Tuli Tuipulotu\n- Marlowe Wax\n- Isas Waxter\n- Kendall Willi
+ amson\n- Cameron Dicker\n- Josh Harris\n- JK Scott\n- Alec Ingold (Injured
+  Reserve)\n- Trey Lance (Injured Reserve)\n- Deane Leonard (Injured Reserv
+ e)\n- Trevor Penning (Injured Reserve)\n- Denzel Perryman (Injured Reserve
+ )\n- Rashawn Slater (Injured Reserve)\n- Branson Taylor (Injured Reserve)\
+ n- Brenen Thompson (Injured Reserve)\n- Isaiah World (Out)\n\nKansas City 
+ Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil Benson\n- Jake Brining
+ stool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeudu\n- Justin Fields\n- 
+ Noah Gray\n- Creed Humphrey\n- Emmett Johnson\n- Fred Johnson\n- Travis Ke
+ lce\n- Patrick Mahomes\n- Jaylon Moore\n- Hunter Nourzad\n- Garrett Nussme
+ ier\n- Jaydn Ott\n- Diego Pounds\n- Rashee Rice\n- Trey Smith\n- Kingsley 
+ Suamataia\n- Kenneth Walker III\n- Xavier Worthy\n- Felix Anudike-Uzomah (
+ Doubtful)\n- Jeffrey Bassa\n- Nick Bolton\n- Jadon Canady (Questionable)\n
+ - Jack Cochrane\n- Chamarri Conner\n- Mansoor Delane\n- Bryson Eason\n- Kr
+ istian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden
+  Hicks\n- Chris Jones\n- George Karlaftis\n- Cooper McDonald\n- Omarr Norm
+ an-Lott (Questionable)\n- Xavier Nwankpa\n- Chris Roland-Wallace\n- L'Jari
+ us Sneed\n- R Mason Thomas\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Will
+ iams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker\n- Justin Tucker\n- 
+ James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injure
+ d Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (
+ Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (Injure
+ d Reserve)\n- Brashard Smith (Injured Reserve)\n- Melvin Smith Jr. (Injure
+ d Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured
+  Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reser
+ ve)\nเริ่ม: อา. 3 ม.ค. 08:00 น. (เวลาไทย
+ )
 URL:https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
