@@ -883,16 +883,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-spacex-0825dab9-0f0f-4855-818e-3e88038d5799@rustlyr.github.io
-SEQUENCE:6
-DTSTAMP:20261229T123202Z
-LAST-MODIFIED:20261229T123202Z
+SEQUENCE:7
+DTSTAMP:20261229T161701Z
+LAST-MODIFIED:20261229T161701Z
 DTSTART;TZID=Asia/Bangkok:20261230T082811
 DTEND;TZID=Asia/Bangkok:20261230T092811
 SUMMARY:Falcon 9 · USSF-494
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:ถ่ายทอดสด:\nhttps://www.youtube.com/watch?v=u
- IQvVStUl_k\nhttps://x.com/i/broadcasts/2VNzaXJAnLvKld\nเริ่ม: 
- พ. 30 ธ.ค. 08:28 น. (เวลาไทย)
+ IQvVStUl_k\nhttps://www.youtube.com/watch?v=kHD2ATjdk3g\nhttps://x.com/i/b
+ roadcasts/2VNzaXJAnLvKld\nเริ่ม: พ. 30 ธ.ค. 08:28 น. (
+ เวลาไทย)
 URL:https://www.youtube.com/watch?v=uIQvVStUl_k
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
