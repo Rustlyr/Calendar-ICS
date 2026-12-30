@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873170@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261230T220201Z
-LAST-MODIFIED:20261230T220201Z
+SEQUENCE:15
+DTSTAMP:20261230T223201Z
+LAST-MODIFIED:20261230T223201Z
 DTSTART;TZID=Asia/Bangkok:20270104T042500
 DTEND;TZID=Asia/Bangkok:20270104T074000
 SUMMARY:San Francisco 49ers - Philadelphia Eagles
@@ -409,14 +409,14 @@ DESCRIPTION:San Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Bre
  eebo Samuel Sr. (Questionable)\n- Jordan Watkins\n- Trent Williams\n- Bray
  den Willis\n- Carver Willis\n- Nick Bosa\n- Ji'Ayir Brown (Questionable)\n
  - DeForest Buckner\n- Ashtyn Davis\n- Jaden Dugger\n- Luke Gifford\n- Jale
- n Graham\n- Renardo Green\n- Dre Greenlaw\n- Romello Height (Injured Reser
- ve)\n- Nate Hobbs\n- McKinnley Jackson\n- Khalid Kareem\n- Deommodore Leno
- ir (Questionable)\n- Siran Neal\n- Osa Odighizuwa\n- Ogbo Okoronkwo\n- Eph
- esians Prysock\n- Marques Sigle\n- Upton Stout\n- James Thompson Jr.\n- Se
- bastian Valdez\n- Garret Wallow\n- Fred Warner\n- Keion White\n- Mykel Wil
- liams (Questionable)\n- Eddy Pineiro\n- Corliss Waitman\n- Jon Weeks\n- Al
- fred Collins (Injured Reserve)\n- Andrew Farmer II (Injured Reserve)\n- Da
- rrick Forrest (Injured Reserve)\n- Isaac Guerendo (Out)\n- Gracen Halton (
+ n Graham\n- Renardo Green\n- Dre Greenlaw\n- Nate Hobbs\n- McKinnley Jacks
+ on\n- Khalid Kareem\n- Deommodore Lenoir (Questionable)\n- Siran Neal\n- O
+ sa Odighizuwa\n- Ogbo Okoronkwo\n- Ephesians Prysock\n- Marques Sigle\n- U
+ pton Stout\n- James Thompson Jr.\n- Sebastian Valdez\n- Garret Wallow\n- F
+ red Warner\n- Keion White\n- Mykel Williams (Questionable)\n- Eddy Pineiro
+ \n- Corliss Waitman\n- Jon Weeks\n- Alfred Collins (Injured Reserve)\n- An
+ drew Farmer II (Injured Reserve)\n- Darrick Forrest (Injured Reserve)\n- I
+ saac Guerendo (Out)\n- Gracen Halton (Injured Reserve)\n- Romello Height (
  Injured Reserve)\n- Mikail Kamara (Injured Reserve)\n- Christian Kirk (Inj
  ured Reserve)\n- Nick Martin (Injured Reserve)\n- Colton McKivitz (Injured
   Reserve)\n- Malik Mustapha (Injured Reserve)\n- Sam Okuayinonu (Injured R
