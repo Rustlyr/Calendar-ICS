@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873158@rustlyr.github.io
-SEQUENCE:15
-DTSTAMP:20261229T220201Z
-LAST-MODIFIED:20261229T220201Z
+SEQUENCE:16
+DTSTAMP:20261230T040201Z
+LAST-MODIFIED:20261230T040201Z
 DTSTART;TZID=Asia/Bangkok:20270103T080000
 DTEND;TZID=Asia/Bangkok:20270103T111500
 SUMMARY:Los Angeles Chargers - Kansas City Chiefs
@@ -413,12 +413,12 @@ DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
  n- Derwin James Jr.\n- Tony Jefferson\n- Kyu Blu Kelly\n- Khalil Mack\n- A
  kheem Mesidor\n- RJ Mickens (Questionable)\n- Elijah Molden\n- Caleb Murph
  y\n- Del'Shawn Phillips\n- Rodney Shelley (Injured Reserve)\n- Avery Smith
- \n- Genesis Smith\n- Tarheeb Still\n- Teair Tart (Injured Reserve)\n- Dalv
- in Tomlinson\n- Tuli Tuipulotu\n- Marlowe Wax\n- Isas Waxter\n- Kendall Wi
- lliamson\n- Cameron Dicker\n- Josh Harris\n- JK Scott\n- Alec Ingold (Inju
- red Reserve)\n- Trey Lance (Injured Reserve)\n- Deane Leonard (Injured Res
- erve)\n- Trevor Penning (Injured Reserve)\n- Denzel Perryman (Injured Rese
- rve)\n- Rashawn Slater (Injured Reserve)\n- Branson Taylor (Injured Reserv
+ \n- Genesis Smith\n- Tarheeb Still\n- Dalvin Tomlinson\n- Tuli Tuipulotu\n
+ - Marlowe Wax\n- Isas Waxter\n- Kendall Williamson\n- Cameron Dicker\n- Jo
+ sh Harris\n- JK Scott\n- Alec Ingold (Injured Reserve)\n- Trey Lance (Inju
+ red Reserve)\n- Deane Leonard (Injured Reserve)\n- Trevor Penning (Injured
+  Reserve)\n- Denzel Perryman (Injured Reserve)\n- Rashawn Slater (Injured 
+ Reserve)\n- Teair Tart (Injured Reserve)\n- Branson Taylor (Injured Reserv
  e)\n- Brenen Thompson (Injured Reserve)\n- Isaiah World (Out)\n\nKansas Ci
  ty Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil Benson\n- Jake Brin
  ingstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeudu\n- Justin Fields\
