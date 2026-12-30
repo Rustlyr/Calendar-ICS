@@ -842,16 +842,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401879188@rustlyr.github.io
-SEQUENCE:13
-DTSTAMP:20261230T201701Z
-LAST-MODIFIED:20261230T201701Z
+SEQUENCE:14
+DTSTAMP:20261230T203501Z
+LAST-MODIFIED:20261230T203501Z
 DTSTART;TZID=Asia/Bangkok:20261231T023000
 DTEND;TZID=Asia/Bangkok:20261231T043000
 SUMMARY:Manchester United - Sunderland
 LOCATION:Old Trafford\, Manchester\, England
-DESCRIPTION:LIVE : HT\n1-0\n\n1st Half 1-0\n\nGoals:\n2' Marcus Rashford ·
-  Manchester United\nเริ่ม: พฤ. 31 ธ.ค. 02:30 น. (เ
- วลาไทย)
+DESCRIPTION:LIVE : 46'\n1-0\n\n1st Half 1-0\n2nd Half 0-0\n\nGoals:\n2' Mar
+ cus Rashford · Manchester United\nเริ่ม: พฤ. 31 ธ.ค. 02
+ :30 น. (เวลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401879188
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
