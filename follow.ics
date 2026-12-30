@@ -18,20 +18,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:9
-DTSTAMP:20261225T170202Z
-LAST-MODIFIED:20261225T170202Z
+SEQUENCE:10
+DTSTAMP:20261230T170201Z
+LAST-MODIFIED:20261230T170201Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
 SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
 LOCATION:Bojangles Coliseum\, Charlotte\, North Carolina\, United States
-DESCRIPTION:ยืนยันจากข่าว 5 แหล่ง:\n•
+DESCRIPTION:ยืนยันจากข่าว 4 แหล่ง:\n•
   Operativ Məlumat Mərkəzi: Tsarukyan to face Henry Cejudo at RAF 17\n
  • MMA Sucka: Tsarukyan and Cejudo Agree on 168 Pounds for RAF 17 Clash\n
- • Yahoo Sports: Arman Tsarukyan vs. Henry Cejudo headlines RAF 17 in Cha
- rlotte\n• Heavy.com: Henry Cejudo vs. Arman Tsarukyan Announced for RAF 
- 17\nเริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย
- )
+ • Yahoo Sports: Henry Cejudo vs. Arman Tsarukyan Announced for RAF 17\n
+ • MMA Fighting: Henry Cejudo vs. Arman Tsarukyan headlines RAF 17\nเ
+ ริ่ม: อา. 24 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_17
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -48,20 +47,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:14
-DTSTAMP:20261229T170200Z
-LAST-MODIFIED:20261229T170200Z
+SEQUENCE:15
+DTSTAMP:20261230T170201Z
+LAST-MODIFIED:20261230T170201Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 36 แหล่ง:\n
- • NewsBreak: Local News & Alerts: Max Verstappen Is Making His Daytona 2
- 4 Hour Debut and Nobody in Motorsport Expected This Kind of Move\n• Raci
- ngNews365: Max Verstappen handed Daytona 24 Hours compliment: 'It's big wo
- rds'\n• Yahoo Sports: Rolex 24 at Daytona offers new ticket option as Ma
- x Verstappen bump continues\n• AutoRacing1.com: IMSA News: Verstappen ex
- pected to shatter Rolex 24 at Daytona tickets sales
+DESCRIPTION:ยืนยันจากข่าว 40 แหล่ง:\n
+ • ftnnews.com: Max Verstappen Set for Rolex 24 at Daytona Debut in 2027\
+ n• RacingNews365: Max Verstappen handed Daytona 24 Hours compliment: 'It
+ 's big words'\n• Daytona Beach News-Journal: Max Verstappen drives ticke
+ t sales for Rolex 24 at Daytona\n• AutoRacing1.com: IMSA News: Verstappe
+ n expected to shatter Rolex 24 at Daytona tickets sales
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
