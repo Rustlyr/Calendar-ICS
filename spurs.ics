@@ -893,26 +893,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910215@rustlyr.github.io
-SEQUENCE:17
-DTSTAMP:20261230T001701Z
-LAST-MODIFIED:20261230T001701Z
+SEQUENCE:18
+DTSTAMP:20261230T011501Z
+LAST-MODIFIED:20261230T011501Z
 DTSTART;TZID=Asia/Bangkok:20261230T080000
 DTEND;TZID=Asia/Bangkok:20261230T103000
 SUMMARY:Memphis Grizzlies - San Antonio Spurs
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:Memphis Grizzlies\n- Cameron Boozer\n- Cedric Coward\n- Zach Ed
- ey\n- Jerami Grant\n- Taylor Hendricks\n- GG Jackson (Out)\n- Ty Jerome (O
- ut)\n- Karim Lopez (Out)\n- Lawson Lovering (Day-To-Day)\n- Jahmai Mashack
- \n- Kris Murray (Out)\n- Scotty Pippen Jr.\n- Quinten Post (Out)\n- Olivie
- r-Maxence Prosper\n- Richie Saunders (Out)\n- Javon Small\n- Cam Spencer\n
- - Isaiah Stewart\n- Jaylen Wells\n\nSan Antonio Spurs\n- Harrison Barnes\n
- - Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Stephon Castle\n- Julian Ch
- ampagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tob
- ias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n-
-  Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin 
- Vassell\n- Victor Wembanyama\nเริ่ม: พ. 30 ธ.ค. 08:00 น.
-  (เวลาไทย)
-URL:https://www.espn.com/nba/game/_/gameId/401910215/spurs-grizzlies
+DESCRIPTION:LIVE : 9:19 - 1st\n3-7\n\nQ1 3-7\nเริ่ม: พ. 30 ธ.
+ ค. 08:00 น. (เวลาไทย)
+URL:https://www.espn.com/nba/game?gameId=401910215
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
