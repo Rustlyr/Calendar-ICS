@@ -918,15 +918,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910226@rustlyr.github.io
-SEQUENCE:34
-DTSTAMP:20261231T190501Z
-LAST-MODIFIED:20261231T190501Z
+SEQUENCE:35
+DTSTAMP:20261231T191001Z
+LAST-MODIFIED:20261231T191001Z
 DTSTART;TZID=Asia/Bangkok:20270101T010000
 DTEND;TZID=Asia/Bangkok:20270101T033000
 SUMMARY:Charlotte Hornets - San Antonio Spurs
 LOCATION:Spectrum Center\, Charlotte\, NC
-DESCRIPTION:LIVE : 3:16 - 2nd\n49-44\n\nQ1 29-24\nQ2 20-20\nเริ่ม
- : ศ. 1 ม.ค. 01:00 น. (เวลาไทย)
+DESCRIPTION:LIVE : Halftime\n58-55\n\nQ1 29-24\nQ2 29-31\nเริ่ม: 
+ ศ. 1 ม.ค. 01:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game?gameId=401910226
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -1012,9 +1012,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910277@rustlyr.github.io
-SEQUENCE:2
-DTSTAMP:20261231T151700Z
-LAST-MODIFIED:20261231T151700Z
+SEQUENCE:3
+DTSTAMP:20261231T191001Z
+LAST-MODIFIED:20261231T191001Z
 DTSTART;TZID=Asia/Bangkok:20270107T080000
 DTEND;TZID=Asia/Bangkok:20270107T103000
 SUMMARY:San Antonio Spurs - Indiana Pacers
@@ -1025,11 +1025,11 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day
  son (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jay
  den Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembany
  ama\n\nIndiana Pacers\n- Kobe Brown\n- Johnny Furphy\n- Tyrese Haliburton 
- (Out)\n- Jay Huff\n- Quenton Jackson (Out)\n- T.J. McConnell (Day-To-Day)\
- n- Larry Nance Jr.\n- Andrew Nembhard\n- Aaron Nesmith\n- Kelly Oubre Jr.\
- n- Ben Sheppard (Out)\n- Pascal Siakam\n- Jalen Slawson\n- Braden Smith\n-
-  Obi Toppin\n- Jarace Walker\n- Blake Wesley\n- Ivica Zubac\nเริ่
- ม: พฤ. 7 ม.ค. 08:00 น. (เวลาไทย)
+ (Out)\n- Jay Huff\n- Quenton Jackson (Out)\n- T.J. McConnell\n- Larry Nanc
+ e Jr.\n- Andrew Nembhard\n- Aaron Nesmith\n- Kelly Oubre Jr.\n- Ben Sheppa
+ rd (Out)\n- Pascal Siakam\n- Jalen Slawson\n- Braden Smith\n- Obi Toppin\n
+ - Jarace Walker\n- Blake Wesley\n- Ivica Zubac\nเริ่ม: พฤ. 7
+  ม.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910277/pacers-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
