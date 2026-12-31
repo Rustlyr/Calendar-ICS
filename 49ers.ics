@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-25-401873170@rustlyr.github.io
-SEQUENCE:21
-DTSTAMP:20261231T200201Z
-LAST-MODIFIED:20261231T200201Z
+SEQUENCE:22
+DTSTAMP:20261231T220201Z
+LAST-MODIFIED:20261231T220201Z
 DTSTART;TZID=Asia/Bangkok:20270104T042500
 DTEND;TZID=Asia/Bangkok:20270104T074000
 SUMMARY:San Francisco 49ers - Philadelphia Eagles
@@ -426,26 +426,27 @@ DESCRIPTION:San Francisco 49ers\n- Keenan Allen\n- Kaelon Black\n- Jake Bre
  n- Nick Zakelj (Injured Reserve)\n\nPhiladelphia Eagles\n- Markel Bell\n- 
  Tank Bigsby\n- Grant Calcaterra\n- Darius Cooper (Questionable)\n- Ajani C
  ornelius\n- Britain Covey\n- Landon Dickerson (Questionable)\n- AJ Dillon\
- n- Zach Ertz\n- Erik Ezukanma\n- Dallas Goedert\n- Lane Johnson (Out)\n- D
- rew Kendall\n- Willie Lampkin\n- Makai Lemon\n- Jordan Mailata (Questionab
- le)\n- Tanner McKee\n- Elijah Moore\n- Micah Morris\n- Johnny Mundt\n- Joh
- n Ojukwu\n- Cole Payton\n- Will Shipley (Questionable)\n- DeVonta Smith (Q
- uestionable)\n- Carson Steele\n- Tyler Steen (Questionable)\n- Eli Stowers
- \n- Chance Campbell\n- Jihaad Campbell (Questionable)\n- Jalen Carter (Que
- stionable)\n- Michael Carter II\n- Junior Colson\n- Cooper DeJean\n- Arnol
- d Ebiketie\n- A.J. Epenesa\n- Marcus Epps (Injured Reserve)\n- Gabe Hall\n
- - Keyshawn James-Newby\n- Jonathan Jones (Questionable)\n- Mac McWilliams\
- n- Quinyon Mitchell (Questionable)\n- Smael Mondon Jr.\n- Kenny Moore II (
- Questionable)\n- Andrew Mukuba\n- Moro Ojomo (Questionable)\n- Mason Reige
- r\n- Kelee Ringo\n- Ty Robinson\n- Nolan Smith Jr. (Questionable)\n- Zion 
- Wilson\n- Cole Wisniewski\n- Riq Woolen (Questionable)\n- Jake Elliott\n- 
- Braden Mann\n- Rocco Underwood\n- Saquon Barkley (Injured Reserve)\n- Zack
-  Baun (Injured Reserve)\n- Jonathan Greenard (Injured Reserve)\n- Jalyx Hu
- nt (Injured Reserve)\n- Jalen Hurts (Injured Reserve)\n- Tucker Large (Out
- )\n- Joe Milton III (Injured Reserve)\n- Andre' Sam (Injured Reserve)\n- J
- eremiah Trotter Jr. (Injured Reserve)\n- Dontayvion Wicks (Injured Reserve
- )\n- Johnny Wilson (Injured Reserve)\n- Byron Young (Injured Reserve)\nเ
- ริ่ม: จ. 4 ม.ค. 04:25 น. (เวลาไทย)
+ n- Zach Ertz\n- Erik Ezukanma\n- Dallas Goedert\n- Emmanuel Henderson Jr.\
+ n- Lane Johnson (Out)\n- Drew Kendall\n- Willie Lampkin\n- Makai Lemon\n- 
+ Jordan Mailata (Questionable)\n- Tanner McKee\n- Elijah Moore\n- Micah Mor
+ ris\n- Johnny Mundt\n- John Ojukwu\n- Cole Payton\n- Will Shipley (Questio
+ nable)\n- DeVonta Smith (Questionable)\n- Carson Steele\n- Tyler Steen (Qu
+ estionable)\n- Eli Stowers\n- Chance Campbell\n- Jihaad Campbell (Question
+ able)\n- Jalen Carter (Questionable)\n- Michael Carter II\n- Junior Colson
+ \n- Cooper DeJean\n- Arnold Ebiketie\n- A.J. Epenesa\n- Gabe Hall\n- Keysh
+ awn James-Newby\n- Jonathan Jones (Questionable)\n- Mac McWilliams\n- Quin
+ yon Mitchell (Questionable)\n- Smael Mondon Jr.\n- Kenny Moore II (Questio
+ nable)\n- Andrew Mukuba\n- Moro Ojomo (Questionable)\n- Mason Reiger\n- Ke
+ lee Ringo\n- Ty Robinson\n- Nolan Smith Jr. (Questionable)\n- Zion Wilson\
+ n- Cole Wisniewski\n- Riq Woolen (Questionable)\n- Jake Elliott\n- Braden 
+ Mann\n- Rocco Underwood\n- Saquon Barkley (Injured Reserve)\n- Zack Baun (
+ Injured Reserve)\n- Marcus Epps (Injured Reserve)\n- Jonathan Greenard (In
+ jured Reserve)\n- Jalyx Hunt (Injured Reserve)\n- Jalen Hurts (Injured Res
+ erve)\n- Tucker Large (Out)\n- Joe Milton III (Injured Reserve)\n- Andre' 
+ Sam (Injured Reserve)\n- Jeremiah Trotter Jr. (Injured Reserve)\n- Dontayv
+ ion Wicks (Injured Reserve)\n- Johnny Wilson (Injured Reserve)\n- Byron Yo
+ ung (Injured Reserve)\nเริ่ม: จ. 4 ม.ค. 04:25 น. (เว
+ ลาไทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
