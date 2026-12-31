@@ -918,25 +918,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910226@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261231T151700Z
-LAST-MODIFIED:20261231T151700Z
+SEQUENCE:21
+DTSTAMP:20261231T181501Z
+LAST-MODIFIED:20261231T181501Z
 DTSTART;TZID=Asia/Bangkok:20270101T010000
 DTEND;TZID=Asia/Bangkok:20270101T033000
 SUMMARY:Charlotte Hornets - San Antonio Spurs
 LOCATION:Spectrum Center\, Charlotte\, NC
-DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen\n- Christia
- n Anderson\n- Kylan Boswell\n- Moussa Diabate\n- PJ Hall\n- Sion James\n- 
- Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam McNeeley\n- Brandon Miller\
- n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n- Dennis Schroder\n- Hanne
- s Steinbach\n- Coby White (Out)\n- Grant Williams (Out)\n\nSan Antonio Spu
- rs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Step
- hon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie
- \n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones G
- arcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Ta
- rris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: ศ.
-  1 ม.ค. 01:00 น. (เวลาไทย)
-URL:https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets
+DESCRIPTION:LIVE : 8:09 - 1st\n8-7\n\nQ1 8-7\nเริ่ม: ศ. 1 ม.
+ ค. 01:00 น. (เวลาไทย)
+URL:https://www.espn.com/nba/game?gameId=401910226
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
 BEGIN:VALARM
