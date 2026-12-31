@@ -918,9 +918,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910226@rustlyr.github.io
-SEQUENCE:19
-DTSTAMP:20261230T001701Z
-LAST-MODIFIED:20261230T001701Z
+SEQUENCE:20
+DTSTAMP:20261231T151700Z
+LAST-MODIFIED:20261231T151700Z
 DTSTART;TZID=Asia/Bangkok:20270101T010000
 DTEND;TZID=Asia/Bangkok:20270101T033000
 SUMMARY:Charlotte Hornets - San Antonio Spurs
@@ -929,13 +929,13 @@ DESCRIPTION:Charlotte Hornets\n- Michael Ajayi\n- Grayson Allen\n- Christia
  n Anderson\n- Kylan Boswell\n- Moussa Diabate\n- PJ Hall\n- Sion James\n- 
  Ryan Kalkbrenner\n- Kon Knueppel (Out)\n- Liam McNeeley\n- Brandon Miller\
  n- Royce O'Neale\n- Naz Reid\n- Tidjane Salaun\n- Dennis Schroder\n- Hanne
- s Steinbach\n- Coby White (Out)\n- Grant Williams\n\nSan Antonio Spurs\n- 
- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Stephon Ca
- stle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dy
- lan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\
- n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris R
- eed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: ศ. 1 ม
- .ค. 01:00 น. (เวลาไทย)
+ s Steinbach\n- Coby White (Out)\n- Grant Williams (Out)\n\nSan Antonio Spu
+ rs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Bryant\n- Step
+ hon Castle\n- Julian Champagnie\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie
+ \n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson (Out)\n- David Jones G
+ arcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Ta
+ rris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\nเริ่ม: ศ.
+  1 ม.ค. 01:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -1021,9 +1021,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910277@rustlyr.github.io
-SEQUENCE:1
-DTSTAMP:20261230T170201Z
-LAST-MODIFIED:20261230T170201Z
+SEQUENCE:2
+DTSTAMP:20261231T151700Z
+LAST-MODIFIED:20261231T151700Z
 DTSTART;TZID=Asia/Bangkok:20270107T080000
 DTEND;TZID=Asia/Bangkok:20270107T103000
 SUMMARY:San Antonio Spurs - Indiana Pacers
@@ -1034,11 +1034,11 @@ DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day
  son (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jay
  den Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembany
  ama\n\nIndiana Pacers\n- Kobe Brown\n- Johnny Furphy\n- Tyrese Haliburton 
- (Out)\n- Jay Huff\n- Quenton Jackson (Out)\n- T.J. McConnell\n- Larry Nanc
- e Jr.\n- Andrew Nembhard\n- Aaron Nesmith\n- Kelly Oubre Jr.\n- Ben Sheppa
- rd (Out)\n- Pascal Siakam\n- Jalen Slawson\n- Braden Smith\n- Obi Toppin\n
- - Jarace Walker\n- Blake Wesley\n- Ivica Zubac\nเริ่ม: พฤ. 7
-  ม.ค. 08:00 น. (เวลาไทย)
+ (Out)\n- Jay Huff\n- Quenton Jackson (Out)\n- T.J. McConnell (Day-To-Day)\
+ n- Larry Nance Jr.\n- Andrew Nembhard\n- Aaron Nesmith\n- Kelly Oubre Jr.\
+ n- Ben Sheppard (Out)\n- Pascal Siakam\n- Jalen Slawson\n- Braden Smith\n-
+  Obi Toppin\n- Jarace Walker\n- Blake Wesley\n- Ivica Zubac\nเริ่
+ ม: พฤ. 7 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910277/pacers-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
