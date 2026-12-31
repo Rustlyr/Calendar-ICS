@@ -16,4 +16,34 @@ TZOFFSETTO:+0700
 TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:sportcal-impact-the-14th-print-tech-signage-expo-2027@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20261231T170201Z
+LAST-MODIFIED:20261231T170201Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:The 14th Print Tech & Signage Expo 2027
+LOCATION:IMPACT Muang Thong Thani
+DESCRIPTION:อาคาร 9-10 ก้าวสู่ปีที่ 14 
+ อย่างยิ่งใหญ่ “Printtech & Signage Expo 2027
+ ” เปิดเวทีเทคโนโลยีการพิม
+ พ์ รับทิศทางอุตสาหกรรมปี 202
+ 7 Printtech & Signage Expo 2027 เดินหน้าสู่ปีท
+ ี่ 14…\nเข้าชมฟรี\nเปิด 10:00-20:00 น.
+URL:https://www.impact.co.th/en/visitors/event-calendar/exhibition-public/t
+ he-14th-print-tech-signage-expo-2027
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The 14th Print Tech & Signage Expo 2027
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The 14th Print Tech & Signage Expo 2027
+TRIGGER:PT10H0M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
