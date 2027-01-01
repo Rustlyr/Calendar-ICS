@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873158@rustlyr.github.io
-SEQUENCE:23
-DTSTAMP:20270101T220201Z
-LAST-MODIFIED:20270101T220201Z
+SEQUENCE:24
+DTSTAMP:20270101T221702Z
+LAST-MODIFIED:20270101T221702Z
 DTSTART;TZID=Asia/Bangkok:20270103T080000
 DTEND;TZID=Asia/Bangkok:20270103T111500
 SUMMARY:Los Angeles Chargers - Kansas City Chiefs
@@ -429,13 +429,13 @@ DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
   Bassa\n- Nick Bolton\n- Jadon Canady (Out)\n- Jack Cochrane\n- Chamarri C
  onner\n- Mansoor Delane\n- Bryson Eason (Out)\n- Kristian Fulton\n- Ashton
   Gillotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n
- - George Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Injured Reserv
- e)\n- Xavier Nwankpa\n- D'Arco Perkins-McAllister\n- Chris Roland-Wallace\
- n- L'Jarius Sneed (Questionable)\n- R Mason Thomas (Questionable)\n- Khyir
- is Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Araiza\
- n- Harrison Butker (Out)\n- Justin Tucker\n- James Winchester\n- Jeff Cald
- well (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John Michael Gy
- llenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Jalen Roy
+ - George Karlaftis\n- Cooper McDonald\n- Xavier Nwankpa\n- D'Arco Perkins-
+ McAllister\n- Chris Roland-Wallace\n- L'Jarius Sneed (Questionable)\n- R M
+ ason Thomas (Questionable)\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Will
+ iams\n- Peter Woods\n- Matt Araiza\n- Harrison Butker (Out)\n- Justin Tuck
+ er\n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (
+ Injured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Hol
+ iday (Injured Reserve)\n- Omarr Norman-Lott (Injured Reserve)\n- Jalen Roy
  als (Injured Reserve)\n- Josh Simmons (Injured Reserve)\n- Brashard Smith 
  (Injured Reserve)\n- Melvin Smith Jr. (Injured Reserve)\n- Tyquan Thornton
   (Injured Reserve)\n- Ben VanSumeren (Injured Reserve)\n- Matt Waletzko (I
