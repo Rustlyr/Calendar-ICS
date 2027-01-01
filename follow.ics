@@ -34,20 +34,19 @@ X-BOXCAL-PHASE:cancelled
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:16
-DTSTAMP:20261231T170201Z
-LAST-MODIFIED:20261231T170201Z
+SEQUENCE:17
+DTSTAMP:20270101T170201Z
+LAST-MODIFIED:20270101T170201Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
 DESCRIPTION:ยืนยันจากข่าว 34 แหล่ง:\n
- • Yahoo Sports: Rolex 24 Announces Historic Daytona Update Ahead of Max 
- Verstappen's Debut\n• RacingNews365: Max Verstappen impact helps Daytona
-  24 Hours achieve landmark moment\n• sports.yahoo.com: NASCAR Track Dayt
- ona Hits a First in Its History as Max Verstappen Takes Over the Rolex 24\
- n• f1oversteer.com: Max Verstappen’s Rolex 24 teammate warns F1 ace 
- ‘a lot’ of cars will overtake him at Daytona
+ • Motorsport Week: Max Verstappen helps break 24 Hours of Daytona record
+ \n• Athlon Sports: Rolex 24 Announces Historic Daytona Update Ahead of M
+ ax Verstappen’s Debut\n• Yahoo Sports: Max Verstappen’s IMSA Debut: 
+ What The 24 Hours Of Daytona Means\n• RacingNews365: Max Verstappen impa
+ ct helps Daytona 24 Hours achieve landmark moment
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
