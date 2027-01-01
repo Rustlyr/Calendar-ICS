@@ -393,9 +393,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873158@rustlyr.github.io
-SEQUENCE:20
-DTSTAMP:20261231T204701Z
-LAST-MODIFIED:20261231T204701Z
+SEQUENCE:21
+DTSTAMP:20270101T183201Z
+LAST-MODIFIED:20270101T183201Z
 DTSTART;TZID=Asia/Bangkok:20270103T080000
 DTEND;TZID=Asia/Bangkok:20270103T111500
 SUMMARY:Los Angeles Chargers - Kansas City Chiefs
@@ -427,19 +427,20 @@ DESCRIPTION:Los Angeles Chargers\n- Joe Alt\n- Kayode Awosika\n- Tyler Biad
  iego Pounds\n- Rashee Rice\n- Trey Smith\n- Kingsley Suamataia\n- Kenneth 
  Walker III\n- Xavier Worthy (Out)\n- Felix Anudike-Uzomah (Out)\n- Jeffrey
   Bassa\n- Nick Bolton\n- Jadon Canady (Out)\n- Jack Cochrane\n- Chamarri C
- onner\n- Mansoor Delane\n- Bryson Eason\n- Kristian Fulton\n- Ashton Gillo
- tte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n- Geor
- ge Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier Nwank
- pa\n- Chris Roland-Wallace\n- L'Jarius Sneed (Questionable)\n- R Mason Tho
- mas (Questionable)\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Williams\n- 
- Peter Woods\n- Matt Araiza\n- Harrison Butker\n- Justin Tucker\n- James Wi
- nchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserv
- e)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured 
- Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (Injured Reserv
- e)\n- Brashard Smith (Injured Reserve)\n- Melvin Smith Jr. (Injured Reserv
- e)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Injured Reserve
- )\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured Reserve)\nเ
- ริ่ม: อา. 3 ม.ค. 08:00 น. (เวลาไทย)
+ onner\n- Mansoor Delane\n- Bryson Eason (Out)\n- Kristian Fulton\n- Ashton
+  Gillotte\n- Alohi Gilman\n- Marcus Harris\n- Jaden Hicks\n- Chris Jones\n
+ - George Karlaftis\n- Cooper McDonald\n- Omarr Norman-Lott (Out)\n- Xavier
+  Nwankpa\n- Chris Roland-Wallace\n- L'Jarius Sneed (Questionable)\n- R Mas
+ on Thomas (Questionable)\n- Khyiris Tonga\n- Drue Tranquill\n- Nohl Willia
+ ms\n- Peter Woods\n- Matt Araiza\n- Harrison Butker (Out)\n- Justin Tucker
+ \n- James Winchester\n- Jeff Caldwell (Injured Reserve)\n- Ethan Downs (In
+ jured Reserve)\n- John Michael Gyllenborg (Injured Reserve)\n- Jimmy Holid
+ ay (Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh Simmons (In
+ jured Reserve)\n- Brashard Smith (Injured Reserve)\n- Melvin Smith Jr. (In
+ jured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanSumeren (Inj
+ ured Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley (Injured R
+ eserve)\nเริ่ม: อา. 3 ม.ค. 08:00 น. (เวลาไ
+ ทย)
 URL:https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
