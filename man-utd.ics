@@ -869,14 +869,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401878728@rustlyr.github.io
-SEQUENCE:24
-DTSTAMP:20270102T141502Z
-LAST-MODIFIED:20270102T141502Z
+SEQUENCE:25
+DTSTAMP:20270102T141701Z
+LAST-MODIFIED:20270102T141701Z
 DTSTART;TZID=Asia/Bangkok:20270102T193000
 DTEND;TZID=Asia/Bangkok:20270102T213000
 SUMMARY:Brighton & Hove Albion - Manchester United
 LOCATION:American Express Stadium\, Falmer\, England
-DESCRIPTION:LIVE : 87'\n4-2\n\n1st Half 1-0\n2nd Half 3-2\n\nGoals:\n9' Max
+DESCRIPTION:LIVE : 90'\n4-2\n\n1st Half 1-0\n2nd Half 3-2\n\nGoals:\n9' Max
  im De Cuyper · Brighton & Hove Albion\n47' Pascal Struijk (OG) · Manches
  ter United\n49' Jack Hinshelwood · Brighton & Hove Albion\n51' Bryan Mbeu
  mo · Manchester United\n69' Diego Gómez · Brighton & Hove Albion\n82' P
