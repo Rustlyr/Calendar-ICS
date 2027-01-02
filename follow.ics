@@ -111,20 +111,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:18
-DTSTAMP:20270102T091056Z
-LAST-MODIFIED:20270102T091056Z
+SEQUENCE:19
+DTSTAMP:20270102T151701Z
+LAST-MODIFIED:20270102T151701Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 36 แหล่ง:\n
- • scuderiafans.com: Two Ferrari 296 GT3 EVO cars set to challenge Max Ve
- rstappen for victory at the 2027 Daytona 24 Hours\n• Motorsport Week: Ma
- x Verstappen helps break 24 Hours of Daytona record\n• Athlon Sports: Ro
- lex 24 Announces Historic Daytona Update Ahead of Max Verstappen’s Debut
- \n• Yahoo Sports: Max Verstappen’s IMSA Debut: What The 24 Hours Of Da
- ytona Means
+DESCRIPTION:ยืนยันจากข่าว 9 แหล่ง:\n•
+  scuderiafans.com: Two Ferrari 296 GT3 EVO cars set to challenge Max Verst
+ appen for victory at the 2027 Daytona 24 Hours\n• motorsportweek.com: Ma
+ x Verstappen helps break 24 Hours of Daytona record\n• msn.com: Rolex 24
+  announces historic Daytona update ahead of Max Verstappen's debut\n• f1
+ oversteer.com: Max Verstappen’s Rolex 24 teammate warns F1 ace ‘a lot
+ ’ of cars will overtake him at Daytona
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
