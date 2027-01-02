@@ -151,15 +151,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-ufc-600062421@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261210T174527Z
-LAST-MODIFIED:20261210T174527Z
-DTSTART;TZID=Asia/Bangkok:20270117T080000
-DTEND;TZID=Asia/Bangkok:20270117T150000
+SEQUENCE:1
+DTSTAMP:20270102T170201Z
+LAST-MODIFIED:20270102T170201Z
+DTSTART;TZID=Asia/Bangkok:20270117T050000
+DTEND;TZID=Asia/Bangkok:20270117T120000
 SUMMARY:UFC Fight Night: Rodriguez vs. Garcia
-LOCATION:American Airlines Center\, Dallas\, TX United States
-DESCRIPTION:เริ่ม: อา. 17 ม.ค. 08:00 น. (เวลา
- ไทย)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:Prelims\n\n• da Lapa VS McVey\n\n• Garza VS Kazama\n\n• H
+ ughes VS Kowalkiewicz\n\n• Nzechukwu VS Ellison\n\n• Coria VS Aljarouj
+ \n\n• Spann VS Sutherland\n\n• Urbina VS Valentin\n\n• Asplund VS Sa
+ ricam\n\nMain Card\n\n• Zaynukov VS Guaylupo\n\n• Ferreira VS Mederos\
+ n\n• Neal VS Curtis\n\n• Njokuani VS Bahamondes\n\n• Rodriguez VS So
+ ldić\n\n• Rodriguez VS Garcia\nเริ่ม: อา. 17 ม.ค. 05:
+ 00 น. (เวลาไทย)
 URL:https://www.espn.com/mma/fightcenter/_/id/600062421/league/ufc
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
