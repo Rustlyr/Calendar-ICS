@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//boxcal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:คนที่ติดตาม · Arman Khamzat Verstappen
+X-WR-CALNAME:คนที่ติดตาม · Arman Khamzat Makhachev V
+ erstappen
 X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
@@ -17,36 +18,113 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:sportcal-follow-raf-16@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20270102T091056Z
+LAST-MODIFIED:20270102T091056Z
+DTSTART;TZID=Asia/Bangkok:20261220T080000
+DTEND;TZID=Asia/Bangkok:20261220T110000
+SUMMARY:Khamzat | RAF 16: Chimaev vs. Evans
+LOCATION:Nassau Coliseum\, Uniondale\, New York\, United States
+DESCRIPTION:ผล: Bo Nickal wants Khamzat Chimaev for next match followin
+ g RAF 16 win (On3)\n\nยืนยันจากข่าว 15 แหล
+ ่ง:\n• bet365: RAF 16 Results: Full results from Chimaev's defense a
+ nd O'Malleys comeback\n• bjpenn.com: Khamzat Chimaev detests UFC rule fo
+ llowing dominant RAF 16 win: “I don’t know what’s the problem with t
+ hat”\n• On3: Bo Nickal wants Khamzat Chimaev for next match following 
+ RAF 16 win\n• NDTV Sports: RAF 16 Results: Khamzat Chimaev Crushes Rasha
+ d Evans\, Bo Nickal Beats Yoel Romero
+URL:https://en.wikipedia.org/wiki/RAF_16
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khamzat | RAF 16: Chimaev vs. Evans
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khamzat | RAF 16: Chimaev vs. Evans
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sportcal-follow-news-khamzat-2026-12-25@rustlyr.github.io
+SEQUENCE:0
+DTSTAMP:20270102T091056Z
+LAST-MODIFIED:20270102T091056Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Khamzat | ALF League
+LOCATION:
+DESCRIPTION:ผล: ALF League 1 results\, video: Khamzat Chimaev vs. Micha
+ el Page\, more (Yahoo Sports)\n\nยืนยันจากข่าว 3
+  แหล่ง (ยังไม่มีหน้า Wikipedia):\n• Sp
+ orts Illustrated: Ex-UFC Champion Khamzat Chimaev Set to Grapple Released 
+ UFC Star on Christmas Day\n• MMA Mania: Khamzat Chimaev will grapple Mic
+ hael Page on Christmas Day because ALF League is stupid\n• Bloody Elbow:
+  Khamzat Chimaev set to take on Michael ‘Venom’ Page in Christmas Day 
+ main event
+URL:https://news.google.com/search?q=%22Khamzat+Chimaev%22&hl=en-US
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:final
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khamzat | ALF League
+TRIGGER:PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Khamzat | ALF League
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sportcal-follow-raf-17@rustlyr.github.io
-SEQUENCE:11
-DTSTAMP:20261231T170201Z
-LAST-MODIFIED:20261231T170201Z
+SEQUENCE:12
+DTSTAMP:20270102T091056Z
+LAST-MODIFIED:20270102T091056Z
 DTSTART;TZID=Asia/Bangkok:20270124T080000
 DTEND;TZID=Asia/Bangkok:20270124T110000
-SUMMARY:Arman | RAF 17: Tsarukyan vs. Cejudo
+SUMMARY:Makhachev | RAF 17: Makhachev vs. Jackson
 LOCATION:Bojangles Coliseum\, Charlotte\, North Carolina\, United States
-DESCRIPTION:ยกเลิก / เลื่อนออกไปยัง
- ไม่มีกำหนด\nเริ่ม: อา. 24 ม.ค. 08:00
-  น. (เวลาไทย)
+DESCRIPTION:ยืนยันจากข่าว 18 แหล่ง:\n
+ • MMANews.com: MMA News Today: Shinya Aoki Retires\, Makhachev Headlines
+  RAF 17\, Shara Chokes Mousasi\n• The Body Lock: Islam Makhachev Skips U
+ FC 336 for RAF 17: Is He Dodging Carlos Prates?\n• FightBook MMA: Islam 
+ Makhachev to Face Jason Jackson in RAF 17 Wrestling Debut\n• MMA UK: Isl
+ am Makhachev Next Fight: Jason Jackson at RAF 17\nเริ่ม: อา.
+  24 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://en.wikipedia.org/wiki/RAF_17
-STATUS:CANCELLED
-X-BOXCAL-PHASE:cancelled
+STATUS:CONFIRMED
+X-BOXCAL-PHASE:scheduled
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makhachev | RAF 17: Makhachev vs. Jackson
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makhachev | RAF 17: Makhachev vs. Jackson
+TRIGGER:PT0S
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-follow-2027-24-hours-of-daytona@rustlyr.github.io
-SEQUENCE:17
-DTSTAMP:20270101T170201Z
-LAST-MODIFIED:20270101T170201Z
+SEQUENCE:18
+DTSTAMP:20270102T091056Z
+LAST-MODIFIED:20270102T091056Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Verstappen | 2027 24 Hours of Daytona
 LOCATION:
-DESCRIPTION:ยืนยันจากข่าว 34 แหล่ง:\n
- • Motorsport Week: Max Verstappen helps break 24 Hours of Daytona record
- \n• Athlon Sports: Rolex 24 Announces Historic Daytona Update Ahead of M
- ax Verstappen’s Debut\n• Yahoo Sports: Max Verstappen’s IMSA Debut: 
- What The 24 Hours Of Daytona Means\n• RacingNews365: Max Verstappen impa
- ct helps Daytona 24 Hours achieve landmark moment
+DESCRIPTION:ยืนยันจากข่าว 36 แหล่ง:\n
+ • scuderiafans.com: Two Ferrari 296 GT3 EVO cars set to challenge Max Ve
+ rstappen for victory at the 2027 Daytona 24 Hours\n• Motorsport Week: Ma
+ x Verstappen helps break 24 Hours of Daytona record\n• Athlon Sports: Ro
+ lex 24 Announces Historic Daytona Update Ahead of Max Verstappen’s Debut
+ \n• Yahoo Sports: Max Verstappen’s IMSA Debut: What The 24 Hours Of Da
+ ytona Means
 URL:https://en.wikipedia.org/wiki/2027_24_Hours_of_Daytona
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
