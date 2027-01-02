@@ -869,16 +869,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-fb-360-401878728@rustlyr.github.io
-SEQUENCE:12
-DTSTAMP:20270102T131501Z
-LAST-MODIFIED:20270102T131501Z
+SEQUENCE:13
+DTSTAMP:20270102T131701Z
+LAST-MODIFIED:20270102T131701Z
 DTSTART;TZID=Asia/Bangkok:20270102T193000
 DTEND;TZID=Asia/Bangkok:20270102T213000
 SUMMARY:Brighton & Hove Albion - Manchester United
 LOCATION:American Express Stadium\, Falmer\, England
-DESCRIPTION:LIVE : 45'\n1-0\n\n1st Half 1-0\n\nGoals:\n9' Maxim De Cuyper 
- · Brighton & Hove Albion\nเริ่ม: ส. 2 ม.ค. 19:30 น. (
- เวลาไทย)
+DESCRIPTION:LIVE : HT\n1-0\n\n1st Half 1-0\n\nGoals:\n9' Maxim De Cuyper ·
+  Brighton & Hove Albion\nเริ่ม: ส. 2 ม.ค. 19:30 น. (เ
+ วลาไทย)
 URL:https://www.espn.com/soccer/match/_/gameId/401878728
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
