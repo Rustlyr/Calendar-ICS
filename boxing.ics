@@ -18,16 +18,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:boxcal-1000000061@boxingscene.com
-SEQUENCE:4
-DTSTAMP:20261205T220505Z
-LAST-MODIFIED:20261205T220505Z
+SEQUENCE:5
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261205T020000
 DTEND;TZID=Asia/Bangkok:20261205T060000
 SUMMARY:Adam Azim vs Gabriel Valenzuela
 LOCATION:Copper Box Arena\, London\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Adam Azim Vs. Gabriel Valenzuela\nSTATUS: W1
   Unanimous Decision\n• Francesca Hennessy Vs. Johanna Wonyou\nSTATUS: W1
-  Unanimous Decision
+  Unanimous Decision\n• Frazer Clarke Vs. Dan Garber\nSTATUS: W1 R2 KO\n
+ • Elliot Whale Vs. Bobby Faulkner\nSTATUS: W1 Unanimous Decision
 URL:https://www.boxingscene.com/events/adam-azim-vs-gabriel-valenzuela
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -44,9 +45,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000050@boxingscene.com
-SEQUENCE:5
-DTSTAMP:20261206T104003Z
-LAST-MODIFIED:20261206T104003Z
+SEQUENCE:6
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261206T080000
 DTEND;TZID=Asia/Bangkok:20261206T120000
 SUMMARY:David Benavidez vs Michal Cieslak
@@ -56,7 +57,8 @@ DESCRIPTION:LIVE : DAZN & Prime Video\n\n• David Benavidez Vs. Michal Cie
  1 Majority Decision\n• Emiliano Vargas Vs. Omar Juarez\nSTATUS: W1 Split
   Decision\n• Nikita Tszyu Vs. Roberto Valenzuela Jr.\nSTATUS: W1 Unanimo
  us Decision\n• Marco Romero Vs. Cruse Stewart\nSTATUS: W1 R1 KO\n• Eli
- jah Garcia Vs. Thomas O'Toole\nSTATUS: W1 R5 KO
+ jah Garcia Vs. Thomas O'Toole\nSTATUS: W1 R5 TKO\n• Luis Reynaldo Nunez 
+ Vs. Toshiki Shimomachi\nSTATUS: W1 Unanimous Decision
 URL:https://www.boxingscene.com/events/david-benavidez-vs-micha-cieslak
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -73,9 +75,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7893@boxingscene.com
-SEQUENCE:17
-DTSTAMP:20261212T101009Z
-LAST-MODIFIED:20261212T101009Z
+SEQUENCE:18
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261212T010000
 DTEND;TZID=Asia/Bangkok:20261212T050000
 SUMMARY:Tyson Fury vs Anthony Joshua
@@ -83,15 +85,15 @@ LOCATION:Principality Stadium\, Cardiff\, United Kingdom
 DESCRIPTION:LIVE : Netflix\n\n• Tyson Fury Vs. Anthony Joshua\nSTATUS: W2
   Majority Decision\n• Hayato Tsutsumi Vs. Victor Pasillas\nSTATUS: W1 Sp
  lit Decision\n• Joe Cordina Vs. Mauricio Lara\nSTATUS: W1 Unanimous Deci
- sion\n• Deontay Wilder Vs. Martin Bakole\nSTATUS: W2 KO\n• Moses Jolly
-  Vs. Igor Adiel Macedo\nSTATUS: W1 Unanimous Decision\n• Costantino "Cos
- tas" Nanga Vs. Lerrone Richards\nSTATUS: W1 Won on points\, 77-75.\n• Da
- ’Mazion Vanhouter Vs. Michael Essomba\nSTATUS: W2 Won on points\, 77-74.
- \n• Reito Tsutsumi Vs. Muheeb Fazeldin\nSTATUS: W1 TKO\n• Mikie Tallon
-  Vs. Sean Bruce\nSTATUS: W1 Won on points\, 58-56.\n• Mohammed Alakel Vs
- . Rogger Rivera\nSTATUS: W1 Won on points\, 60-54.\n• Odel Kamara Vs. Pa
- trik Matejcek\nSTATUS: W1\n• Roman Fury Vs. Adam Kolarik\nSTATUS: W1 Won
-  on points\, 40-36.
+ sion\n• Deontay Wilder Vs. Martin Bakole\nSTATUS: W2 R3 TKO\n• Moses J
+ olly Vs. Igor Adiel Macedo\nSTATUS: W1 Unanimous Decision\n• Costantino 
+ "Costas" Nanga Vs. Lerrone Richards\nSTATUS: W1 Won on points\, 77-75.\n
+ • Da’Mazion Vanhouter Vs. Michael Essomba\nSTATUS: W2 Won on points\, 
+ 77-74.\n• Reito Tsutsumi Vs. Muheeb Fazeldin\nSTATUS: W1 R1 TKO\n• Mik
+ ie Tallon Vs. Sean Bruce\nSTATUS: W1 Won on points\, 58-56.\n• Mohammed 
+ Alakel Vs. Rogger Rivera\nSTATUS: W1 Won on points\, 60-54.\n• Odel Kama
+ ra Vs. Patrik Matejcek\nSTATUS: W1 Won on points\, 40-35.\n• Roman Fury 
+ Vs. Adam Kolarik\nSTATUS: W1 Won on points\, 40-36.
 URL:https://www.boxingscene.com/events/tyson-fury-anthony-joshua
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -108,21 +110,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000045@boxingscene.com
-SEQUENCE:10
-DTSTAMP:20261213T132007Z
-LAST-MODIFIED:20261213T132007Z
+SEQUENCE:11
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261213T090000
 DTEND;TZID=Asia/Bangkok:20261213T130000
 SUMMARY:Tim Tszyu vs Erislandy Lara
 LOCATION:Cbus Super Stadium\, Gold Coast\, Australia
-DESCRIPTION:LIVE : DAZN\n\n• Tim Tszyu Vs. Erislandy Lara\nSTATUS: W2 KO\
- n• Liam Wilson Vs. Elnur Samedov\nSTATUS: W1 R2 TKO\n• Jermell Charlo 
- Vs. Brock Jarvis\nSTATUS: W1 R5 KO\n• Kirra Ruston Vs. Sanderson Diaz\nS
- TATUS: W1 TKO\n• Callum Peters Vs. Winston Hill\nSTATUS: W1 R1 KO\n• D
- emsey McKean Vs. Lasher Kurun\nSTATUS: W1 R1 TKO\n• Hassan Hamdan Vs. Ri
- ley Allan\nSTATUS: W1 R4 TKO\n• Koen Mazoudier Vs. Jed Morris\nSTATUS: W
- 1 Unanimous Decision\n• Jack Newman Vs. Thanakorn Pumlumnow\nSTATUS: W1 
- R1 KO
+DESCRIPTION:LIVE : DAZN\n\n• Tim Tszyu Vs. Erislandy Lara\nSTATUS: W2 R10
+  KO\n• Liam Wilson Vs. Elnur Samedov\nSTATUS: W1 R2 TKO\n• Jermell Cha
+ rlo Vs. Brock Jarvis\nSTATUS: W1 R5 KO\n• Kirra Ruston Vs. Sanderson Dia
+ z\nSTATUS: W1 R3 TKO\n• Callum Peters Vs. Winston Hill\nSTATUS: W1 R1 KO
+ \n• Demsey McKean Vs. Lasher Kurun\nSTATUS: W1 R1/10 TKO\n• Hassan Ham
+ dan Vs. Riley Allan\nSTATUS: W1 R4 TKO\n• Koen Mazoudier Vs. Jed Morris\
+ nSTATUS: W1 Unanimous Decision\n• Jack Newman Vs. Thanakorn Pumlumnow\nS
+ TATUS: W1 R1 KO
 URL:https://www.boxingscene.com/events/tim-tszyu-vs-erislandy-lara
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -139,18 +141,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004782@boxingscene.com
-SEQUENCE:5
-DTSTAMP:20261213T132007Z
-LAST-MODIFIED:20261213T132007Z
+SEQUENCE:6
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261213T010000
 DTEND;TZID=Asia/Bangkok:20261213T050000
 SUMMARY:Michel Soro vs George Liddard
 LOCATION:Salle Des Etoiles Monte-Carlo Sporting\, Monaco
-DESCRIPTION:LIVE : DAZN\n\n• Michel Soro Vs. George Liddard\nSTATUS: W2 T
- KO\n• Josh Padley Vs. Moussa Gholam\nSTATUS: W2 TKO\n• Ishmael Davis V
- s. Junaid Bostan\nSTATUS: W2 Split Decision\n• Brandon Mosqueda Vs. Xu C
- an\nSTATUS: W1 R8 TKO\n• Leo Atang Vs. Mateus Munhoz da Penha\nSTATUS: W
- 1 TKO
+DESCRIPTION:LIVE : DAZN\n\n• Michel Soro Vs. George Liddard\nSTATUS: W2 R
+ 12 TKO\n• Josh Padley Vs. Moussa Gholam\nSTATUS: W2 R5 TKO\n• Ishmael 
+ Davis Vs. Junaid Bostan\nSTATUS: W2 Split Decision\n• Brandon Mosqueda V
+ s. Xu Can\nSTATUS: W1 R8 TKO\n• Leo Atang Vs. Mateus Munhoz da Penha\nST
+ ATUS: W1 R2 TKO
 URL:https://www.boxingscene.com/events/michel-soro-vs-george-liddard
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -167,9 +169,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-7691@boxingscene.com
-SEQUENCE:14
-DTSTAMP:20261213T132007Z
-LAST-MODIFIED:20261213T132007Z
+SEQUENCE:15
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261212T231500
 DTEND;TZID=Asia/Bangkok:20261213T031500
 SUMMARY:Dmitry Bivol vs Callum Smith
@@ -177,10 +179,10 @@ LOCATION:UMMC Arena\, Yekaterinburg\, Russia
 DESCRIPTION:LIVE : DAZN\n\n• Dmitry Bivol Vs. Callum Smith\nSTATUS: W1 Un
  animous Decision\n• Albert Ramirez Vs. Sharabutdin Ataev\nSTATUS: W2 R12
  /12 TKO\n• Vadim Tukov Vs. Lucas Bastida\nSTATUS: W1 R5 TKO\n• Bakhram
-  Murtazaliev Vs. Johan Gonzalez\nSTATUS: W1 R5/10 TKO\n• Denis Savitskiy
-  Vs. Keivan Safari\nSTATUS: W1 R5 TKO\n• Ruslan Nikitin Vs. Magomed Tino
- vasov\nSTATUS: W1 Unanimous Decision\n• Almaz Orozbekov Vs. Mikhail Tark
- hanov\nSTATUS: W1 Unanimous Decision
+  Murtazaliev Vs. Johan Gonzalez\nSTATUS: W1 R5 TKO\n• Denis Savitskiy Vs
+ . Keivan Safari\nSTATUS: W1 R5 TKO\n• Ruslan Nikitin Vs. Magomed Tinovas
+ ov\nSTATUS: W1 Unanimous Decision\n• Almaz Orozbekov Vs. Mikhail Tarkhan
+ ov\nSTATUS: W1 Unanimous Decision
 URL:https://www.boxingscene.com/events/dmitry-bivol-callum-smith
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
@@ -227,21 +229,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000004790@boxingscene.com
-SEQUENCE:4
-DTSTAMP:20261220T125507Z
-LAST-MODIFIED:20261220T125507Z
+SEQUENCE:5
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261220T020000
 DTEND;TZID=Asia/Bangkok:20261220T060000
 SUMMARY:Anthony Cacace vs Nick Ball
 LOCATION:The O2 Belfast\, Belfast\, United Kingdom
 DESCRIPTION:LIVE : DAZN\n\n• Anthony Cacace Vs. Nick Ball\nSTATUS: W1 Una
- nimous Decision\n• Lewis Crocker Vs. Owen Cooper\nSTATUS: W1 TKO\n• Ad
- am Olaniyan Vs. Olexandr Streltsov\nSTATUS: W1 R1 TKO\n• Henry Turner Vs
- . Tyrone McKenna\nSTATUS: W1 Unanimous Decision\n• Steven Cairns Vs. Jos
- h Blenkiron\nSTATUS: W1 Unanimous Decision\n• Reese Lynch Vs. Paddy Wals
- h\nSTATUS: W1 KO\n• Eoghan Lavin Vs. Graham McCormack\n• Teo Alin Vs. 
- Rashid Omar\nSTATUS: W2 R1 KO\n• Machlan Arthur Vs. Liam Macmillan\nSTAT
- US: W1 R1 KO\n• Kyle Smith Vs. Connor Goulding
+ nimous Decision\n• Lewis Crocker Vs. Owen Cooper\nSTATUS: W1 R3 TKO\n•
+  Adam Olaniyan Vs. Olexandr Streltsov\nSTATUS: W1 R1 TKO\n• Henry Turner
+  Vs. Tyrone McKenna\nSTATUS: W1 Unanimous Decision\n• Steven Cairns Vs. 
+ Josh Blenkiron\nSTATUS: W1 Unanimous Decision\n• Reese Lynch Vs. Paddy W
+ alsh\nSTATUS: W1 R3 KO\n• Eoghan Lavin Vs. Graham McCormack\n• Teo Ali
+ n Vs. Rashid Omar\nSTATUS: W2 R1 KO\n• Machlan Arthur Vs. Liam Macmillan
+ \nSTATUS: W1 R1 KO\n• Kyle Smith Vs. Connor Goulding
 URL:https://www.boxingscene.com/events/anthony-cacace-vs-nick-ball
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -258,26 +260,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boxcal-1000000047@boxingscene.com
-SEQUENCE:16
-DTSTAMP:20261225T085507Z
-LAST-MODIFIED:20261225T085507Z
+SEQUENCE:17
+DTSTAMP:20270102T091639Z
+LAST-MODIFIED:20270102T091639Z
 DTSTART;TZID=Asia/Bangkok:20261225T020000
 DTEND;TZID=Asia/Bangkok:20261225T060000
 SUMMARY:Jake Paul vs Cédric Doumbé
 LOCATION:Coca-Cola Arena\, Dubai\, United Arab Emirates
 DESCRIPTION:THE RING\nLIVE : Amazon Prime\, DAZN\n\n• Jake Paul Vs. Cédr
- ic Doumbé\nSTATUS: W2 KO\n• Chantelle Cameron Vs. Mikaela Mayer\nSTATUS
- : W1 Unanimous Decision\n• Alistair Overeem Vs. Errol Zimmerman\nSTATUS:
-  W1 KO\n• Tamm Thibeault Vs. Melinda Watpool\nSTATUS: W1 TKO\n• Jahmal
-  Harvey Vs. Craig Morgan\nSTATUS: W1 R1 KO\n• Skye Nicolson Vs. Narymane
-  Benloucif Berche\nSTATUS: W1 Unanimous Decision\n• Mizuki Hiruta Vs. St
- ephanie Silva\nSTATUS: W1 TKO\n• Avious Griffin Vs. Jhan Carlos Ubarnes\
- nSTATUS: W2 Unanimous Decision\n• Yokasta Valle Vs. Brook Sibrian\nSTATU
- S: W1 Unanimous Decision\n• Nelvie Tiafack Vs. Sergio Sarabia\nSTATUS: W
- 1 TKO\n• Luan Medeiros Vs. Keshan Jacoby Koaly\nSTATUS: W1 Unanimous Dec
- ision\n• Albina Moldazhanova Vs. Helene Connart\nSTATUS: W1 R4 TKO\n• 
- Pedro Conceição Vs. Noah Villaverde\nSTATUS: W1 Unanimous Decision\n• 
- Anahit Aroyan Vs. Sharadene Fortuin\nSTATUS: W1 Unanimous Decision
+ ic Doumbé\nSTATUS: W2 R6 KO\n• Chantelle Cameron Vs. Mikaela Mayer\nSTA
+ TUS: W1 Unanimous Decision\n• Alistair Overeem Vs. Errol Zimmerman\nSTAT
+ US: W1 R5 TKO\n• Tamm Thibeault Vs. Melinda Watpool\nSTATUS: W1 R2 TKO\n
+ • Jahmal Harvey Vs. Craig Morgan\nSTATUS: W1 R1 KO\n• Skye Nicolson Vs
+ . Narymane Benloucif Berche\nSTATUS: W1 Unanimous Decision\n• Mizuki Hir
+ uta Vs. Stephanie Silva\nSTATUS: W1 R9 TKO\n• Avious Griffin Vs. Jhan Ca
+ rlos Ubarnes\nSTATUS: W2 Unanimous Decision\n• Yokasta Valle Vs. Brook S
+ ibrian\nSTATUS: W1 Unanimous Decision\n• Nelvie Tiafack Vs. Sergio Sarab
+ ia\nSTATUS: W1 R1 TKO\n• Luan Medeiros Vs. Keshan Jacoby Koaly\nSTATUS: 
+ W1 Unanimous Decision\n• Albina Moldazhanova Vs. Helene Connart\nSTATUS:
+  W1 R4 TKO\n• Pedro Conceição Vs. Noah Villaverde\nSTATUS: W1 Unanimou
+ s Decision\n• Anahit Aroyan Vs. Sharadene Fortuin\nSTATUS: W1 Unanimous 
+ Decision
 URL:https://www.boxingscene.com/events/jake-paul-vs-cedric-doumbe
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:final
