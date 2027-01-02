@@ -968,9 +968,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910257@rustlyr.github.io
-SEQUENCE:15
-DTSTAMP:20270101T174701Z
-LAST-MODIFIED:20270101T174701Z
+SEQUENCE:16
+DTSTAMP:20270102T024701Z
+LAST-MODIFIED:20270102T024701Z
 DTSTART;TZID=Asia/Bangkok:20270104T070000
 DTEND;TZID=Asia/Bangkok:20270104T093000
 SUMMARY:Minnesota Timberwolves - San Antonio Spurs
@@ -981,11 +981,12 @@ DESCRIPTION:Minnesota Timberwolves\n- LaMelo Ball\n- Joan Beringer (Out)\n-
  \n- Jonathan Kuminga (Out)\n- Trey Lyles\n- Jaden McDaniels\n- Zyon Pullin
  \n- Terrence Shannon Jr. (Out)\n- Cody Williams\n- Rocco Zikarsky\n\nSan A
  ntonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day)\n- Carter Brya
- nt\n- Stephon Castle (Out)\n- Julian Champagnie (Out)\n- De'Aaron Fox (Out
- )\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- Keldon Johnson 
- (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaughlin\n- Jayden 
- Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Victor Wembanyama\
- nเริ่ม: จ. 4 ม.ค. 07:00 น. (เวลาไทย)
+ nt\n- Stephon Castle (Day-To-Day)\n- Julian Champagnie (Day-To-Day)\n- De'
+ Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n- K
+ eldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLaugh
+ lin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Vict
+ or Wembanyama\nเริ่ม: จ. 4 ม.ค. 07:00 น. (เวลา
+ ไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910257/spurs-timberwolves
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -1002,24 +1003,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910277@rustlyr.github.io
-SEQUENCE:5
-DTSTAMP:20270101T174701Z
-LAST-MODIFIED:20270101T174701Z
+SEQUENCE:6
+DTSTAMP:20270102T024701Z
+LAST-MODIFIED:20270102T024701Z
 DTSTART;TZID=Asia/Bangkok:20270107T080000
 DTEND;TZID=Asia/Bangkok:20270107T103000
 SUMMARY:San Antonio Spurs - Indiana Pacers
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day
- )\n- Carter Bryant\n- Stephon Castle (Out)\n- Julian Champagnie (Out)\n- D
- e'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n-
-  Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLau
- ghlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Vi
- ctor Wembanyama\n\nIndiana Pacers\n- Kobe Brown\n- Johnny Furphy\n- Tyrese
-  Haliburton (Out)\n- Jay Huff\n- Quenton Jackson (Out)\n- T.J. McConnell\n
- - Larry Nance Jr.\n- Andrew Nembhard\n- Aaron Nesmith\n- Kelly Oubre Jr.\n
- - Ben Sheppard (Out)\n- Pascal Siakam\n- Jalen Slawson\n- Braden Smith\n- 
- Obi Toppin\n- Jarace Walker\n- Blake Wesley\n- Ivica Zubac\nเริ่
- ม: พฤ. 7 ม.ค. 08:00 น. (เวลาไทย)
+ )\n- Carter Bryant\n- Stephon Castle (Day-To-Day)\n- Julian Champagnie (Da
+ y-To-Day)\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- To
+ bias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n
+ - Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin
+  Vassell\n- Victor Wembanyama\n\nIndiana Pacers\n- Kobe Brown\n- Johnny Fu
+ rphy\n- Tyrese Haliburton (Out)\n- Jay Huff\n- Quenton Jackson (Out)\n- T.
+ J. McConnell\n- Larry Nance Jr.\n- Andrew Nembhard\n- Aaron Nesmith\n- Kel
+ ly Oubre Jr.\n- Ben Sheppard (Out)\n- Pascal Siakam\n- Jalen Slawson\n- Br
+ aden Smith\n- Obi Toppin\n- Jarace Walker\n- Blake Wesley\n- Ivica Zubac\n
+ เริ่ม: พฤ. 7 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910277/pacers-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
@@ -1036,25 +1037,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910295@rustlyr.github.io
-SEQUENCE:3
-DTSTAMP:20270101T174701Z
-LAST-MODIFIED:20270101T174701Z
+SEQUENCE:4
+DTSTAMP:20270102T024701Z
+LAST-MODIFIED:20270102T024701Z
 DTSTART;TZID=Asia/Bangkok:20270109T080000
 DTEND;TZID=Asia/Bangkok:20270109T103000
 SUMMARY:San Antonio Spurs - Memphis Grizzlies
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:San Antonio Spurs\n- Harrison Barnes\n- Maliq Brown (Day-To-Day
- )\n- Carter Bryant\n- Stephon Castle (Out)\n- Julian Champagnie (Out)\n- D
- e'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- Tobias Harris\n-
-  Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n- Jordan McLau
- ghlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin Vassell\n- Vi
- ctor Wembanyama\n\nMemphis Grizzlies\n- Cameron Boozer\n- Cedric Coward\n-
-  Zach Edey\n- Jerami Grant\n- Taylor Hendricks\n- GG Jackson (Out)\n- Ty J
- erome (Out)\n- Karim Lopez (Out)\n- Lawson Lovering (Day-To-Day)\n- Jahmai
-  Mashack\n- Kris Murray (Day-To-Day)\n- Scotty Pippen Jr.\n- Quinten Post 
- (Out)\n- Olivier-Maxence Prosper\n- Richie Saunders (Out)\n- Javon Small\n
- - Cam Spencer\n- Isaiah Stewart\n- Jaylen Wells\nเริ่ม: ส. 9 
- ม.ค. 08:00 น. (เวลาไทย)
+ )\n- Carter Bryant\n- Stephon Castle (Day-To-Day)\n- Julian Champagnie (Da
+ y-To-Day)\n- De'Aaron Fox (Out)\n- Ja'Kobi Gillespie\n- Dylan Harper\n- To
+ bias Harris\n- Keldon Johnson (Out)\n- David Jones Garcia\n- Luke Kornet\n
+ - Jordan McLaughlin\n- Jayden Quaintance (Out)\n- Tarris Reed Jr.\n- Devin
+  Vassell\n- Victor Wembanyama\n\nMemphis Grizzlies\n- Cameron Boozer\n- Ce
+ dric Coward\n- Zach Edey\n- Jerami Grant\n- Taylor Hendricks\n- GG Jackson
+  (Out)\n- Ty Jerome (Out)\n- Karim Lopez (Out)\n- Lawson Lovering (Day-To-
+ Day)\n- Jahmai Mashack\n- Kris Murray (Day-To-Day)\n- Scotty Pippen Jr.\n-
+  Quinten Post (Out)\n- Olivier-Maxence Prosper\n- Richie Saunders (Out)\n-
+  Javon Small\n- Cam Spencer\n- Isaiah Stewart\n- Jaylen Wells\nเริ
+ ่ม: ส. 9 ม.ค. 08:00 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910295/grizzlies-spurs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
