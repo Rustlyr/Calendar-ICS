@@ -995,15 +995,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nba-401910304@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20270102T091431Z
-LAST-MODIFIED:20270102T091431Z
+SEQUENCE:1
+DTSTAMP:20270102T170201Z
+LAST-MODIFIED:20270102T170201Z
 DTSTART;TZID=Asia/Bangkok:20270110T103000
 DTEND;TZID=Asia/Bangkok:20270110T130000
 SUMMARY:LA Clippers - Boston Celtics
 LOCATION:Intuit Dome\, Inglewood\, CA
-DESCRIPTION:เริ่ม: อา. 10 ม.ค. 10:30 น. (เวลา
- ไทย)
+DESCRIPTION:LA Clippers\n- Bradley Beal (Out)\n- Cam Christie\n- Gradey Dic
+ k\n- Darius Garland (Out)\n- Aaron Gordon\n- Brandon Ingram\n- Isaiah Jack
+ son\n- Brook Lopez\n- Nick Martinelli\n- Baba Miller (Day-To-Day)\n- Jorda
+ n Miller (Out)\n- Yanic Konan Niederhauser\n- Zeke Nnaji\n- Jalen Pickett 
+ (Day-To-Day)\n- Kobe Sanders\n- Max Strus\n- Keaton Wagler\n\nBoston Celti
+ cs\n- Devin Carter (Day-To-Day)\n- Chris Cenac Jr.\n- Mike Conley\n- Luka 
+ Garza\n- Paul George (Day-To-Day)\n- Hugo Gonzalez\n- Ron Harper Jr.\n- Sa
+ m Hauser\n- Dillon Mitchell\n- Payton Pritchard\n- Neemias Queta\n- Mitche
+ ll Robinson (Day-To-Day)\n- Baylor Scheierman\n- Jayson Tatum (Day-To-Day)
+ \n- Jordan Walsh\n- Derrick White\n- Amari Williams\nเริ่ม: อ
+ า. 10 ม.ค. 10:30 น. (เวลาไทย)
 URL:https://www.espn.com/nba/game/_/gameId/401910304/celtics-clippers
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
