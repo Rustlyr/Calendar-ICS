@@ -457,14 +457,52 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sportcal-nfl-12-401873178@rustlyr.github.io
-SEQUENCE:0
-DTSTAMP:20261110T110542Z
-LAST-MODIFIED:20261110T110542Z
+SEQUENCE:1
+DTSTAMP:20270102T170201Z
+LAST-MODIFIED:20270102T170201Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Kansas City Chiefs - Las Vegas Raiders
 LOCATION:Arrowhead Stadium\, Kansas City\, MO
-DESCRIPTION:
+DESCRIPTION:Kansas City Chiefs\n- Cyrus Allen\n- Andrew Armstrong\n- Kahlil
+  Benson\n- Jake Briningstool\n- Mike Caliendo\n- Josh Downs\n- Joshua Ezeu
+ du\n- Justin Fields\n- Noah Gray\n- Creed Humphrey\n- Emmett Johnson\n- Fr
+ ed Johnson\n- Travis Kelce\n- Patrick Mahomes\n- Jaylon Moore\n- Hunter No
+ urzad\n- Garrett Nussmeier\n- Jaydn Ott\n- Diego Pounds\n- Rashee Rice\n- 
+ Trey Smith\n- Kingsley Suamataia\n- Kenneth Walker III\n- Xavier Worthy (O
+ ut)\n- Felix Anudike-Uzomah (Out)\n- Jeffrey Bassa\n- Nick Bolton\n- Jadon
+  Canady (Out)\n- Jack Cochrane\n- Chamarri Conner\n- Mansoor Delane\n- Bry
+ son Eason (Out)\n- Kristian Fulton\n- Ashton Gillotte\n- Alohi Gilman\n- M
+ arcus Harris\n- Jaden Hicks\n- Chris Jones\n- George Karlaftis\n- Cooper M
+ cDonald\n- Xavier Nwankpa\n- D'Arco Perkins-McAllister\n- Chris Roland-Wal
+ lace\n- L'Jarius Sneed (Questionable)\n- R Mason Thomas (Questionable)\n- 
+ Khyiris Tonga\n- Drue Tranquill\n- Nohl Williams\n- Peter Woods\n- Matt Ar
+ aiza\n- Harrison Butker (Out)\n- Justin Tucker\n- James Winchester\n- Jeff
+  Caldwell (Injured Reserve)\n- Ethan Downs (Injured Reserve)\n- John Micha
+ el Gyllenborg (Injured Reserve)\n- Jimmy Holiday (Injured Reserve)\n- Omar
+ r Norman-Lott (Injured Reserve)\n- Jalen Royals (Injured Reserve)\n- Josh 
+ Simmons (Injured Reserve)\n- Brashard Smith (Injured Reserve)\n- Melvin Sm
+ ith Jr. (Injured Reserve)\n- Tyquan Thornton (Injured Reserve)\n- Ben VanS
+ umeren (Injured Reserve)\n- Matt Waletzko (Injured Reserve)\n- Jared Wiley
+  (Injured Reserve)\n\nLas Vegas Raiders\n- Jack Bech\n- Malik Benson\n- Br
+ ock Bowers\n- Spencer Burford\n- Bryce Cabeldue\n- DJ Glaze\n- Charles Gra
+ nt\n- Roman Hemby\n- Connor Heyward\n- Ashton Jeanty\n- Dylan Laube\n- Mic
+ hael Mayer (Injured Reserve)\n- Fernando Mendoza\n- Kolton Miller\n- Chris
+  Myarick\n- Jalen Nailor (Questionable)\n- Aidan O'Connell\n- Caleb Rogers
+ \n- Carter Runyon\n- Ian Thomas (Out)\n- Dont'e Thornton Jr. (Out)\n- Tre 
+ Tucker\n- Mike Washington Jr. (Out)\n- Dareke Young\n- Trey Zuhn III\n- Th
+ omas Booker IV\n- Adam Butler (Questionable)\n- Jeremy Chinn (Questionable
+ )\n- Maxx Crosby (Questionable)\n- Nakobe Dean\n- Tommy Eichenberg\n- Folo
+ runso Fatukasi\n- Anthony Goodlow\n- Tonka Hemingway\n- Dalton Johnson\n- 
+ Patrick Johnson\n- Malcolm Koonce\n- Cody Lindenberg\n- Darrell Luter Jr.\
+ n- Hezekiah Masses\n- Tristin McCollum\n- Jermod McCoy\n- Segun Olubi\n- K
+ wity Paye\n- JJ Pegues\n- Isaiah Pola-Mao\n- Darien Porter\n- Eric Stokes\
+ n- Treydan Stukes\n- Quay Walker\n- Chris Williams\n- AJ Cole\n- Matt Gay\
+ n- Alex Ward\n- Chigozie Anusiem (Injured Reserve)\n- Keyron Crawford (Inj
+ ured Reserve)\n- Brennan Jackson (Injured Reserve)\n- Taron Johnson (Injur
+ ed Reserve)\n- Tim Keenan III (Injured Reserve)\n- Tyler Linderbaum (Injur
+ ed Reserve)\n- Justin Pickett (Injured Reserve)\n- Jackson Powers-Johnson 
+ (Injured Reserve)
 URL:https://www.espn.com/nfl/game/_/gameId/401873178/raiders-chiefs
 STATUS:CONFIRMED
 X-BOXCAL-PHASE:scheduled
